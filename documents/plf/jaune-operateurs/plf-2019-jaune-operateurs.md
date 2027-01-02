@@ -2057,7 +2057,9 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 | Insuffisance d'autofinancement | 0 | 0 | Capacité d'autofinancement | 125 | 172 |
 | Investissements | 48 | 80 | Financement de l'actif par l'État (dotation en fonds propres) |  |  |
 |  |  |  | Financement de l'actif par des tiers autres que l'État |  |  |
-|  |  |  | Autres ressources : – autres que Fiscalité affectée – Fiscalité affectée |  |  |
+|  |  |  | Autres ressources : |  |  |
+|  |  |  | – autres que Fiscalité affectée |  |  |
+|  |  |  | – Fiscalité affectée |  |  |
 | Remboursement des dettes financières |  |  | Augmentation des dettes financières |  |  |
 | Total des emplois | 48 | 80 | Total des ressources | 125 | 172 |
 | Augmentation au fonds de roulement | 77 | 92 | Diminution du fonds de roulement |  |  |
@@ -2109,7 +2111,9 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 | Insuffisance d'autofinancement | 0 | 0 | Capacité d'autofinancement | 1 584 | 350 |
 | Investissements | 0 | 0 | Financement de l'actif par l'État (dotation en fonds propres) |  |  |
 |  |  |  | Financement de l'actif par des tiers autres que l'État |  |  |
-|  |  |  | Autres ressources : – autres que Fiscalité affectée – Fiscalité affectée |  |  |
+|  |  |  | Autres ressources : |  |  |
+|  |  |  | – autres que Fiscalité affectée |  |  |
+|  |  |  | – Fiscalité affectée |  |  |
 | Remboursement des dettes financières | 0 | 0 | Augmentation des dettes financières |  |  |
 | Total des emplois | 0 | 0 | Total des ressources | 1 584 | 350 |
 | Augmentation au fonds de roulement | 1 584 | 350 | Diminution du fonds de roulement |  |  |
@@ -2976,7 +2980,9 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 | Insuffisance d'autofinancement | 0 | 0 | Capacité d'autofinancement | 106 | 32 |
 | Investissements | 61 | 8 | Financement de l'actif par l'État (dotation en fonds propres) |  |  |
 |  |  |  | Financement de l'actif par des tiers autres que l'État |  |  |
-|  |  |  | Autres ressources : – autres que Fiscalité affectée – Fiscalité affectée |  |  |
+|  |  |  | Autres ressources : |  |  |
+|  |  |  | – autres que Fiscalité affectée |  |  |
+|  |  |  | – Fiscalité affectée |  |  |
 | Remboursement des dettes financières |  |  | Augmentation des dettes financières |  |  |
 | Total des emplois | 61 | 8 | Total des ressources | 106 | 32 |
 | Augmentation au fonds de roulement | 45 | 24 | Diminution du fonds de roulement |  |  |
@@ -3028,8 +3034,10 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 | Insuffisance d'autofinancement | 0 | 483 | Capacité d'autofinancement | 0 | 0 |
 | Investissements |  |  | Financement de l'actif par l'État (dotation en fonds propres) |  |  |
 |  |  |  | Financement de l'actif par des tiers autres que l'État |  |  |
-|  |  |  | Autres ressources : – autres que Fiscalité affectée – Fiscalité affectée |  |  |
-| › Remboursement des dettes financières |  |  | Augmentation des dettes financières |  |  |
+|  |  |  | Autres ressources : |  |  |
+|  |  |  | – autres que Fiscalité affectée |  |  |
+|  |  |  | – Fiscalité affectée |  |  |
+| Remboursement des dettes financières |  |  | Augmentation des dettes financières |  |  |
 | Total des emplois | 0 | 483 | Total des ressources | 0 | 0 |
 | Augmentation au fonds de roulement |  |  | Diminution du fonds de roulement |  | 483 |
 <!-- /tableau -->
@@ -3117,26 +3125,36 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- tableau id=p074-t408 pages=74 -->
-| Tableau de financement abrégé › Emplois | Compte financier 2017 |  | Budget initial 2018 |  | Ressources |  | Compte financier 2017 | (en milliers d’euros) › Compte financier 2017 | (en milliers d’euros) › Budget initial 2018 | (en milliers d’euros) › Budget initial 2018 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Insuffisance d'autofinancement |  | 0 |  | 0 | Capacité d'autofinancement |  |  | 17 |  | 3 |
-| Investissements | 16 |  | 16 |  | Financement de l'actif par l'État (dotation |  |  |  |  | 0 |
-|  |  |  |  |  | en fonds propres) |  |  |  |  |  |
-|  |  |  |  |  | Financement de l'actif par des tiers autres que l'État |  |  |  |  | 0 |
-|  |  |  |  |  | Autres ressources : |  |  |  |  | 0 |
-|  |  |  |  |  | – autres que Fiscalité affectée |  |  |  |  | 0 |
-| Remboursement des dettes financières |  |  |  | 0 | – Fiscalité affectée |  |  |  |  | 0 |
-|  |  |  |  |  | Augmentation des dettes financières |  |  |  |  | 0 |
-| Total des emplois | 16 |  | 16 |  | Total des ressources |  |  | 17 |  | 3 |
-| Augmentation au fonds de roulement |  | 1 |  |  | Diminution du fonds de roulement |  |  |  |  | 13 |
-| DÉPENSES 2018 DE L’OPÉRATEUR PAR DESTINATION |  |  |  |  |  |  |  |  |  |  |
-| vertissement : les dépenses 2018 présentées par destination n’incluent |  |  |  |  | pas les charges non décaissables | comme les amortissements et provisions |  |  |  |  |
-| pour risques et charges. |  |  |  |  |  |  | (En milliers d’euros) |  |  |  |
-| Destination |  |  | Personnel |  | Fonctionnement Intervention | Investissement |  | Total |  |  |
-| › Prévsion 2018 |  |  |  |  |  |  |  |  |  |  |
-| › 1- Inventaires et connexes (CPO) - part DGEC 4- Études technico-économiques et prospectives |  |  | 827 920 |  | 455 0 507 0 |  | 0 0 | 1 1 | 282 427 |  |
-| 5- Formation 6- Activités associatives - diffusion de l'information Fonctions support |  |  | 92 199 0 |  | 50 0 95 0 0 0 |  | 0 0 16 |  | 142 294 16 |  |
-| Total |  |  | 2 038 |  | 1 107 0 |  | 16 | 3 | 161 |  |
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
+
+| Emplois | Compte financier 2017 | Budget initial 2018 | Ressources | Compte financier 2017 | Budget initial 2018 |
+| --- | --- | --- | --- | --- | --- |
+| Insuffisance d'autofinancement | 0 | 0 | Capacité d'autofinancement | 17 | 3 |
+| Investissements | 16 | 16 | Financement de l'actif par l'État (dotation en fonds propres) |  | 0 |
+|  |  |  | Financement de l'actif par des tiers autres que l'État |  | 0 |
+|  |  |  | Autres ressources : |  | 0 |
+|  |  |  | – autres que Fiscalité affectée |  | 0 |
+|  |  |  | – Fiscalité affectée |  | 0 |
+| Remboursement des dettes financières |  | 0 | Augmentation des dettes financières |  | 0 |
+| Total des emplois | 16 | 16 | Total des ressources | 17 | 3 |
+| Augmentation au fonds de roulement | 1 |  | Diminution du fonds de roulement |  | 13 |
+<!-- /tableau -->
+
+## DÉPENSES 2018 DE L’OPÉRATEUR PAR DESTINATION
+
+Avertissement : les dépenses 2018 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+
+<!-- tableau id=p074-t655 pages=74 -->
+- **Unité** : (En milliers d’euros)
+
+| Destination Prévsion 2018 | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- |
+| 1- Inventaires et connexes (CPO) - part DGEC | 827 | 455 | 0 | 0 | 1 282 |
+| 4- Études technico-économiques et prospectives | 920 | 507 | 0 | 0 | 1 427 |
+| 5- Formation | 92 | 50 | 0 | 0 | 142 |
+| 6- Activités associatives - diffusion de l'information | 199 | 95 | 0 | 0 | 294 |
+| Fonctions support | 0 | 0 | 0 | 16 | 16 |
+| Total | 2 038 | 1 107 | 0 | 16 | 3 161 |
 <!-- /tableau -->
 
 <!-- p. 75 -->
@@ -5969,7 +5987,9 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 | Insuffisance d'autofinancement | 394 | 0 | Capacité d'autofinancement | 0 | 0 |
 | Investissements | 4 085 | 681 | Financement de l'actif par l'État (dotation en fonds propres) |  |  |
 |  |  |  | Financement de l'actif par des tiers autres que l'État | 4 085 | 13 176 |
-|  |  |  | Autres ressources : – autres que Fiscalité affectée – Fiscalité affectée |  |  |
+|  |  |  | Autres ressources : |  |  |
+|  |  |  | – autres que Fiscalité affectée |  |  |
+|  |  |  | – Fiscalité affectée |  |  |
 | Remboursement des dettes financières | 6 001 | 13 187 | Augmentation des dettes financières |  |  |
 | Total des emplois | 10 480 | 13 868 | Total des ressources | 4 085 | 13 176 |
 | Augmentation au fonds de roulement |  |  | Diminution du fonds de roulement | 6 395 | 692 |
@@ -6136,7 +6156,9 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 | Insuffisance d'autofinancement | 0 | 0 | Capacité d'autofinancement | 750 | 0 |
 | Investissements | 3 239 | 2 501 | Financement de l'actif par l'État (dotation en fonds propres) | 2 112 | 2 490 |
 |  |  |  | Financement de l'actif par des tiers autres que l'État | 329 | 11 |
-|  |  |  | Autres ressources : – autres que Fiscalité affectée – Fiscalité affectée |  |  |
+|  |  |  | Autres ressources : |  |  |
+|  |  |  | – autres que Fiscalité affectée |  |  |
+|  |  |  | – Fiscalité affectée |  |  |
 | Remboursement des dettes financières |  |  | Augmentation des dettes financières |  |  |
 | Total des emplois | 3 239 | 2 501 | Total des ressources | 3 191 | 2 501 |
 | Augmentation au fonds de roulement |  |  | Diminution du fonds de roulement | 48 |  |
@@ -7968,7 +7990,9 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 | Insuffisance d'autofinancement | 312 | 57 | Capacité d'autofinancement | 0 | 0 |
 | Investissements | 5 | 5 | Financement de l'actif par l'État (dotation en fonds propres) |  |  |
 |  |  |  | Financement de l'actif par des tiers autres que l'État |  |  |
-|  |  |  | Autres ressources : – autres que Fiscalité affectée – Fiscalité affectée |  |  |
+|  |  |  | Autres ressources : |  |  |
+|  |  |  | – autres que Fiscalité affectée |  |  |
+|  |  |  | – Fiscalité affectée |  |  |
 | Remboursement des dettes financières |  |  | Augmentation des dettes financières |  |  |
 | Total des emplois | 317 | 62 | Total des ressources | 0 | 0 |
 | Augmentation au fonds de roulement |  |  | Diminution du fonds de roulement | 317 | 62 |
@@ -8295,7 +8319,9 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 | Insuffisance d'autofinancement | 0 | 559 | Capacité d'autofinancement | 7 277 | 0 |
 | Investissements | 2 800 | 5 897 | Financement de l'actif par l'État (dotation en fonds propres) | 2 093 | 1 398 |
 |  |  |  | Financement de l'actif par des tiers autres que l'État | 635 | 2 778 |
-|  |  |  | Autres ressources : – autres que Fiscalité affectée – Fiscalité affectée |  |  |
+|  |  |  | Autres ressources : |  |  |
+|  |  |  | – autres que Fiscalité affectée |  |  |
+|  |  |  | – Fiscalité affectée |  |  |
 | Remboursement des dettes financières |  |  | Augmentation des dettes financières | 14 |  |
 | Total des emplois | 2 800 | 6 456 | Total des ressources | 10 019 | 4 176 |
 | Augmentation au fonds de roulement | 7 219 |  | Diminution du fonds de roulement |  | 2 280 |
@@ -9348,7 +9374,9 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 | Insuffisance d'autofinancement | 0 | 0 | Capacité d'autofinancement | 194 609 | 149 932 |
 | Investissements | 149 995 | 135 932 | Financement de l'actif par l'État (dotation en fonds propres) |  |  |
 |  |  |  | Financement de l'actif par des tiers autres que l'État |  |  |
-|  |  |  | Autres ressources : – autres que Fiscalité affectée – Fiscalité affectée |  |  |
+|  |  |  | Autres ressources : |  |  |
+|  |  |  | – autres que Fiscalité affectée |  |  |
+|  |  |  | – Fiscalité affectée |  |  |
 | Remboursement des dettes financières | 86 |  | Augmentation des dettes financières | 4 935 | 1 000 |
 | Total des emplois | 150 081 | 135 932 | Total des ressources | 199 544 | 150 932 |
 | Augmentation au fonds de roulement | 49 463 | 15 000 | Diminution du fonds de roulement |  |  |

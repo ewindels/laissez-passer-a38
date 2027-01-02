@@ -8169,7 +8169,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 332 | Total des ressources Diminution du fonds de roulement | 332 |
+| Total | 332 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 332 |
 <!-- /tableau -->
 
 <!-- tableau id=p201-t344 pages=201 -->
@@ -8253,8 +8254,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 85 152 | Total des ressources Diminution du fonds de roulement | 98 397 |
-| Augmentation du fonds de roulement | 13 245 |  |  |
+| Total | 85 152 | Total des ressources | 98 397 |
+| Augmentation du fonds de roulement | 13 245 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p203-t344 pages=203 -->
@@ -8343,8 +8344,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 85 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 147 818 | Total des ressources | 85 |
-|  |  | Diminution du fonds de roulement | 147 733 |
+| Total | 147 818 | Total des ressources | 85 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 147 733 |
 <!-- /tableau -->
 
 <!-- tableau id=p205-t344 pages=205 -->
@@ -8456,8 +8457,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 7 661 | Augmentation des dettes financières | 8 800 |
-| Total Augmentation du fonds de roulement | 60 298 | Total des ressources | 41 234 |
-|  |  | Diminution du fonds de roulement | 19 064 |
+| Total | 60 298 | Total des ressources | 41 234 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 19 064 |
 <!-- /tableau -->
 
 <!-- p. 208 -->
@@ -8542,7 +8543,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 24 385 | Total des ressources Diminution du fonds de roulement | 24 385 |
+| Total | 24 385 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 24 385 |
 <!-- /tableau -->
 
 <!-- p. 210 -->
@@ -8628,8 +8630,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 12 000 | Augmentation des dettes financières | 6 650 |
-| Total Augmentation du fonds de roulement | 158 165 | Total des ressources | 11 689 |
-|  |  | Diminution du fonds de roulement | 146 476 |
+| Total | 158 165 | Total des ressources | 11 689 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 146 476 |
 <!-- /tableau -->
 
 #### DÉPENSES PAR DESTINATION
@@ -8681,8 +8683,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 815 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 3 185 | Total des ressources | 2 042 |
-|  |  | Diminution du fonds de roulement | 1 143 |
+| Total | 3 185 | Total des ressources | 2 042 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 143 |
 <!-- /tableau -->
 
 <!-- p. 213 -->
@@ -8768,8 +8770,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 220 270 |
 |  |  | Autres ressources | 30 |
 | Remboursement des dettes financières | 5 005 | Augmentation des dettes financières | 5 005 |
-| Total Augmentation du fonds de roulement | 433 957 | Total des ressources | 225 305 |
-|  |  | Diminution du fonds de roulement | 208 652 |
+| Total | 433 957 | Total des ressources | 225 305 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 208 652 |
 <!-- /tableau -->
 
 <!-- p. 215 -->
@@ -8864,8 +8866,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 730 | Total des ressources | 60 |
-|  |  | Diminution du fonds de roulement | 670 |
+| Total | 730 | Total des ressources | 60 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 670 |
 <!-- /tableau -->
 
 <!-- tableau id=p217-t344 pages=217 -->
@@ -8954,7 +8956,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 448 | Total des ressources Diminution du fonds de roulement | 2 448 |
+| Total | 2 448 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 448 |
 <!-- /tableau -->
 
 <!-- tableau id=p219-t344 pages=219 -->
@@ -9046,8 +9049,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 25 393 | Total des ressources Diminution du fonds de roulement | 170 206 |
-| Augmentation du fonds de roulement | 144 813 |  |  |
+| Total | 25 393 | Total des ressources | 170 206 |
+| Augmentation du fonds de roulement | 144 813 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p221-t344 pages=221 -->
@@ -9133,8 +9136,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 53 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 815 | Total des ressources | 53 |
-|  |  | Diminution du fonds de roulement | 762 |
+| Total | 815 | Total des ressources | 53 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 762 |
 <!-- /tableau -->
 
 <!-- tableau id=p223-t344 pages=223 -->
@@ -9223,8 +9226,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 5 105 |
 |  |  | Autres ressources | 12 500 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 25 510 | Total des ressources | 17 669 |
-|  |  | Diminution du fonds de roulement | 7 841 |
+| Total | 25 510 | Total des ressources | 17 669 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 7 841 |
 <!-- /tableau -->
 
 <!-- tableau id=p225-t344 pages=225 -->
@@ -9319,8 +9322,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 17 419 |
 | Remboursement des dettes financières | 1 125 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 47 727 | Total des ressources | 39 118 |
-|  |  | Diminution du fonds de roulement | 8 609 |
+| Total | 47 727 | Total des ressources | 39 118 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 8 609 |
 <!-- /tableau -->
 
 #### DÉPENSES PAR DESTINATION
@@ -9376,8 +9379,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 50 |
 | Remboursement des dettes financières | 10 000 | Augmentation des dettes financières | 10 000 |
-| Total Augmentation du fonds de roulement | 19 916 | Total des ressources | 13 602 |
-|  |  | Diminution du fonds de roulement | 6 314 |
+| Total | 19 916 | Total des ressources | 13 602 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 6 314 |
 <!-- /tableau -->
 
 <!-- p. 229 -->
@@ -9468,8 +9471,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 11 620 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 8 298 | Total des ressources Diminution du fonds de roulement | 11 620 |
-| Augmentation du fonds de roulement | 3 322 |  |  |
+| Total | 8 298 | Total des ressources | 11 620 |
+| Augmentation du fonds de roulement | 3 322 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 231 -->
@@ -9563,7 +9566,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 150 717 | Total des ressources Diminution du fonds de roulement | 150 717 |
+| Total | 150 717 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 150 717 |
 <!-- /tableau -->
 
 <!-- p. 233 -->
@@ -9655,7 +9659,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 25 232 | Total des ressources Diminution du fonds de roulement | 25 232 |
+| Total | 25 232 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 25 232 |
 <!-- /tableau -->
 
 <!-- p. 235 -->
@@ -9745,8 +9750,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 3 000 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 14 986 | Total des ressources | 10 937 |
-|  |  | Diminution du fonds de roulement | 4 048 |
+| Total | 14 986 | Total des ressources | 10 937 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 4 048 |
 <!-- /tableau -->
 
 <!-- p. 237 -->
@@ -9836,8 +9841,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 2 180 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 15 411 | Total des ressources | 2 335 |
-|  |  | Diminution du fonds de roulement | 13 076 |
+| Total | 15 411 | Total des ressources | 2 335 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 13 076 |
 <!-- /tableau -->
 
 <!-- p. 239 -->
@@ -9925,8 +9930,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 37 966 | Total des ressources | 24 952 |
-|  |  | Diminution du fonds de roulement | 13 014 |
+| Total | 37 966 | Total des ressources | 24 952 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 13 014 |
 <!-- /tableau -->
 
 <!-- p. 241 -->
@@ -10017,7 +10022,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 49 489 | Total des ressources Diminution du fonds de roulement | 49 489 |
+| Total | 49 489 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 49 489 |
 <!-- /tableau -->
 
 <!-- p. 243 -->
@@ -10117,8 +10123,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 447 | Total des ressources Diminution du fonds de roulement | 504 |
-| Augmentation du fonds de roulement | 58 |  |  |
+| Total | 447 | Total des ressources | 504 |
+| Augmentation du fonds de roulement | 58 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p245-t344 pages=245 -->
@@ -10207,8 +10213,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 41 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 11 769 | Total des ressources | 9 669 |
-|  |  | Diminution du fonds de roulement | 2 100 |
+| Total | 11 769 | Total des ressources | 9 669 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 100 |
 <!-- /tableau -->
 
 <!-- tableau id=p247-t344 pages=247 -->
@@ -10298,7 +10304,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 74 988 | Total des ressources Diminution du fonds de roulement | 74 988 |
+| Total | 74 988 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 74 988 |
 <!-- /tableau -->
 
 <!-- tableau id=p249-t344 pages=249 -->
@@ -10398,8 +10405,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 1 570 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières | 15 |
-| Total Augmentation du fonds de roulement | 95 521 | Total des ressources | 56 889 |
-|  |  | Diminution du fonds de roulement | 38 632 |
+| Total | 95 521 | Total des ressources | 56 889 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 38 632 |
 <!-- /tableau -->
 
 <!-- tableau id=p251-t344 pages=251 -->
@@ -10497,8 +10504,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 20 | Total des ressources Diminution du fonds de roulement | 45 |
-| Augmentation du fonds de roulement | 25 |  |  |
+| Total | 20 | Total des ressources | 45 |
+| Augmentation du fonds de roulement | 25 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 #### DÉPENSES PAR DESTINATION
@@ -10548,8 +10555,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 970 | Total des ressources Diminution du fonds de roulement | 1 899 |
-| Augmentation du fonds de roulement | 929 |  |  |
+| Total | 970 | Total des ressources | 1 899 |
+| Augmentation du fonds de roulement | 929 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 #### DÉPENSES PAR DESTINATION
@@ -10607,8 +10614,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 64 266 |
 |  |  | Autres ressources | 2 132 |
 | Remboursement des dettes financières | 18 137 | Augmentation des dettes financières | 234 |
-| Total Augmentation du fonds de roulement | 207 330 | Total des ressources | 110 351 |
-|  |  | Diminution du fonds de roulement | 96 979 |
+| Total | 207 330 | Total des ressources | 110 351 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 96 979 |
 <!-- /tableau -->
 
 <!-- p. 256 -->
@@ -10715,8 +10722,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 4 670 |
 |  |  | Autres ressources | 3 430 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 44 256 | Total des ressources | 41 819 |
-|  |  | Diminution du fonds de roulement | 2 437 |
+| Total | 44 256 | Total des ressources | 41 819 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 437 |
 <!-- /tableau -->
 
 <!-- p. 259 -->
@@ -10809,8 +10816,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 532 | Total des ressources Diminution du fonds de roulement | 2 405 |
-| Augmentation du fonds de roulement | 1 873 |  |  |
+| Total | 532 | Total des ressources | 2 405 |
+| Augmentation du fonds de roulement | 1 873 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 261 -->
@@ -10900,8 +10907,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 4 764 |
 |  |  | Autres ressources | 24 400 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 46 078 | Total des ressources | 38 195 |
-|  |  | Diminution du fonds de roulement | 7 884 |
+| Total | 46 078 | Total des ressources | 38 195 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 7 884 |
 <!-- /tableau -->
 
 <!-- p. 263 -->
@@ -10959,8 +10966,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 45 432 | Augmentation des dettes financières | 58 480 |
-| Total | 57 005 | Total des ressources Diminution du fonds de roulement | 67 319 |
-| Augmentation du fonds de roulement | 10 314 |  |  |
+| Total | 57 005 | Total des ressources | 67 319 |
+| Augmentation du fonds de roulement | 10 314 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p264-t344 pages=264 -->
@@ -11049,7 +11056,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 979 | Total des ressources Diminution du fonds de roulement | 2 979 |
+| Total | 2 979 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 979 |
 <!-- /tableau -->
 
 <!-- tableau id=p266-t344 pages=266 -->
@@ -11143,8 +11151,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 570 | Total des ressources | 767 |
-|  |  | Diminution du fonds de roulement | 1 803 |
+| Total | 2 570 | Total des ressources | 767 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 803 |
 <!-- /tableau -->
 
 <!-- tableau id=p268-t344 pages=268 -->
@@ -11236,8 +11244,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 210 019 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 297 025 | Total des ressources | 1 159 585 |
-|  |  | Diminution du fonds de roulement | 137 440 |
+| Total | 1 297 025 | Total des ressources | 1 159 585 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 137 440 |
 <!-- /tableau -->
 
 #### DÉPENSES PAR DESTINATION
@@ -11301,8 +11309,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 10 992 |
 |  |  | Autres ressources | 168 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 46 685 | Total des ressources | 43 650 |
-|  |  | Diminution du fonds de roulement | 3 035 |
+| Total | 46 685 | Total des ressources | 43 650 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 035 |
 <!-- /tableau -->
 
 <!-- p. 272 -->
@@ -11394,8 +11402,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 12 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 107 | Total des ressources | 40 |
-|  |  | Diminution du fonds de roulement | 67 |
+| Total | 107 | Total des ressources | 40 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 67 |
 <!-- /tableau -->
 
 #### DÉPENSES PAR DESTINATION
@@ -11447,8 +11455,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 11 776 | Total des ressources | 3 220 |
-|  |  | Diminution du fonds de roulement | 8 556 |
+| Total | 11 776 | Total des ressources | 3 220 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 8 556 |
 <!-- /tableau -->
 
 <!-- p. 275 -->
@@ -11547,8 +11555,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 524 | Total des ressources | 10 |
-|  |  | Diminution du fonds de roulement | 1 514 |
+| Total | 1 524 | Total des ressources | 10 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 514 |
 <!-- /tableau -->
 
 <!-- tableau id=p277-t344 pages=277 -->
@@ -11636,8 +11644,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 2 637 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 13 137 | Total des ressources | 2 637 |
-|  |  | Diminution du fonds de roulement | 10 500 |
+| Total | 13 137 | Total des ressources | 2 637 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 10 500 |
 <!-- /tableau -->
 
 <!-- tableau id=p279-t344 pages=279 -->
@@ -11729,8 +11737,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 17 167 | Total des ressources | 8 696 |
-|  |  | Diminution du fonds de roulement | 8 471 |
+| Total | 17 167 | Total des ressources | 8 696 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 8 471 |
 <!-- /tableau -->
 
 <!-- tableau id=p281-t344 pages=281 -->
@@ -11810,11 +11818,12 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissement |  | Financement de l'actif par l'Etat |  |
-| › |  | Financement de l'actif par les tiers autres que l'Etat |  |
-| › |  | Autres ressources |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissement |  | Financement de l'actif par l'Etat |  |
+|  |  | Financement de l'actif par les tiers autres que l'Etat |  |
+|  |  | Autres ressources |  |
+| Remboursement des dettes financières |  | Augmentation des dettes financières |  |
+| Total |  | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 #### DÉPENSES PAR DESTINATION
@@ -11865,8 +11874,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 1 300 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 5 498 | Total des ressources | 4 000 |
-|  |  | Diminution du fonds de roulement | 1 498 |
+| Total | 5 498 | Total des ressources | 4 000 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 498 |
 <!-- /tableau -->
 
 #### DÉPENSES PAR DESTINATION
@@ -11921,8 +11930,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 30 | Total des ressources Diminution du fonds de roulement | 68 |
-| Augmentation du fonds de roulement | 38 |  |  |
+| Total | 30 | Total des ressources | 68 |
+| Augmentation du fonds de roulement | 38 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 #### DÉPENSES PAR DESTINATION
@@ -11978,8 +11987,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 1 054 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 3 082 | Augmentation des dettes financières | 5 |
-| Total Augmentation du fonds de roulement | 136 253 | Total des ressources | 31 394 |
-|  |  | Diminution du fonds de roulement | 104 860 |
+| Total | 136 253 | Total des ressources | 31 394 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 104 860 |
 <!-- /tableau -->
 
 <!-- p. 287 -->
@@ -12058,11 +12067,12 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissement |  | Financement de l'actif par l'Etat |  |
-| › |  | Financement de l'actif par les tiers autres que l'Etat |  |
-| › |  | Autres ressources |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissement |  | Financement de l'actif par l'Etat |  |
+|  |  | Financement de l'actif par les tiers autres que l'Etat |  |
+|  |  | Autres ressources |  |
+| Remboursement des dettes financières |  | Augmentation des dettes financières |  |
+| Total |  | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 289 -->
@@ -12115,8 +12125,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 11 000 |
 |  |  | Autres ressources | 3 890 |
 | Remboursement des dettes financières | 1 300 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 32 929 | Total des ressources | 25 595 |
-|  |  | Diminution du fonds de roulement | 7 334 |
+| Total | 32 929 | Total des ressources | 25 595 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 7 334 |
 <!-- /tableau -->
 
 <!-- tableau id=p290-t344 pages=290 -->
@@ -12210,8 +12220,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 21 | Augmentation des dettes financières | 27 |
-| Total Augmentation du fonds de roulement | 7 324 | Total des ressources | 2 449 |
-|  |  | Diminution du fonds de roulement | 4 875 |
+| Total | 7 324 | Total des ressources | 2 449 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 4 875 |
 <!-- /tableau -->
 
 <!-- tableau id=p292-t344 pages=292 -->
@@ -12302,8 +12312,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 270 | Total des ressources | 288 |
-|  |  | Diminution du fonds de roulement | 982 |
+| Total | 1 270 | Total des ressources | 288 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 982 |
 <!-- /tableau -->
 
 <!-- tableau id=p294-t344 pages=294 -->
@@ -12393,8 +12403,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 49 760 |
 | Remboursement des dettes financières | 1 327 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 106 676 | Total des ressources | 49 760 |
-|  |  | Diminution du fonds de roulement | 56 916 |
+| Total | 106 676 | Total des ressources | 49 760 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 56 916 |
 <!-- /tableau -->
 
 <!-- tableau id=p296-t344 pages=296 -->
@@ -12491,8 +12501,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 794 | Total des ressources | 558 |
-|  |  | Diminution du fonds de roulement | 1 236 |
+| Total | 1 794 | Total des ressources | 558 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 236 |
 <!-- /tableau -->
 
 <!-- tableau id=p298-t344 pages=298 -->
@@ -12588,8 +12598,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 2 388 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 12 206 | Total des ressources Diminution du fonds de roulement | 16 057 |
-| Augmentation du fonds de roulement | 3 851 |  |  |
+| Total | 12 206 | Total des ressources | 16 057 |
+| Augmentation du fonds de roulement | 3 851 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p300-t344 pages=300 -->
@@ -12681,8 +12691,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 76 825 |
 |  |  | Autres ressources | 850 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 235 746 | Total des ressources | 226 563 |
-|  |  | Diminution du fonds de roulement | 9 183 |
+| Total | 235 746 | Total des ressources | 226 563 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 9 183 |
 <!-- /tableau -->
 
 <!-- tableau id=p302-t344 pages=302 -->
@@ -12777,8 +12787,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 1 574 |
 | Remboursement des dettes financières | 1 800 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 868 | Total des ressources | 1 652 |
-|  |  | Diminution du fonds de roulement | 1 216 |
+| Total | 2 868 | Total des ressources | 1 652 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 216 |
 <!-- /tableau -->
 
 <!-- tableau id=p304-t344 pages=304 -->
@@ -12867,7 +12877,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 32 486 | Total des ressources Diminution du fonds de roulement | 32 486 |
+| Total | 32 486 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 32 486 |
 <!-- /tableau -->
 
 <!-- tableau id=p306-t344 pages=306 -->
@@ -12961,8 +12972,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 990 | Total des ressources | 407 |
-|  |  | Diminution du fonds de roulement | 1 583 |
+| Total | 1 990 | Total des ressources | 407 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 583 |
 <!-- /tableau -->
 
 <!-- tableau id=p308-t344 pages=308 -->
@@ -13052,8 +13063,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 43 632 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 288 534 | Total des ressources | 259 340 |
-|  |  | Diminution du fonds de roulement | 29 194 |
+| Total | 288 534 | Total des ressources | 259 340 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 29 194 |
 <!-- /tableau -->
 
 <!-- tableau id=p310-t344 pages=310 -->
@@ -13147,8 +13158,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 393 | Total des ressources | 128 |
-|  |  | Diminution du fonds de roulement | 265 |
+| Total | 393 | Total des ressources | 128 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 265 |
 <!-- /tableau -->
 
 <!-- tableau id=p312-t344 pages=312 -->
@@ -13242,8 +13253,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 10 | Augmentation des dettes financières | 21 |
-| Total Augmentation du fonds de roulement | 6 996 | Total des ressources | 756 |
-|  |  | Diminution du fonds de roulement | 6 240 |
+| Total | 6 996 | Total des ressources | 756 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 6 240 |
 <!-- /tableau -->
 
 <!-- tableau id=p314-t344 pages=314 -->
@@ -13337,8 +13348,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 120 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 13 469 | Total des ressources | 1 822 |
-|  |  | Diminution du fonds de roulement | 11 647 |
+| Total | 13 469 | Total des ressources | 1 822 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 11 647 |
 <!-- /tableau -->
 
 <!-- tableau id=p316-t344 pages=316 -->
@@ -13432,8 +13443,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 60 |
 | Remboursement des dettes financières | 86 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 6 875 | Total des ressources | 588 |
-|  |  | Diminution du fonds de roulement | 6 286 |
+| Total | 6 875 | Total des ressources | 588 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 6 286 |
 <!-- /tableau -->
 
 <!-- tableau id=p318-t344 pages=318 -->
@@ -13527,8 +13538,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 33 699 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 9 998 | Augmentation des dettes financières | 473 |
-| Total Augmentation du fonds de roulement | 55 973 | Total des ressources | 37 862 |
-|  |  | Diminution du fonds de roulement | 18 111 |
+| Total | 55 973 | Total des ressources | 37 862 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 18 111 |
 <!-- /tableau -->
 
 <!-- tableau id=p320-t344 pages=320 -->
@@ -13634,8 +13645,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 543 | Total des ressources Diminution du fonds de roulement | 1 546 |
-| Augmentation du fonds de roulement | 1 004 |  |  |
+| Total | 543 | Total des ressources | 1 546 |
+| Augmentation du fonds de roulement | 1 004 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 323 -->
@@ -13721,8 +13732,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 460 |
 |  |  | Autres ressources | 145 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 1 465 | Total des ressources Diminution du fonds de roulement | 1 641 |
-| Augmentation du fonds de roulement | 176 |  |  |
+| Total | 1 465 | Total des ressources | 1 641 |
+| Augmentation du fonds de roulement | 176 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 325 -->
@@ -13815,8 +13826,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 797 | Total des ressources | 233 |
-|  |  | Diminution du fonds de roulement | 564 |
+| Total | 797 | Total des ressources | 233 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 564 |
 <!-- /tableau -->
 
 <!-- p. 327 -->
@@ -13908,8 +13919,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 274 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 4 375 | Total des ressources | 824 |
-|  |  | Diminution du fonds de roulement | 3 552 |
+| Total | 4 375 | Total des ressources | 824 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 552 |
 <!-- /tableau -->
 
 <!-- p. 329 -->
@@ -14002,8 +14013,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 1 899 |
 |  |  | Autres ressources | 88 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 30 805 | Total des ressources | 3 626 |
-|  |  | Diminution du fonds de roulement | 27 178 |
+| Total | 30 805 | Total des ressources | 3 626 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 27 178 |
 <!-- /tableau -->
 
 <!-- p. 331 -->
@@ -14093,8 +14104,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 26 | Augmentation des dettes financières | 26 |
-| Total Augmentation du fonds de roulement | 5 050 | Total des ressources | 2 494 |
-|  |  | Diminution du fonds de roulement | 2 556 |
+| Total | 5 050 | Total des ressources | 2 494 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 556 |
 <!-- /tableau -->
 
 <!-- p. 333 -->
@@ -14183,8 +14194,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 11 589 |
 |  |  | Autres ressources | 511 |
 | Remboursement des dettes financières | 2 382 | Augmentation des dettes financières | 667 |
-| Total Augmentation du fonds de roulement | 69 494 | Total des ressources | 40 083 |
-|  |  | Diminution du fonds de roulement | 29 410 |
+| Total | 69 494 | Total des ressources | 40 083 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 29 410 |
 <!-- /tableau -->
 
 <!-- p. 335 -->
@@ -14281,8 +14292,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 82 185 |
 |  |  | Autres ressources | 10 913 |
 | Remboursement des dettes financières | 4 774 | Augmentation des dettes financières | 1 196 |
-| Total Augmentation du fonds de roulement | 219 454 | Total des ressources | 125 756 |
-|  |  | Diminution du fonds de roulement | 93 698 |
+| Total | 219 454 | Total des ressources | 125 756 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 93 698 |
 <!-- /tableau -->
 
 <!-- p. 337 -->
@@ -14390,8 +14401,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 1 048 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 5 384 | Total des ressources | 3 289 |
-|  |  | Diminution du fonds de roulement | 2 096 |
+| Total | 5 384 | Total des ressources | 3 289 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 096 |
 <!-- /tableau -->
 
 <!-- p. 340 -->
@@ -14477,8 +14488,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 8 851 | Total des ressources | 5 152 |
-|  |  | Diminution du fonds de roulement | 3 699 |
+| Total | 8 851 | Total des ressources | 5 152 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 699 |
 <!-- /tableau -->
 
 <!-- p. 342 -->
@@ -14568,8 +14579,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 17 166 | Total des ressources | 9 299 |
-|  |  | Diminution du fonds de roulement | 7 867 |
+| Total | 17 166 | Total des ressources | 9 299 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 7 867 |
 <!-- /tableau -->
 
 <!-- p. 344 -->
@@ -14658,8 +14669,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 813 | Total des ressources | 428 |
-|  |  | Diminution du fonds de roulement | 1 385 |
+| Total | 1 813 | Total des ressources | 428 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 385 |
 <!-- /tableau -->
 
 <!-- p. 346 -->
@@ -14748,7 +14759,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 914 | Total des ressources Diminution du fonds de roulement | 1 914 |
+| Total | 1 914 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 914 |
 <!-- /tableau -->
 
 <!-- p. 348 -->
@@ -14839,8 +14851,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 1 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 4 518 | Total des ressources | 1 |
-|  |  | Diminution du fonds de roulement | 4 517 |
+| Total | 4 518 | Total des ressources | 1 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 4 517 |
 <!-- /tableau -->
 
 <!-- p. 350 -->
@@ -14934,8 +14946,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 516 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 6 375 | Total des ressources | 1 252 |
-|  |  | Diminution du fonds de roulement | 5 123 |
+| Total | 6 375 | Total des ressources | 1 252 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 5 123 |
 <!-- /tableau -->
 
 <!-- p. 352 -->
@@ -15027,8 +15039,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 30 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 6 626 | Total des ressources | 2 448 |
-|  |  | Diminution du fonds de roulement | 4 178 |
+| Total | 6 626 | Total des ressources | 2 448 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 4 178 |
 <!-- /tableau -->
 
 <!-- p. 354 -->
@@ -15121,8 +15133,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 85 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 952 | Total des ressources | 1 285 |
-|  |  | Diminution du fonds de roulement | 1 667 |
+| Total | 2 952 | Total des ressources | 1 285 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 667 |
 <!-- /tableau -->
 
 <!-- p. 356 -->
@@ -15215,8 +15227,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 42 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 392 | Total des ressources | 313 |
-|  |  | Diminution du fonds de roulement | 1 078 |
+| Total | 1 392 | Total des ressources | 313 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 078 |
 <!-- /tableau -->
 
 <!-- p. 358 -->
@@ -15297,11 +15309,12 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissement |  | Financement de l'actif par l'Etat |  |
-| › |  | Financement de l'actif par les tiers autres que l'Etat |  |
-| › |  | Autres ressources |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissement |  | Financement de l'actif par l'Etat |  |
+|  |  | Financement de l'actif par les tiers autres que l'Etat |  |
+|  |  | Autres ressources |  |
+| Remboursement des dettes financières |  | Augmentation des dettes financières |  |
+| Total |  | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 #### DÉPENSES PAR DESTINATION
@@ -15352,8 +15365,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 8 154 | Total des ressources | 5 228 |
-|  |  | Diminution du fonds de roulement | 2 926 |
+| Total | 8 154 | Total des ressources | 5 228 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 926 |
 <!-- /tableau -->
 
 <!-- p. 361 -->
@@ -15443,8 +15456,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 906 | Total des ressources | 426 |
-|  |  | Diminution du fonds de roulement | 480 |
+| Total | 906 | Total des ressources | 426 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 480 |
 <!-- /tableau -->
 
 <!-- p. 363 -->
@@ -15533,8 +15546,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 4 986 | Total des ressources | 766 |
-|  |  | Diminution du fonds de roulement | 4 220 |
+| Total | 4 986 | Total des ressources | 766 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 4 220 |
 <!-- /tableau -->
 
 <!-- p. 365 -->
@@ -15626,8 +15639,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 1 254 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 5 107 | Total des ressources | 4 091 |
-|  |  | Diminution du fonds de roulement | 1 016 |
+| Total | 5 107 | Total des ressources | 4 091 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 016 |
 <!-- /tableau -->
 
 <!-- p. 367 -->
@@ -15719,8 +15732,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 754 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières | 45 |
-| Total Augmentation du fonds de roulement | 4 595 | Total des ressources | 3 235 |
-|  |  | Diminution du fonds de roulement | 1 361 |
+| Total | 4 595 | Total des ressources | 3 235 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 361 |
 <!-- /tableau -->
 
 <!-- p. 369 -->
@@ -15813,8 +15826,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 625 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 78 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 4 652 | Total des ressources | 2 424 |
-|  |  | Diminution du fonds de roulement | 2 228 |
+| Total | 4 652 | Total des ressources | 2 424 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 228 |
 <!-- /tableau -->
 
 <!-- p. 371 -->
@@ -15902,7 +15915,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 292 | Total des ressources Diminution du fonds de roulement | 1 292 |
+| Total | 1 292 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 292 |
 <!-- /tableau -->
 
 <!-- p. 373 -->
@@ -15991,8 +16005,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 767 |
 |  |  | Autres ressources | 1 070 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 4 245 | Total des ressources | 2 226 |
-|  |  | Diminution du fonds de roulement | 2 019 |
+| Total | 4 245 | Total des ressources | 2 226 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 019 |
 <!-- /tableau -->
 
 <!-- p. 375 -->
@@ -16084,8 +16098,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 11 518 |
 |  |  | Autres ressources | 165 |
 | Remboursement des dettes financières | 15 355 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 36 200 | Total des ressources | 21 035 |
-|  |  | Diminution du fonds de roulement | 15 165 |
+| Total | 36 200 | Total des ressources | 21 035 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 15 165 |
 <!-- /tableau -->
 
 <!-- p. 377 -->
@@ -16180,8 +16194,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 39 088 | Total des ressources | 26 650 |
-|  |  | Diminution du fonds de roulement | 12 438 |
+| Total | 39 088 | Total des ressources | 26 650 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 12 438 |
 <!-- /tableau -->
 
 <!-- p. 379 -->
@@ -16271,8 +16285,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 1 738 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 7 988 | Total des ressources | 2 880 |
-|  |  | Diminution du fonds de roulement | 5 108 |
+| Total | 7 988 | Total des ressources | 2 880 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 5 108 |
 <!-- /tableau -->
 
 <!-- p. 381 -->
@@ -16367,8 +16381,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 633 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 863 | Total des ressources | 1 127 |
-|  |  | Diminution du fonds de roulement | 736 |
+| Total | 1 863 | Total des ressources | 1 127 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 736 |
 <!-- /tableau -->
 
 <!-- p. 383 -->
@@ -16457,8 +16471,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 5 502 | Total des ressources | 2 733 |
-|  |  | Diminution du fonds de roulement | 2 769 |
+| Total | 5 502 | Total des ressources | 2 733 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 769 |
 <!-- /tableau -->
 
 <!-- p. 385 -->
@@ -16549,8 +16563,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 202 |
 |  |  | Autres ressources | 300 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 24 170 | Total des ressources | 7 457 |
-|  |  | Diminution du fonds de roulement | 16 712 |
+| Total | 24 170 | Total des ressources | 7 457 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 16 712 |
 <!-- /tableau -->
 
 <!-- p. 387 -->
@@ -16643,8 +16657,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 38 467 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 170 685 | Total des ressources Diminution du fonds de roulement | 171 463 |
-| Augmentation du fonds de roulement | 778 |  |  |
+| Total | 170 685 | Total des ressources | 171 463 |
+| Augmentation du fonds de roulement | 778 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 389 -->
@@ -16731,7 +16745,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 427 | Total des ressources Diminution du fonds de roulement | 1 427 |
+| Total | 1 427 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 427 |
 <!-- /tableau -->
 
 <!-- p. 391 -->
@@ -16821,8 +16836,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 131 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 72 302 | Total des ressources | 19 118 |
-|  |  | Diminution du fonds de roulement | 53 184 |
+| Total | 72 302 | Total des ressources | 19 118 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 53 184 |
 <!-- /tableau -->
 
 <!-- p. 393 -->
@@ -16914,8 +16929,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 100 |
 |  |  | Autres ressources | 765 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 21 186 | Total des ressources | 12 878 |
-|  |  | Diminution du fonds de roulement | 8 308 |
+| Total | 21 186 | Total des ressources | 12 878 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 8 308 |
 <!-- /tableau -->
 
 <!-- p. 395 -->
@@ -17007,7 +17022,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 372 | Total des ressources Diminution du fonds de roulement | 372 |
+| Total | 372 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 372 |
 <!-- /tableau -->
 
 <!-- p. 397 -->
@@ -17086,13 +17102,15 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois › Insuffisance d'autofinancement | Budget Initial 2023 | Ressources › Capacité d'autofinancement | Budget Initial 2023 |
+| Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
+| Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
 | Investissement | 2 296 | Financement de l'actif par l'Etat | 2 296 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 296 | Total des ressources Diminution du fonds de roulement | 2 296 |
+| Total | 2 296 | Total des ressources | 2 296 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 399 -->
@@ -17178,8 +17196,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 5 729 | Total des ressources | 92 |
-|  |  | Diminution du fonds de roulement | 5 638 |
+| Total | 5 729 | Total des ressources | 92 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 5 638 |
 <!-- /tableau -->
 
 <!-- p. 401 -->
@@ -17263,7 +17281,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 135 999 | Total des ressources Diminution du fonds de roulement | 135 999 |
+| Total | 135 999 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 135 999 |
 <!-- /tableau -->
 
 <!-- p. 403 -->
@@ -17358,7 +17377,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 131 172 | Total des ressources Diminution du fonds de roulement | 2 131 172 |
+| Total | 2 131 172 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 131 172 |
 <!-- /tableau -->
 
 #### DÉPENSES PAR DESTINATION
@@ -17409,8 +17429,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 120 008 | Total des ressources | 9 034 |
-|  |  | Diminution du fonds de roulement | 110 974 |
+| Total | 120 008 | Total des ressources | 9 034 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 110 974 |
 <!-- /tableau -->
 
 <!-- p. 407 -->
@@ -17523,8 +17543,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 474 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 673 | Total des ressources | 811 |
-|  |  | Diminution du fonds de roulement | 862 |
+| Total | 1 673 | Total des ressources | 811 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 862 |
 <!-- /tableau -->
 
 <!-- p. 410 -->
@@ -17614,8 +17634,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 4 600 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 5 500 | Total des ressources | 4 600 |
-|  |  | Diminution du fonds de roulement | 900 |
+| Total | 5 500 | Total des ressources | 4 600 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 900 |
 <!-- /tableau -->
 
 <!-- p. 412 -->
@@ -17675,7 +17695,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 306 | Total des ressources Diminution du fonds de roulement | 306 |
+| Total | 306 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 306 |
 <!-- /tableau -->
 
 #### DÉPENSES PAR DESTINATION
@@ -17726,7 +17747,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 471 | Total des ressources Diminution du fonds de roulement | 2 471 |
+| Total | 2 471 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 471 |
 <!-- /tableau -->
 
 <!-- p. 415 -->
@@ -17809,11 +17831,12 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissement |  | Financement de l'actif par l'Etat |  |
-| › |  | Financement de l'actif par les tiers autres que l'Etat |  |
-| › |  | Autres ressources |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissement |  | Financement de l'actif par l'Etat |  |
+|  |  | Financement de l'actif par les tiers autres que l'Etat |  |
+|  |  | Autres ressources |  |
+| Remboursement des dettes financières |  | Augmentation des dettes financières |  |
+| Total |  | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 417 -->
@@ -17889,7 +17912,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 57 | Total des ressources Diminution du fonds de roulement | 57 |
+| Total |  | Total des ressources | 57 |
+| Augmentation du fonds de roulement | 57 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 #### DÉPENSES PAR DESTINATION
@@ -17947,8 +17971,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 8 561 | Total des ressources | 5 335 |
-|  |  | Diminution du fonds de roulement | 3 226 |
+| Total | 8 561 | Total des ressources | 5 335 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 226 |
 <!-- /tableau -->
 
 #### DÉPENSES PAR DESTINATION
@@ -18001,8 +18025,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 3 427 | Total des ressources | 2 802 |
-|  |  | Diminution du fonds de roulement | 626 |
+| Total | 3 427 | Total des ressources | 2 802 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 626 |
 <!-- /tableau -->
 
 <!-- p. 422 -->
@@ -18059,8 +18083,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 6 625 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 433 | Augmentation des dettes financières | 190 |
-| Total Augmentation du fonds de roulement | 56 445 | Total des ressources | 30 879 |
-|  |  | Diminution du fonds de roulement | 25 566 |
+| Total | 56 445 | Total des ressources | 30 879 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 25 566 |
 <!-- /tableau -->
 
 <!-- tableau id=p423-t344 pages=423 -->
@@ -18153,7 +18177,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 54 | Total des ressources Diminution du fonds de roulement | 54 |
+| Total | 54 | Total des ressources | 54 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 #### DÉPENSES PAR DESTINATION
@@ -18213,8 +18238,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 925 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 7 816 | Total des ressources | 3 292 |
-|  |  | Diminution du fonds de roulement | 4 524 |
+| Total | 7 816 | Total des ressources | 3 292 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 4 524 |
 <!-- /tableau -->
 
 <!-- p. 427 -->
@@ -18313,8 +18338,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 1 600 |
 |  |  | Autres ressources | 3 600 |
 | Remboursement des dettes financières | 1 100 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 25 400 | Total des ressources | 21 400 |
-|  |  | Diminution du fonds de roulement | 4 000 |
+| Total | 25 400 | Total des ressources | 21 400 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 4 000 |
 <!-- /tableau -->
 
 #### DÉPENSES PAR DESTINATION
@@ -18373,8 +18398,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 23 475 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 56 709 | Total des ressources | 36 388 |
-|  |  | Diminution du fonds de roulement | 20 321 |
+| Total | 56 709 | Total des ressources | 36 388 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 20 321 |
 <!-- /tableau -->
 
 <!-- p. 431 -->
@@ -18463,8 +18488,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 4 362 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 37 892 | Total des ressources | 27 716 |
-|  |  | Diminution du fonds de roulement | 10 176 |
+| Total | 37 892 | Total des ressources | 27 716 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 10 176 |
 <!-- /tableau -->
 
 <!-- p. 433 -->
@@ -18557,8 +18582,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 0 | Total des ressources Diminution du fonds de roulement | 416 |
-| Augmentation du fonds de roulement | 416 |  |  |
+| Total | 0 | Total des ressources | 416 |
+| Augmentation du fonds de roulement | 416 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 435 -->
@@ -18646,7 +18671,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 33 | Total des ressources Diminution du fonds de roulement | 33 |
+| Total | 33 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 33 |
 <!-- /tableau -->
 
 <!-- p. 437 -->
@@ -18734,7 +18760,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 887 | Total des ressources Diminution du fonds de roulement | 887 |
+| Total | 887 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 887 |
 <!-- /tableau -->
 
 <!-- p. 439 -->
@@ -18833,7 +18860,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 20 338 | Total des ressources Diminution du fonds de roulement | 20 338 |
+| Total | 20 338 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 20 338 |
 <!-- /tableau -->
 
 <!-- tableau id=p441-t344 pages=441 -->
@@ -18934,8 +18962,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 2 328 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 5 385 | Total des ressources | 2 928 |
-|  |  | Diminution du fonds de roulement | 2 456 |
+| Total | 5 385 | Total des ressources | 2 928 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 456 |
 <!-- /tableau -->
 
 <!-- tableau id=p443-t344 pages=443 -->
@@ -19028,8 +19056,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 7 280 | Total des ressources | 3 755 |
-|  |  | Diminution du fonds de roulement | 3 525 |
+| Total | 7 280 | Total des ressources | 3 755 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 525 |
 <!-- /tableau -->
 
 <!-- tableau id=p445-t344 pages=445 -->
@@ -19121,8 +19149,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 10 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 292 | Total des ressources | 210 |
-|  |  | Diminution du fonds de roulement | 82 |
+| Total | 292 | Total des ressources | 210 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 82 |
 <!-- /tableau -->
 
 <!-- tableau id=p447-t344 pages=447 -->
@@ -19212,8 +19240,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 100 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 13 543 | Total des ressources | 6 761 |
-|  |  | Diminution du fonds de roulement | 6 782 |
+| Total | 13 543 | Total des ressources | 6 761 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 6 782 |
 <!-- /tableau -->
 
 <!-- tableau id=p449-t344 pages=449 -->
@@ -19303,8 +19331,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 17 |
 |  |  | Autres ressources | 20 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 161 | Total des ressources | 131 |
-|  |  | Diminution du fonds de roulement | 1 030 |
+| Total | 1 161 | Total des ressources | 131 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 030 |
 <!-- /tableau -->
 
 <!-- tableau id=p451-t344 pages=451 -->
@@ -19398,8 +19426,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 30 378 | Total des ressources | 392 |
-|  |  | Diminution du fonds de roulement | 29 985 |
+| Total | 30 378 | Total des ressources | 392 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 29 985 |
 <!-- /tableau -->
 
 <!-- tableau id=p453-t344 pages=453 -->
@@ -19489,8 +19517,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 17 000 |
 |  |  | Autres ressources | 1 500 |
 | Remboursement des dettes financières | 25 | Augmentation des dettes financières | 100 |
-| Total Augmentation du fonds de roulement | 68 282 | Total des ressources | 62 611 |
-|  |  | Diminution du fonds de roulement | 5 671 |
+| Total | 68 282 | Total des ressources | 62 611 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 5 671 |
 <!-- /tableau -->
 
 <!-- tableau id=p455-t344 pages=455 -->
@@ -19583,8 +19611,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 7 882 | Total des ressources | 1 089 |
-|  |  | Diminution du fonds de roulement | 6 793 |
+| Total | 7 882 | Total des ressources | 1 089 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 6 793 |
 <!-- /tableau -->
 
 <!-- tableau id=p457-t344 pages=457 -->
@@ -19675,8 +19703,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 694 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 28 350 | Total des ressources | 694 |
-|  |  | Diminution du fonds de roulement | 27 656 |
+| Total | 28 350 | Total des ressources | 694 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 27 656 |
 <!-- /tableau -->
 
 <!-- tableau id=p459-t344 pages=459 -->
@@ -19771,8 +19799,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 2 115 | Total des ressources Diminution du fonds de roulement | 5 390 |
-| Augmentation du fonds de roulement | 3 275 |  |  |
+| Total | 2 115 | Total des ressources | 5 390 |
+| Augmentation du fonds de roulement | 3 275 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p461-t344 pages=461 -->
@@ -19874,8 +19902,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 4 500 |
 |  |  | Autres ressources | 115 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières | 100 |
-| Total Augmentation du fonds de roulement | 43 855 | Total des ressources | 26 360 |
-|  |  | Diminution du fonds de roulement | 17 495 |
+| Total | 43 855 | Total des ressources | 26 360 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 17 495 |
 <!-- /tableau -->
 
 <!-- p. 464 -->
@@ -19968,7 +19996,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 4 160 | Total des ressources Diminution du fonds de roulement | 4 160 |
+| Total | 4 160 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 4 160 |
 <!-- /tableau -->
 
 <!-- p. 466 -->
@@ -20060,7 +20089,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 5 902 | Total des ressources Diminution du fonds de roulement | 5 902 |
+| Total | 5 902 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 5 902 |
 <!-- /tableau -->
 
 <!-- p. 468 -->
@@ -20152,8 +20182,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 5 843 | Total des ressources | 1 103 |
-|  |  | Diminution du fonds de roulement | 4 740 |
+| Total | 5 843 | Total des ressources | 1 103 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 4 740 |
 <!-- /tableau -->
 
 <!-- p. 470 -->
@@ -20240,8 +20270,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 7 078 | Total des ressources | 4 800 |
-|  |  | Diminution du fonds de roulement | 2 278 |
+| Total | 7 078 | Total des ressources | 4 800 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 278 |
 <!-- /tableau -->
 
 <!-- p. 472 -->
@@ -20331,7 +20361,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 818 | Total des ressources Diminution du fonds de roulement | 2 818 |
+| Total | 2 818 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 818 |
 <!-- /tableau -->
 
 <!-- p. 474 -->
@@ -20420,8 +20451,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 283 | Total des ressources | 446 |
-|  |  | Diminution du fonds de roulement | 1 838 |
+| Total | 2 283 | Total des ressources | 446 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 838 |
 <!-- /tableau -->
 
 <!-- p. 476 -->
@@ -20508,8 +20539,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 310 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 14 447 | Total des ressources | 8 922 |
-|  |  | Diminution du fonds de roulement | 5 525 |
+| Total | 14 447 | Total des ressources | 8 922 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 5 525 |
 <!-- /tableau -->
 
 <!-- p. 478 -->
@@ -20605,8 +20636,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 100 |
 | Remboursement des dettes financières | 2 260 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 28 657 | Total des ressources | 25 880 |
-|  |  | Diminution du fonds de roulement | 2 777 |
+| Total | 28 657 | Total des ressources | 25 880 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 777 |
 <!-- /tableau -->
 
 <!-- p. 480 -->
@@ -20705,8 +20736,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 405 |
 |  |  | Autres ressources | 5 000 |
 | Remboursement des dettes financières | 2 056 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 12 484 | Total des ressources | 9 845 |
-|  |  | Diminution du fonds de roulement | 2 639 |
+| Total | 12 484 | Total des ressources | 9 845 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 639 |
 <!-- /tableau -->
 
 <!-- tableau id=p482-t344 pages=482 -->
@@ -20799,8 +20830,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 1 015 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 11 486 | Total des ressources | 1 015 |
-|  |  | Diminution du fonds de roulement | 10 471 |
+| Total | 11 486 | Total des ressources | 1 015 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 10 471 |
 <!-- /tableau -->
 
 <!-- tableau id=p484-t344 pages=484 -->
@@ -20889,8 +20920,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 700 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 130 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 10 230 | Total des ressources | 9 111 |
-|  |  | Diminution du fonds de roulement | 1 119 |
+| Total | 10 230 | Total des ressources | 9 111 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 119 |
 <!-- /tableau -->
 
 #### DÉPENSES PAR DESTINATION
@@ -20942,8 +20973,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 50 |
 |  |  | Autres ressources | 290 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 23 780 | Total des ressources | 6 100 |
-|  |  | Diminution du fonds de roulement | 17 680 |
+| Total | 23 780 | Total des ressources | 6 100 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 17 680 |
 <!-- /tableau -->
 
 <!-- p. 488 -->
@@ -21037,8 +21068,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 318 | Total des ressources | 56 |
-|  |  | Diminution du fonds de roulement | 263 |
+| Total | 318 | Total des ressources | 56 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 263 |
 <!-- /tableau -->
 
 <!-- p. 490 -->
@@ -21127,8 +21158,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 559 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 3 983 | Total des ressources | 1 493 |
-|  |  | Diminution du fonds de roulement | 2 489 |
+| Total | 3 983 | Total des ressources | 1 493 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 489 |
 <!-- /tableau -->
 
 <!-- p. 492 -->
@@ -21221,8 +21252,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 12 255 |
 |  |  | Autres ressources | 1 400 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 18 100 | Total des ressources Diminution du fonds de roulement | 20 013 |
-| Augmentation du fonds de roulement | 1 913 |  |  |
+| Total | 18 100 | Total des ressources | 20 013 |
+| Augmentation du fonds de roulement | 1 913 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 494 -->
@@ -21312,8 +21343,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 1 602 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 21 940 | Total des ressources | 14 106 |
-|  |  | Diminution du fonds de roulement | 7 833 |
+| Total | 21 940 | Total des ressources | 14 106 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 7 833 |
 <!-- /tableau -->
 
 <!-- p. 496 -->
@@ -21406,8 +21437,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 153 |
 |  |  | Autres ressources | 1 249 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 11 958 | Total des ressources | 9 361 |
-|  |  | Diminution du fonds de roulement | 2 597 |
+| Total | 11 958 | Total des ressources | 9 361 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 597 |
 <!-- /tableau -->
 
 <!-- p. 498 -->
@@ -21508,11 +21539,12 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissement |  | Financement de l'actif par l'Etat |  |
-| › |  | Financement de l'actif par les tiers autres que l'Etat |  |
-| › |  | Autres ressources |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissement |  | Financement de l'actif par l'Etat |  |
+|  |  | Financement de l'actif par les tiers autres que l'Etat |  |
+|  |  | Autres ressources |  |
+| Remboursement des dettes financières |  | Augmentation des dettes financières |  |
+| Total |  | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 #### DÉPENSES PAR DESTINATION
@@ -21564,8 +21596,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 21 404 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 97 972 | Total des ressources | 29 169 |
-|  |  | Diminution du fonds de roulement | 68 803 |
+| Total | 97 972 | Total des ressources | 29 169 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 68 803 |
 <!-- /tableau -->
 
 <!-- p. 502 -->
@@ -21658,8 +21690,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 8 220 | Total des ressources | 1 385 |
-|  |  | Diminution du fonds de roulement | 6 835 |
+| Total | 8 220 | Total des ressources | 1 385 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 6 835 |
 <!-- /tableau -->
 
 <!-- p. 504 -->
@@ -21750,8 +21782,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 90 | Total des ressources Diminution du fonds de roulement | 164 |
-| Augmentation du fonds de roulement | 74 |  |  |
+| Total | 90 | Total des ressources | 164 |
+| Augmentation du fonds de roulement | 74 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 506 -->
@@ -21841,8 +21873,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 20 691 | Total des ressources | 8 697 |
-|  |  | Diminution du fonds de roulement | 11 994 |
+| Total | 20 691 | Total des ressources | 8 697 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 11 994 |
 <!-- /tableau -->
 
 <!-- p. 508 -->
@@ -21943,8 +21975,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 3 396 | Total des ressources | 507 |
-|  |  | Diminution du fonds de roulement | 2 888 |
+| Total | 3 396 | Total des ressources | 507 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 888 |
 <!-- /tableau -->
 
 <!-- tableau id=p510-t344 pages=510 -->
@@ -22034,8 +22066,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 90 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 379 | Total des ressources | 630 |
-|  |  | Diminution du fonds de roulement | 1 749 |
+| Total | 2 379 | Total des ressources | 630 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 749 |
 <!-- /tableau -->
 
 <!-- tableau id=p512-t344 pages=512 -->
@@ -22126,8 +22158,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 200 |
 |  |  | Autres ressources | 650 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 30 128 | Total des ressources | 15 038 |
-|  |  | Diminution du fonds de roulement | 15 090 |
+| Total | 30 128 | Total des ressources | 15 038 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 15 090 |
 <!-- /tableau -->
 
 <!-- tableau id=p514-t344 pages=514 -->
@@ -22221,8 +22253,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 300 | Total des ressources | 249 |
-|  |  | Diminution du fonds de roulement | 51 |
+| Total | 300 | Total des ressources | 249 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 51 |
 <!-- /tableau -->
 
 <!-- tableau id=p516-t344 pages=516 -->
@@ -22312,8 +22344,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 13 483 | Total des ressources Diminution du fonds de roulement | 19 017 |
-| Augmentation du fonds de roulement | 5 534 |  |  |
+| Total | 13 483 | Total des ressources | 19 017 |
+| Augmentation du fonds de roulement | 5 534 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p518-t344 pages=518 -->
@@ -22405,8 +22437,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 3 567 | Total des ressources | 1 800 |
-|  |  | Diminution du fonds de roulement | 1 767 |
+| Total | 3 567 | Total des ressources | 1 800 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 767 |
 <!-- /tableau -->
 
 <!-- tableau id=p520-t344 pages=520 -->
@@ -22495,8 +22527,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 30 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 15 666 | Total des ressources | 30 |
-|  |  | Diminution du fonds de roulement | 15 636 |
+| Total | 15 666 | Total des ressources | 30 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 15 636 |
 <!-- /tableau -->
 
 <!-- tableau id=p522-t344 pages=522 -->
@@ -22593,8 +22625,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 3 038 |
 |  |  | Autres ressources | 21 000 |
 | Remboursement des dettes financières | 170 | Augmentation des dettes financières | 10 |
-| Total Augmentation du fonds de roulement | 83 112 | Total des ressources | 47 278 |
-|  |  | Diminution du fonds de roulement | 35 834 |
+| Total | 83 112 | Total des ressources | 47 278 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 35 834 |
 <!-- /tableau -->
 
 <!-- tableau id=p524-t344 pages=524 -->
@@ -22683,8 +22715,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 13 727 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 68 087 | Total des ressources | 61 507 |
-|  |  | Diminution du fonds de roulement | 6 580 |
+| Total | 68 087 | Total des ressources | 61 507 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 6 580 |
 <!-- /tableau -->
 
 #### DÉPENSES PAR DESTINATION
@@ -22735,8 +22767,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 945 | Total des ressources | 554 |
-|  |  | Diminution du fonds de roulement | 2 391 |
+| Total | 2 945 | Total des ressources | 554 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 391 |
 <!-- /tableau -->
 
 <!-- tableau id=p527-t344 pages=527 -->
@@ -22827,8 +22859,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 490 | Total des ressources | 380 |
-|  |  | Diminution du fonds de roulement | 1 110 |
+| Total | 1 490 | Total des ressources | 380 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 110 |
 <!-- /tableau -->
 
 <!-- tableau id=p529-t344 pages=529 -->
@@ -22920,8 +22952,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 9 157 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 29 920 | Total des ressources | 15 197 |
-|  |  | Diminution du fonds de roulement | 14 723 |
+| Total | 29 920 | Total des ressources | 15 197 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 14 723 |
 <!-- /tableau -->
 
 <!-- tableau id=p531-t344 pages=531 -->
@@ -23013,8 +23045,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 500 |
 |  |  | Autres ressources | 8 300 |
 | Remboursement des dettes financières | 3 714 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 41 649 | Total des ressources | 15 090 |
-|  |  | Diminution du fonds de roulement | 26 559 |
+| Total | 41 649 | Total des ressources | 15 090 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 26 559 |
 <!-- /tableau -->
 
 <!-- tableau id=p533-t344 pages=533 -->
@@ -23109,7 +23141,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 927 | Total des ressources Diminution du fonds de roulement | 2 927 |
+| Total | 2 927 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 927 |
 <!-- /tableau -->
 
 <!-- tableau id=p535-t344 pages=535 -->
@@ -23199,8 +23232,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 2 495 |
 |  |  | Autres ressources | 16 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 15 067 | Total des ressources | 8 117 |
-|  |  | Diminution du fonds de roulement | 6 950 |
+| Total | 15 067 | Total des ressources | 8 117 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 6 950 |
 <!-- /tableau -->
 
 <!-- tableau id=p537-t344 pages=537 -->
@@ -23292,7 +23325,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 416 683 | Total des ressources Diminution du fonds de roulement | 416 683 |
+| Total | 416 683 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 416 683 |
 <!-- /tableau -->
 
 #### DÉPENSES PAR DESTINATION
@@ -23343,7 +23377,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 30 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 7 427 | Total des ressources Diminution du fonds de roulement | 7 427 |
+| Total | 7 427 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 7 427 |
 <!-- /tableau -->
 
 <!-- tableau id=p540-t372 pages=540 -->
@@ -23437,8 +23472,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 25 484 |
 |  |  | Autres ressources | 2 002 |
 | Remboursement des dettes financières | 42 397 | Augmentation des dettes financières | 77 932 |
-| Total Augmentation du fonds de roulement | 456 433 | Total des ressources | 347 003 |
-|  |  | Diminution du fonds de roulement | 109 431 |
+| Total | 456 433 | Total des ressources | 347 003 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 109 431 |
 <!-- /tableau -->
 
 <!-- tableau id=p542-t344 pages=542 -->
@@ -23531,8 +23566,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 398 | Augmentation des dettes financières | 100 000 |
-| Total Augmentation du fonds de roulement | 142 740 | Total des ressources | 124 129 |
-|  |  | Diminution du fonds de roulement | 18 611 |
+| Total | 142 740 | Total des ressources | 124 129 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 18 611 |
 <!-- /tableau -->
 
 #### DÉPENSES PAR DESTINATION
@@ -23582,8 +23617,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 661 786 | Augmentation des dettes financières | 4 850 000 |
-| Total Augmentation du fonds de roulement | 4 871 271 | Total des ressources | 4 850 000 |
-|  |  | Diminution du fonds de roulement | 21 271 |
+| Total | 4 871 271 | Total des ressources | 4 850 000 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 21 271 |
 <!-- /tableau -->
 
 <!-- tableau id=p545-t372 pages=545 -->
@@ -23682,8 +23717,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 444 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 12 235 | Total des ressources | 11 454 |
-|  |  | Diminution du fonds de roulement | 781 |
+| Total | 12 235 | Total des ressources | 11 454 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 781 |
 <!-- /tableau -->
 
 <!-- p. 548 -->
@@ -23774,7 +23809,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 54 279 | Total des ressources Diminution du fonds de roulement | 54 279 |
+| Total | 54 279 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 54 279 |
 <!-- /tableau -->
 
 #### DÉPENSES PAR DESTINATION
@@ -23829,8 +23865,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 357 | Total des ressources | 532 |
-|  |  | Diminution du fonds de roulement | 1 825 |
+| Total | 2 357 | Total des ressources | 532 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 825 |
 <!-- /tableau -->
 
 <!-- p. 552 -->
@@ -23919,8 +23955,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 097 | Total des ressources | 423 |
-|  |  | Diminution du fonds de roulement | 1 674 |
+| Total | 2 097 | Total des ressources | 423 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 674 |
 <!-- /tableau -->
 
 <!-- p. 554 -->
@@ -24010,8 +24046,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 20 |
 | Remboursement des dettes financières | 30 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 3 325 | Total des ressources | 400 |
-|  |  | Diminution du fonds de roulement | 2 925 |
+| Total | 3 325 | Total des ressources | 400 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 925 |
 <!-- /tableau -->
 
 <!-- p. 556 -->
@@ -24103,8 +24139,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 500 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 38 297 | Total des ressources | 5 948 |
-|  |  | Diminution du fonds de roulement | 32 349 |
+| Total | 38 297 | Total des ressources | 5 948 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 32 349 |
 <!-- /tableau -->
 
 <!-- p. 558 -->
@@ -24195,8 +24231,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 528 401 |
 |  |  | Autres ressources | 191 290 |
 | Remboursement des dettes financières | 46 886 | Augmentation des dettes financières | 38 733 |
-| Total Augmentation du fonds de roulement | 2 048 324 | Total des ressources | 1 291 361 |
-|  |  | Diminution du fonds de roulement | 756 963 |
+| Total | 2 048 324 | Total des ressources | 1 291 361 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 756 963 |
 <!-- /tableau -->
 
 <!-- p. 560 -->
@@ -24304,8 +24340,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 72 420 |
 |  |  | Autres ressources | 1 647 |
 | Remboursement des dettes financières | 5 600 | Augmentation des dettes financières | 7 300 |
-| Total Augmentation du fonds de roulement | 351 538 | Total des ressources | 263 110 |
-|  |  | Diminution du fonds de roulement | 88 428 |
+| Total | 351 538 | Total des ressources | 263 110 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 88 428 |
 <!-- /tableau -->
 
 <!-- p. 563 -->
@@ -24397,8 +24433,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 16 135 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 36 548 | Total des ressources Diminution du fonds de roulement | 37 434 |
-| Augmentation du fonds de roulement | 886 |  |  |
+| Total | 36 548 | Total des ressources | 37 434 |
+| Augmentation du fonds de roulement | 886 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 565 -->

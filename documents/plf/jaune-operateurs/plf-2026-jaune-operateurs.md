@@ -8460,14 +8460,15 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 367 | Capacité d'autofinancement |  |
 | Investissement | 27 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 394 | Total des ressources Diminution du fonds de roulement | 394 |
+| Total | 394 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 394 |
 <!-- /tableau -->
 
 <!-- tableau id=p220-t402 pages=220 -->
@@ -8547,15 +8548,15 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 12 233 | Capacité d'autofinancement |  |
 | Investissement | 52 436 | Financement de l'actif par l'Etat | 46 518 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 64 669 | Total des ressources | 46 518 |
-|  |  | Diminution du fonds de roulement | 18 151 |
+| Total | 64 669 | Total des ressources | 46 518 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 18 151 |
 <!-- /tableau -->
 
 <!-- p. 223 -->
@@ -8643,15 +8644,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 33 362 | Capacité d'autofinancement |  |
 | Investissement | 33 031 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 474 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 66 393 | Total des ressources | 474 |
-|  |  | Diminution du fonds de roulement | 65 919 |
+| Total | 66 393 | Total des ressources | 474 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 65 919 |
 <!-- /tableau -->
 
 <!-- tableau id=p225-t402 pages=225 -->
@@ -8758,15 +8759,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 21 197 |
 | Investissement | 59 975 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 7 412 | Augmentation des dettes financières | 9 100 |
-| Total Augmentation du fonds de roulement | 67 388 | Total des ressources | 30 297 |
-|  |  | Diminution du fonds de roulement | 37 090 |
+| Total | 67 388 | Total des ressources | 30 297 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 37 090 |
 <!-- /tableau -->
 
 <!-- tableau id=p228-t416 pages=228 -->
@@ -8844,14 +8845,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 7 371 | Capacité d'autofinancement |  |
 | Investissement |  | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 7 371 | Total des ressources Diminution du fonds de roulement | 7 371 |
+| Total | 7 371 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 7 371 |
 <!-- /tableau -->
 
 <!-- p. 231 -->
@@ -8935,15 +8937,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 79 533 | Capacité d'autofinancement |  |
 | Investissement | 62 000 | Financement de l'actif par l'Etat | 12 000 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 9 517 | Augmentation des dettes financières | 3 347 |
-| Total Augmentation du fonds de roulement | 151 050 | Total des ressources | 15 347 |
-|  |  | Diminution du fonds de roulement | 135 703 |
+| Total | 151 050 | Total des ressources | 15 347 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 135 703 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -8988,15 +8990,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 799 | Capacité d'autofinancement |  |
 | Investissement | 2 854 | Financement de l'actif par l'Etat | 1 307 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 380 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 5 | Augmentation des dettes financières | 5 |
-| Total Augmentation du fonds de roulement | 3 658 | Total des ressources | 1 692 |
-|  |  | Diminution du fonds de roulement | 1 966 |
+| Total | 3 658 | Total des ressources | 1 692 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 966 |
 <!-- /tableau -->
 
 <!-- p. 235 -->
@@ -9081,15 +9083,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 268 702 | Capacité d'autofinancement |  |
 | Investissement | 131 215 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 195 232 |
 |  |  | Autres ressources | 27 015 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 399 917 | Total des ressources | 222 247 |
-|  |  | Diminution du fonds de roulement | 177 670 |
+| Total | 399 917 | Total des ressources | 222 247 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 177 670 |
 <!-- /tableau -->
 
 <!-- tableau id=p237-t402 pages=237 -->
@@ -9183,15 +9185,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 2 943 | Capacité d'autofinancement |  |
 | Investissement | 500 | Financement de l'actif par l'Etat | 402 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 3 443 | Total des ressources | 402 |
-|  |  | Diminution du fonds de roulement | 3 041 |
+| Total | 3 443 | Total des ressources | 402 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 041 |
 <!-- /tableau -->
 
 <!-- tableau id=p240-t402 pages=240 -->
@@ -9272,14 +9274,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 4 501 | Capacité d'autofinancement |  |
 | Investissement | 1 221 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 5 722 | Total des ressources Diminution du fonds de roulement | 5 722 |
+| Total | 5 722 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 5 722 |
 <!-- /tableau -->
 
 <!-- p. 243 -->
@@ -9367,15 +9370,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 56 991 |
 | Investissement | 37 858 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 37 858 | Total des ressources Diminution du fonds de roulement | 56 991 |
-| Augmentation du fonds de roulement | 19 133 |  |  |
+| Total | 37 858 | Total des ressources | 56 991 |
+| Augmentation du fonds de roulement | 19 133 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p245-t402 pages=245 -->
@@ -9455,15 +9458,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 2 161 | Capacité d'autofinancement |  |
 | Investissement | 280 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 55 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 441 | Total des ressources | 55 |
-|  |  | Diminution du fonds de roulement | 2 386 |
+| Total | 2 441 | Total des ressources | 55 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 386 |
 <!-- /tableau -->
 
 <!-- p. 248 -->
@@ -9547,15 +9550,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 15 172 | Capacité d'autofinancement |  |
 | Investissement | 18 887 | Financement de l'actif par l'Etat | 2 835 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 7 488 |
 |  |  | Autres ressources | 6 933 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 34 059 | Total des ressources | 17 256 |
-|  |  | Diminution du fonds de roulement | 16 803 |
+| Total | 34 059 | Total des ressources | 17 256 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 16 803 |
 <!-- /tableau -->
 
 <!-- tableau id=p250-t402 pages=250 -->
@@ -9642,15 +9645,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 28 260 |
 | Investissement | 30 206 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 18 439 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 30 206 | Total des ressources Diminution du fonds de roulement | 46 699 |
-| Augmentation du fonds de roulement | 16 493 |  |  |
+| Total | 30 206 | Total des ressources | 46 699 |
+| Augmentation du fonds de roulement | 16 493 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -9702,15 +9705,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 033 | Capacité d'autofinancement |  |
 | Investissement | 3 625 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 50 |
 | Remboursement des dettes financières | 7 990 | Augmentation des dettes financières | 4 300 |
-| Total Augmentation du fonds de roulement | 12 648 | Total des ressources | 4 350 |
-|  |  | Diminution du fonds de roulement | 8 298 |
+| Total | 12 648 | Total des ressources | 4 350 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 8 298 |
 <!-- /tableau -->
 
 <!-- tableau id=p254-t402 pages=254 -->
@@ -9797,15 +9800,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 7 574 | Capacité d'autofinancement |  |
 | Investissement | 836 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 10 230 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 8 410 | Total des ressources Diminution du fonds de roulement | 10 230 |
-| Augmentation du fonds de roulement | 1 820 |  |  |
+| Total | 8 410 | Total des ressources | 10 230 |
+| Augmentation du fonds de roulement | 1 820 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 257 -->
@@ -9896,14 +9899,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 46 882 | Capacité d'autofinancement |  |
 | Investissement | 3 402 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 50 284 | Total des ressources Diminution du fonds de roulement | 50 284 |
+| Total | 50 284 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 50 284 |
 <!-- /tableau -->
 
 <!-- tableau id=p259-t402 pages=259 -->
@@ -9987,14 +9991,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 26 569 | Capacité d'autofinancement |  |
 | Investissement | 266 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 26 835 | Total des ressources Diminution du fonds de roulement | 26 835 |
+| Total | 26 835 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 26 835 |
 <!-- /tableau -->
 
 <!-- p. 262 -->
@@ -10077,15 +10082,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 5 044 | Capacité d'autofinancement |  |
 | Investissement | 11 150 | Financement de l'actif par l'Etat | 1 300 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 14 912 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 16 194 | Total des ressources Diminution du fonds de roulement | 16 212 |
-| Augmentation du fonds de roulement | 18 |  |  |
+| Total | 16 194 | Total des ressources | 16 212 |
+| Augmentation du fonds de roulement | 18 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p264-t402 pages=264 -->
@@ -10169,15 +10174,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 1 894 |
 | Investissement | 11 236 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 1 789 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 1 130 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 12 366 | Total des ressources | 3 683 |
-|  |  | Diminution du fonds de roulement | 8 684 |
+| Total | 12 366 | Total des ressources | 3 683 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 8 684 |
 <!-- /tableau -->
 
 <!-- p. 267 -->
@@ -10263,15 +10268,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 24 188 |
 | Investissement | 41 114 | Financement de l'actif par l'Etat | 17 000 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 41 114 | Total des ressources Diminution du fonds de roulement | 41 188 |
-| Augmentation du fonds de roulement | 74 |  |  |
+| Total | 41 114 | Total des ressources | 41 188 |
+| Augmentation du fonds de roulement | 74 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p269-t402 pages=269 -->
@@ -10356,15 +10361,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 40 678 |
 | Investissement | 40 677 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 40 677 | Total des ressources Diminution du fonds de roulement | 40 678 |
-| Augmentation du fonds de roulement | 1 |  |  |
+| Total | 40 677 | Total des ressources | 40 678 |
+| Augmentation du fonds de roulement | 1 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 272 -->
@@ -10457,15 +10462,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 485 | Capacité d'autofinancement |  |
 | Investissement | 444 | Financement de l'actif par l'Etat | 444 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 929 | Total des ressources | 444 |
-|  |  | Diminution du fonds de roulement | 1 485 |
+| Total | 1 929 | Total des ressources | 444 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 485 |
 <!-- /tableau -->
 
 <!-- tableau id=p274-t416 pages=274 -->
@@ -10550,14 +10555,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 9 764 | Capacité d'autofinancement |  |
 | Investissement | 7 829 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 17 593 | Total des ressources Diminution du fonds de roulement | 17 593 |
+| Total | 17 593 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 17 593 |
 <!-- /tableau -->
 
 <!-- p. 277 -->
@@ -10649,14 +10655,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 13 714 | Capacité d'autofinancement |  |
 | Investissement | 2 230 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 15 944 | Total des ressources Diminution du fonds de roulement | 15 944 |
+| Total | 15 944 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 15 944 |
 <!-- /tableau -->
 
 <!-- tableau id=p279-t402 pages=279 -->
@@ -10746,15 +10753,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 5 935 |
 | Investissement | 82 855 | Financement de l'actif par l'Etat | 60 024 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 1 830 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 82 855 | Total des ressources | 67 789 |
-|  |  | Diminution du fonds de roulement | 15 066 |
+| Total | 82 855 | Total des ressources | 67 789 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 15 066 |
 <!-- /tableau -->
 
 <!-- p. 282 -->
@@ -10846,15 +10853,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 53 |
 | Investissement | 22 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 22 | Total des ressources Diminution du fonds de roulement | 53 |
-| Augmentation du fonds de roulement | 31 |  |  |
+| Total | 22 | Total des ressources | 53 |
+| Augmentation du fonds de roulement | 31 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -10898,14 +10905,15 @@ Personnel Fonctionnement Intervention Investissement Total
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 489 | Capacité d'autofinancement |  |
 | Investissement | 3 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 492 | Total des ressources Diminution du fonds de roulement | 492 |
+| Total | 492 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 492 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -10956,15 +10964,15 @@ Personnel Fonctionnement Intervention Investissement Total
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 17 341 |
 | Investissement | 197 222 | Financement de l'actif par l'Etat | 33 591 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 74 730 |
 |  |  | Autres ressources | 1 373 |
 | Remboursement des dettes financières | 19 165 | Augmentation des dettes financières | 284 |
-| Total Augmentation du fonds de roulement | 216 387 | Total des ressources | 127 320 |
-|  |  | Diminution du fonds de roulement | 89 067 |
+| Total | 216 387 | Total des ressources | 127 320 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 89 067 |
 <!-- /tableau -->
 
 <!-- p. 288 -->
@@ -11067,14 +11075,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 443 |
 | Investissement | 46 779 | Financement de l'actif par l'Etat | 36 348 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 7 135 |
 |  |  | Autres ressources | 2 854 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 46 779 | Total des ressources Diminution du fonds de roulement | 46 779 |
+| Total | 46 779 | Total des ressources | 46 779 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 291 -->
@@ -11163,15 +11172,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 3 754 | Capacité d'autofinancement |  |
 | Investissement | 1 529 | Financement de l'actif par l'Etat | 767 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 5 282 | Total des ressources | 767 |
-|  |  | Diminution du fonds de roulement | 4 515 |
+| Total | 5 282 | Total des ressources | 767 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 4 515 |
 <!-- /tableau -->
 
 <!-- tableau id=p293-t402 pages=293 -->
@@ -11256,15 +11265,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 7 295 |
 | Investissement | 31 960 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 6 612 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 31 960 | Total des ressources | 13 907 |
-|  |  | Diminution du fonds de roulement | 18 054 |
+| Total | 31 960 | Total des ressources | 13 907 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 18 054 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -11316,15 +11325,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 6 058 |
 | Investissement | 11 957 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 68 660 | Augmentation des dettes financières | 73 881 |
-| Total Augmentation du fonds de roulement | 80 617 | Total des ressources | 79 939 |
-|  |  | Diminution du fonds de roulement | 679 |
+| Total | 80 617 | Total des ressources | 79 939 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 679 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -11371,14 +11380,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 801 | Capacité d'autofinancement |  |
 | Investissement | 1 755 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 556 | Total des ressources Diminution du fonds de roulement | 2 556 |
+| Total | 2 556 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 556 |
 <!-- /tableau -->
 
 <!-- p. 299 -->
@@ -11467,15 +11477,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 145 | Capacité d'autofinancement |  |
 | Investissement | 1 250 | Financement de l'actif par l'Etat | 763 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 395 | Total des ressources | 763 |
-|  |  | Diminution du fonds de roulement | 632 |
+| Total | 1 395 | Total des ressources | 763 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 632 |
 <!-- /tableau -->
 
 <!-- tableau id=p301-t402 pages=301 -->
@@ -11557,15 +11567,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 223 541 | Capacité d'autofinancement |  |
 | Investissement | 1 488 270 | Financement de l'actif par l'Etat | 1 256 636 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 231 634 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 711 811 | Total des ressources | 1 488 270 |
-|  |  | Diminution du fonds de roulement | 223 541 |
+| Total | 1 711 811 | Total des ressources | 1 488 270 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 223 541 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -11625,15 +11635,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 14 980 |
 | Investissement | 34 771 | Financement de l'actif par l'Etat | 5 449 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 11 160 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 34 771 | Total des ressources | 31 589 |
-|  |  | Diminution du fonds de roulement | 3 181 |
+| Total | 34 771 | Total des ressources | 31 589 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 181 |
 <!-- /tableau -->
 
 <!-- tableau id=p305-t416 pages=305 -->
@@ -11713,16 +11723,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget | Ressources | Budget |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
-|  | Initial |  | Initial |
-|  | 2025 |  | 2025 |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
 | Investissement |  | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Total |  | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -11770,14 +11779,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 18 008 | Capacité d'autofinancement |  |
 | Investissement | 14 575 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 32 583 | Total des ressources Diminution du fonds de roulement | 32 583 |
+| Total | 32 583 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 32 583 |
 <!-- /tableau -->
 
 <!-- tableau id=p309-t402 pages=309 -->
@@ -11863,15 +11873,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 460 |
 | Investissement | 1 429 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 429 | Total des ressources | 460 |
-|  |  | Diminution du fonds de roulement | 969 |
+| Total | 1 429 | Total des ressources | 460 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 969 |
 <!-- /tableau -->
 
 <!-- p. 312 -->
@@ -11955,15 +11965,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 9 750 | Capacité d'autofinancement |  |
 | Investissement | 396 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 2 979 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 10 146 | Total des ressources | 2 979 |
-|  |  | Diminution du fonds de roulement | 7 167 |
+| Total | 10 146 | Total des ressources | 2 979 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 7 167 |
 <!-- /tableau -->
 
 <!-- tableau id=p314-t402 pages=314 -->
@@ -12047,15 +12057,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 492 | Capacité d'autofinancement |  |
 | Investissement | 23 055 | Financement de l'actif par l'Etat | 13 824 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 23 546 | Total des ressources | 13 824 |
-|  |  | Diminution du fonds de roulement | 9 722 |
+| Total | 23 546 | Total des ressources | 13 824 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 9 722 |
 <!-- /tableau -->
 
 <!-- p. 317 -->
@@ -12138,14 +12148,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 190 | Capacité d'autofinancement |  |
 | Investissement |  | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 190 | Total des ressources Diminution du fonds de roulement | 190 |
+| Total | 190 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 190 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -12189,15 +12200,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 383 | Capacité d'autofinancement |  |
 | Investissement | 9 173 | Financement de l'actif par l'Etat | 1 600 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 2 851 |
 |  |  | Autres ressources | 1 108 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 10 556 | Total des ressources | 5 559 |
-|  |  | Diminution du fonds de roulement | 4 997 |
+| Total | 10 556 | Total des ressources | 5 559 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 4 997 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -12249,15 +12260,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 3 544 | Capacité d'autofinancement |  |
 | Investissement | 67 918 | Financement de l'actif par l'Etat | 33 990 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 299 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 3 087 | Augmentation des dettes financières | 10 |
-| Total Augmentation du fonds de roulement | 74 549 | Total des ressources | 34 299 |
-|  |  | Diminution du fonds de roulement | 40 249 |
+| Total | 74 549 | Total des ressources | 34 299 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 40 249 |
 <!-- /tableau -->
 
 <!-- tableau id=p322-t402 pages=322 -->
@@ -12346,15 +12357,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 61 | Capacité d'autofinancement |  |
 | Investissement | 608 | Financement de l'actif par l'Etat | 122 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 670 | Total des ressources | 122 |
-|  |  | Diminution du fonds de roulement | 548 |
+| Total | 670 | Total des ressources | 122 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 548 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -12399,15 +12410,15 @@ Personnel Fonctionnement Intervention Investissement Total
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 13 880 | Capacité d'autofinancement |  |
 | Investissement | 39 790 | Financement de l'actif par l'Etat | 35 311 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 5 500 |
 |  |  | Autres ressources | 3 195 |
 | Remboursement des dettes financières | 1 107 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 54 777 | Total des ressources | 44 005 |
-|  |  | Diminution du fonds de roulement | 10 771 |
+| Total | 54 777 | Total des ressources | 44 005 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 10 771 |
 <!-- /tableau -->
 
 <!-- tableau id=p326-t402 pages=326 -->
@@ -12492,15 +12503,15 @@ Personnel Fonctionnement Intervention Investissement Total
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 2 361 | Capacité d'autofinancement |  |
 | Investissement | 3 546 | Financement de l'actif par l'Etat | 2 410 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 2 | Augmentation des dettes financières | 40 |
-| Total Augmentation du fonds de roulement | 5 909 | Total des ressources | 2 450 |
-|  |  | Diminution du fonds de roulement | 3 459 |
+| Total | 5 909 | Total des ressources | 2 450 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 459 |
 <!-- /tableau -->
 
 <!-- p. 329 -->
@@ -12588,15 +12599,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 002 | Capacité d'autofinancement |  |
 | Investissement | 2 947 | Financement de l'actif par l'Etat | 282 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 3 949 | Total des ressources | 282 |
-|  |  | Diminution du fonds de roulement | 3 667 |
+| Total | 3 949 | Total des ressources | 282 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 667 |
 <!-- /tableau -->
 
 <!-- tableau id=p331-t402 pages=331 -->
@@ -12677,15 +12688,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 90 176 |
 | Investissement | 84 131 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 58 360 |
 | Remboursement des dettes financières | 1 434 | Augmentation des dettes financières |  |
-| Total | 85 565 | Total des ressources Diminution du fonds de roulement | 148 536 |
-| Augmentation du fonds de roulement | 62 971 |  |  |
+| Total | 85 565 | Total des ressources | 148 536 |
+| Augmentation du fonds de roulement | 62 971 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 334 -->
@@ -12776,15 +12787,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 966 | Capacité d'autofinancement |  |
 | Investissement | 1 010 | Financement de l'actif par l'Etat | 500 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 976 | Total des ressources | 500 |
-|  |  | Diminution du fonds de roulement | 1 476 |
+| Total | 1 976 | Total des ressources | 500 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 476 |
 <!-- /tableau -->
 
 <!-- tableau id=p336-t402 pages=336 -->
@@ -12871,15 +12882,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 2 518 |
 | Investissement | 11 964 | Financement de l'actif par l'Etat | 900 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 1 751 |
 |  |  | Autres ressources | 20 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 11 964 | Total des ressources | 5 189 |
-|  |  | Diminution du fonds de roulement | 6 775 |
+| Total | 11 964 | Total des ressources | 5 189 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 6 775 |
 <!-- /tableau -->
 
 <!-- p. 339 -->
@@ -12968,15 +12979,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 100 480 |
 | Investissement | 279 700 | Financement de l'actif par l'Etat | 91 150 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 57 530 |
 |  |  | Autres ressources | 10 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 279 700 | Total des ressources | 249 170 |
-|  |  | Diminution du fonds de roulement | 30 530 |
+| Total | 279 700 | Total des ressources | 249 170 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 30 530 |
 <!-- /tableau -->
 
 <!-- tableau id=p341-t402 pages=341 -->
@@ -13062,15 +13073,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 541 | Capacité d'autofinancement |  |
 | Investissement | 736 | Financement de l'actif par l'Etat | 78 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 1 660 |
 | Remboursement des dettes financières | 2 200 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 4 477 | Total des ressources | 1 738 |
-|  |  | Diminution du fonds de roulement | 2 739 |
+| Total | 4 477 | Total des ressources | 1 738 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 739 |
 <!-- /tableau -->
 
 <!-- p. 344 -->
@@ -13156,14 +13167,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 20 064 | Capacité d'autofinancement |  |
 | Investissement | 500 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 20 564 | Total des ressources Diminution du fonds de roulement | 20 564 |
+| Total | 20 564 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 20 564 |
 <!-- /tableau -->
 
 <!-- tableau id=p346-t402 pages=346 -->
@@ -13251,15 +13263,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 456 | Capacité d'autofinancement |  |
 | Investissement | 1 857 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 177 |
 | Remboursement des dettes financières | 22 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 335 | Total des ressources | 177 |
-|  |  | Diminution du fonds de roulement | 2 158 |
+| Total | 2 335 | Total des ressources | 177 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 158 |
 <!-- /tableau -->
 
 <!-- p. 349 -->
@@ -13346,15 +13358,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 126 080 |
 | Investissement | 274 441 | Financement de l'actif par l'Etat | 24 637 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 39 795 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 274 441 | Total des ressources | 190 512 |
-|  |  | Diminution du fonds de roulement | 83 928 |
+| Total | 274 441 | Total des ressources | 190 512 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 83 928 |
 <!-- /tableau -->
 
 <!-- tableau id=p351-t402 pages=351 -->
@@ -13441,15 +13453,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 109 | Capacité d'autofinancement |  |
 | Investissement | 5 157 | Financement de l'actif par l'Etat | 158 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 5 266 | Total des ressources | 158 |
-|  |  | Diminution du fonds de roulement | 5 108 |
+| Total | 5 266 | Total des ressources | 158 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 5 108 |
 <!-- /tableau -->
 
 <!-- p. 354 -->
@@ -13537,15 +13549,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 020 | Capacité d'autofinancement |  |
 | Investissement | 2 526 | Financement de l'actif par l'Etat | 789 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 8 | Augmentation des dettes financières | 21 |
-| Total Augmentation du fonds de roulement | 3 554 | Total des ressources | 810 |
-|  |  | Diminution du fonds de roulement | 2 744 |
+| Total | 3 554 | Total des ressources | 810 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 744 |
 <!-- /tableau -->
 
 <!-- tableau id=p356-t402 pages=356 -->
@@ -13630,15 +13642,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 789 | Capacité d'autofinancement |  |
 | Investissement | 8 951 | Financement de l'actif par l'Etat | 1 797 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 10 741 | Total des ressources | 1 797 |
-|  |  | Diminution du fonds de roulement | 8 943 |
+| Total | 10 741 | Total des ressources | 1 797 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 8 943 |
 <!-- /tableau -->
 
 <!-- p. 359 -->
@@ -13726,15 +13738,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 2 433 | Capacité d'autofinancement |  |
 | Investissement | 14 766 | Financement de l'actif par l'Etat | 6 167 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 523 |
 |  |  | Autres ressources | 60 |
 | Remboursement des dettes financières | 86 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 17 285 | Total des ressources | 6 750 |
-|  |  | Diminution du fonds de roulement | 10 535 |
+| Total | 17 285 | Total des ressources | 6 750 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 10 535 |
 <!-- /tableau -->
 
 <!-- tableau id=p361-t402 pages=361 -->
@@ -13821,15 +13833,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 37 454 | Capacité d'autofinancement |  |
 | Investissement | 20 180 | Financement de l'actif par l'Etat | 500 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 14 316 |
 |  |  | Autres ressources | 100 |
 | Remboursement des dettes financières | 11 043 | Augmentation des dettes financières | 10 |
-| Total Augmentation du fonds de roulement | 68 677 | Total des ressources | 14 926 |
-|  |  | Diminution du fonds de roulement | 53 751 |
+| Total | 68 677 | Total des ressources | 14 926 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 53 751 |
 <!-- /tableau -->
 
 <!-- p. 364 -->
@@ -13930,15 +13942,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 6 142 |
 | Investissement | 2 057 | Financement de l'actif par l'Etat | 471 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 1 065 |
 |  |  | Autres ressources | 134 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 2 057 | Total des ressources Diminution du fonds de roulement | 7 812 |
-| Augmentation du fonds de roulement | 5 755 |  |  |
+| Total | 2 057 | Total des ressources | 7 812 |
+| Augmentation du fonds de roulement | 5 755 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 367 -->
@@ -14026,15 +14038,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 121 | Capacité d'autofinancement |  |
 | Investissement | 944 | Financement de l'actif par l'Etat | 232 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 200 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 065 | Total des ressources | 432 |
-|  |  | Diminution du fonds de roulement | 633 |
+| Total | 1 065 | Total des ressources | 432 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 633 |
 <!-- /tableau -->
 
 <!-- tableau id=p369-t402 pages=369 -->
@@ -14122,15 +14134,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 427 |
 | Investissement | 2 828 | Financement de l'actif par l'Etat | 1 404 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 722 |
 |  |  | Autres ressources | 100 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 828 | Total des ressources | 2 653 |
-|  |  | Diminution du fonds de roulement | 175 |
+| Total | 2 828 | Total des ressources | 2 653 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 175 |
 <!-- /tableau -->
 
 <!-- p. 372 -->
@@ -14217,15 +14229,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 3 638 | Capacité d'autofinancement |  |
 | Investissement | 21 954 | Financement de l'actif par l'Etat | 1 956 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 2 381 |
 |  |  | Autres ressources | 150 |
 | Remboursement des dettes financières | 0 | Augmentation des dettes financières | 1 |
-| Total Augmentation du fonds de roulement | 25 593 | Total des ressources | 4 487 |
-|  |  | Diminution du fonds de roulement | 21 105 |
+| Total | 25 593 | Total des ressources | 4 487 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 21 105 |
 <!-- /tableau -->
 
 <!-- tableau id=p374-t402 pages=374 -->
@@ -14310,15 +14322,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 2 183 | Capacité d'autofinancement |  |
 | Investissement | 2 908 | Financement de l'actif par l'Etat | 2 553 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 18 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 26 | Augmentation des dettes financières | 26 |
-| Total Augmentation du fonds de roulement | 5 117 | Total des ressources | 2 597 |
-|  |  | Diminution du fonds de roulement | 2 520 |
+| Total | 5 117 | Total des ressources | 2 597 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 520 |
 <!-- /tableau -->
 
 <!-- p. 377 -->
@@ -14403,15 +14415,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 16 847 |
 | Investissement | 53 197 | Financement de l'actif par l'Etat | 17 883 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 6 596 |
 |  |  | Autres ressources | 276 |
 | Remboursement des dettes financières | 2 086 | Augmentation des dettes financières | 560 |
-| Total Augmentation du fonds de roulement | 55 283 | Total des ressources | 42 162 |
-|  |  | Diminution du fonds de roulement | 13 120 |
+| Total | 55 283 | Total des ressources | 42 162 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 13 120 |
 <!-- /tableau -->
 
 <!-- tableau id=p379-t402 pages=379 -->
@@ -14499,15 +14511,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 3 320 | Capacité d'autofinancement |  |
 | Investissement | 199 051 | Financement de l'actif par l'Etat | 30 684 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 63 521 |
 |  |  | Autres ressources | 10 060 |
 | Remboursement des dettes financières | 4 696 | Augmentation des dettes financières | 16 473 |
-| Total Augmentation du fonds de roulement | 207 068 | Total des ressources | 120 738 |
-|  |  | Diminution du fonds de roulement | 86 330 |
+| Total | 207 068 | Total des ressources | 120 738 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 86 330 |
 <!-- /tableau -->
 
 <!-- p. 382 -->
@@ -14609,15 +14621,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 752 | Capacité d'autofinancement |  |
 | Investissement | 5 926 | Financement de l'actif par l'Etat | 1 557 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 151 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 6 678 | Total des ressources | 1 708 |
-|  |  | Diminution du fonds de roulement | 4 970 |
+| Total | 6 678 | Total des ressources | 1 708 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 4 970 |
 <!-- /tableau -->
 
 <!-- p. 385 -->
@@ -14701,15 +14713,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 623 | Capacité d'autofinancement |  |
 | Investissement | 4 875 | Financement de l'actif par l'Etat | 1 460 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 5 498 | Total des ressources | 1 460 |
-|  |  | Diminution du fonds de roulement | 4 038 |
+| Total | 5 498 | Total des ressources | 1 460 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 4 038 |
 <!-- /tableau -->
 
 <!-- tableau id=p387-t402 pages=387 -->
@@ -14797,15 +14809,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 3 637 |
 | Investissement | 7 244 | Financement de l'actif par l'Etat | 3 824 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 350 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 7 244 | Total des ressources Diminution du fonds de roulement | 7 812 |
-| Augmentation du fonds de roulement | 568 |  |  |
+| Total | 7 244 | Total des ressources | 7 812 |
+| Augmentation du fonds de roulement | 568 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 390 -->
@@ -14895,15 +14907,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 315 | Capacité d'autofinancement |  |
 | Investissement | 1 656 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 7 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 971 | Total des ressources | 7 |
-|  |  | Diminution du fonds de roulement | 1 964 |
+| Total | 1 971 | Total des ressources | 7 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 964 |
 <!-- /tableau -->
 
 <!-- tableau id=p392-t402 pages=392 -->
@@ -14987,15 +14999,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 78 373 | Capacité d'autofinancement |  |
 | Investissement | 3 790 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 5 | Augmentation des dettes financières | 5 |
-| Total Augmentation du fonds de roulement | 82 167 | Total des ressources | 5 |
-|  |  | Diminution du fonds de roulement | 82 162 |
+| Total | 82 167 | Total des ressources | 5 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 82 162 |
 <!-- /tableau -->
 
 <!-- p. 395 -->
@@ -15084,15 +15096,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 886 |
 | Investissement | 1 600 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 20 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 600 | Total des ressources | 906 |
-|  |  | Diminution du fonds de roulement | 694 |
+| Total | 1 600 | Total des ressources | 906 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 694 |
 <!-- /tableau -->
 
 <!-- tableau id=p397-t402 pages=397 -->
@@ -15178,15 +15190,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 773 |
 | Investissement | 5 522 | Financement de l'actif par l'Etat | 2 805 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 116 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 75 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 5 597 | Total des ressources | 3 693 |
-|  |  | Diminution du fonds de roulement | 1 903 |
+| Total | 5 597 | Total des ressources | 3 693 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 903 |
 <!-- /tableau -->
 
 <!-- p. 400 -->
@@ -15277,15 +15289,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 684 | Capacité d'autofinancement |  |
 | Investissement | 4 531 | Financement de l'actif par l'Etat | 490 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 39 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 6 214 | Total des ressources | 529 |
-|  |  | Diminution du fonds de roulement | 5 685 |
+| Total | 6 214 | Total des ressources | 529 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 5 685 |
 <!-- /tableau -->
 
 <!-- tableau id=p402-t402 pages=402 -->
@@ -15370,15 +15382,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 519 | Capacité d'autofinancement |  |
 | Investissement | 1 679 | Financement de l'actif par l'Etat | 843 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 1 279 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 198 | Total des ressources | 2 122 |
-|  |  | Diminution du fonds de roulement | 76 |
+| Total | 2 198 | Total des ressources | 2 122 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 76 |
 <!-- /tableau -->
 
 <!-- p. 405 -->
@@ -15465,15 +15477,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 381 | Capacité d'autofinancement |  |
 | Investissement | 491 | Financement de l'actif par l'Etat | 296 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 872 | Total des ressources | 296 |
-|  |  | Diminution du fonds de roulement | 576 |
+| Total | 872 | Total des ressources | 296 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 576 |
 <!-- /tableau -->
 
 <!-- tableau id=p407-t402 pages=407 -->
@@ -15550,16 +15562,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget | Ressources | Budget |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
-|  | Initial |  | Initial |
-|  | 2025 |  | 2025 |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
 | Investissement |  | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Total |  | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -15604,14 +15615,15 @@ Personnel Fonctionnement Intervention Investissement Total
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 1 933 |
 | Investissement |  | Financement de l'actif par l'Etat | 1 890 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 3 823 | Total des ressources Diminution du fonds de roulement | 3 823 |
+| Total |  | Total des ressources | 3 823 |
+| Augmentation du fonds de roulement | 3 823 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p411-t402 pages=411 -->
@@ -15690,15 +15702,15 @@ Personnel Fonctionnement Intervention Investissement Total
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 74 |
 | Investissement | 1 492 | Financement de l'actif par l'Etat | 986 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 492 | Total des ressources | 1 059 |
-|  |  | Diminution du fonds de roulement | 433 |
+| Total | 1 492 | Total des ressources | 1 059 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 433 |
 <!-- /tableau -->
 
 <!-- p. 414 -->
@@ -15785,15 +15797,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 529 | Capacité d'autofinancement |  |
 | Investissement | 2 976 | Financement de l'actif par l'Etat | 2 300 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 3 505 | Total des ressources | 2 300 |
-|  |  | Diminution du fonds de roulement | 1 205 |
+| Total | 3 505 | Total des ressources | 2 300 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 205 |
 <!-- /tableau -->
 
 <!-- tableau id=p416-t402 pages=416 -->
@@ -15879,15 +15891,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 2 464 |
 | Investissement | 11 513 | Financement de l'actif par l'Etat | 4 684 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 2 876 |
 |  |  | Autres ressources | 1 541 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 11 513 | Total des ressources Diminution du fonds de roulement | 11 565 |
-| Augmentation du fonds de roulement | 52 |  |  |
+| Total | 11 513 | Total des ressources | 11 565 |
+| Augmentation du fonds de roulement | 52 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 419 -->
@@ -15978,15 +15990,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 3 264 |
 | Investissement | 5 873 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 850 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 83 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 5 956 | Total des ressources | 4 114 |
-|  |  | Diminution du fonds de roulement | 1 842 |
+| Total | 5 956 | Total des ressources | 4 114 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 842 |
 <!-- /tableau -->
 
 <!-- tableau id=p421-t402 pages=421 -->
@@ -16074,15 +16086,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 420 | Capacité d'autofinancement |  |
 | Investissement | 9 295 | Financement de l'actif par l'Etat | 4 316 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 12 654 |
 |  |  | Autres ressources | 711 |
 | Remboursement des dettes financières | 16 569 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 27 284 | Total des ressources | 17 681 |
-|  |  | Diminution du fonds de roulement | 9 603 |
+| Total | 27 284 | Total des ressources | 17 681 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 9 603 |
 <!-- /tableau -->
 
 <!-- p. 424 -->
@@ -16172,15 +16184,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 916 | Capacité d'autofinancement |  |
 | Investissement | 20 746 | Financement de l'actif par l'Etat | 9 712 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 21 662 | Total des ressources | 9 712 |
-|  |  | Diminution du fonds de roulement | 11 949 |
+| Total | 21 662 | Total des ressources | 9 712 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 11 949 |
 <!-- /tableau -->
 
 <!-- tableau id=p426-t402 pages=426 -->
@@ -16265,15 +16277,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 1 757 |
 | Investissement | 6 824 | Financement de l'actif par l'Etat | 1 052 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 1 112 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 6 824 | Total des ressources | 3 922 |
-|  |  | Diminution du fonds de roulement | 2 902 |
+| Total | 6 824 | Total des ressources | 3 922 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 902 |
 <!-- /tableau -->
 
 <!-- p. 429 -->
@@ -16363,15 +16375,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 97 | Capacité d'autofinancement |  |
 | Investissement | 4 464 | Financement de l'actif par l'Etat | 400 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 671 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 5 232 | Total des ressources | 400 |
-|  |  | Diminution du fonds de roulement | 4 832 |
+| Total | 5 232 | Total des ressources | 400 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 4 832 |
 <!-- /tableau -->
 
 <!-- tableau id=p431-t402 pages=431 -->
@@ -16456,15 +16468,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 235 | Capacité d'autofinancement |  |
 | Investissement | 4 300 | Financement de l'actif par l'Etat | 2 974 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 5 535 | Total des ressources | 2 974 |
-|  |  | Diminution du fonds de roulement | 2 561 |
+| Total | 5 535 | Total des ressources | 2 974 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 561 |
 <!-- /tableau -->
 
 <!-- p. 434 -->
@@ -16554,15 +16566,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 991 | Capacité d'autofinancement |  |
 | Investissement | 8 673 | Financement de l'actif par l'Etat | 7 866 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 3 |
 |  |  | Autres ressources | 458 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 10 664 | Total des ressources | 8 327 |
-|  |  | Diminution du fonds de roulement | 2 337 |
+| Total | 10 664 | Total des ressources | 8 327 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 337 |
 <!-- /tableau -->
 
 <!-- tableau id=p436-t402 pages=436 -->
@@ -16647,15 +16659,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 3 047 |
 | Investissement | 125 005 | Financement de l'actif par l'Etat | 75 862 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 24 346 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 125 005 | Total des ressources | 103 255 |
-|  |  | Diminution du fonds de roulement | 21 750 |
+| Total | 125 005 | Total des ressources | 103 255 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 21 750 |
 <!-- /tableau -->
 
 <!-- p. 439 -->
@@ -16740,14 +16752,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 490 | Capacité d'autofinancement |  |
 | Investissement | 880 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 370 | Total des ressources Diminution du fonds de roulement | 2 370 |
+| Total | 2 370 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 370 |
 <!-- /tableau -->
 
 <!-- tableau id=p441-t402 pages=441 -->
@@ -16832,15 +16845,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 17 175 |
 | Investissement | 61 264 | Financement de l'actif par l'Etat | 2 479 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 195 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 61 264 | Total des ressources | 19 848 |
-|  |  | Diminution du fonds de roulement | 41 415 |
+| Total | 61 264 | Total des ressources | 19 848 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 41 415 |
 <!-- /tableau -->
 
 <!-- p. 444 -->
@@ -16930,15 +16943,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 473 | Capacité d'autofinancement |  |
 | Investissement | 12 357 | Financement de l'actif par l'Etat | 8 871 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 100 |
 |  |  | Autres ressources | 460 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 12 830 | Total des ressources | 9 431 |
-|  |  | Diminution du fonds de roulement | 3 399 |
+| Total | 12 830 | Total des ressources | 9 431 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 399 |
 <!-- /tableau -->
 
 <!-- tableau id=p446-t402 pages=446 -->
@@ -17026,14 +17039,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 262 | Capacité d'autofinancement |  |
 | Investissement | 70 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 331 | Total des ressources Diminution du fonds de roulement | 331 |
+| Total | 331 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 331 |
 <!-- /tableau -->
 
 <!-- p. 449 -->
@@ -17119,15 +17133,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 2 439 |
 | Investissement | 7 258 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 7 258 | Total des ressources | 2 439 |
-|  |  | Diminution du fonds de roulement | 4 819 |
+| Total | 7 258 | Total des ressources | 2 439 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 4 819 |
 <!-- /tableau -->
 
 <!-- tableau id=p451-t402 pages=451 -->
@@ -17206,14 +17220,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 185 860 | Capacité d'autofinancement |  |
 | Investissement |  | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 185 860 | Total des ressources Diminution du fonds de roulement | 185 860 |
+| Total | 185 860 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 185 860 |
 <!-- /tableau -->
 
 <!-- p. 454 -->
@@ -17300,14 +17315,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 462 155 | Capacité d'autofinancement |  |
 | Investissement | 3 178 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 465 333 | Total des ressources Diminution du fonds de roulement | 465 333 |
+| Total | 465 333 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 465 333 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -17349,15 +17365,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 166 500 |
 | Investissement | 313 000 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 313 000 | Total des ressources | 166 500 |
-|  |  | Diminution du fonds de roulement | 146 500 |
+| Total | 313 000 | Total des ressources | 166 500 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 146 500 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -17401,15 +17417,15 @@ Personnel Fonctionnement Intervention Investissement Total
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 188 916 | Capacité d'autofinancement |  |
 | Investissement | 13 595 | Financement de l'actif par l'Etat | 9 814 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 202 510 | Total des ressources | 9 814 |
-|  |  | Diminution du fonds de roulement | 192 696 |
+| Total | 202 510 | Total des ressources | 9 814 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 192 696 |
 <!-- /tableau -->
 
 <!-- tableau id=p459-t402 pages=459 -->
@@ -17513,15 +17529,15 @@ Personnel Fonctionnement Intervention Investissement Total
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 79 |
 | Investissement | 1 500 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 500 | Total des ressources | 79 |
-|  |  | Diminution du fonds de roulement | 1 421 |
+| Total | 1 500 | Total des ressources | 79 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 421 |
 <!-- /tableau -->
 
 <!-- tableau id=p462-t402 pages=462 -->
@@ -17610,15 +17626,15 @@ Personnel Fonctionnement Intervention Investissement Total
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 045 | Capacité d'autofinancement |  |
 | Investissement | 3 628 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 3 910 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 4 673 | Total des ressources | 3 910 |
-|  |  | Diminution du fonds de roulement | 763 |
+| Total | 4 673 | Total des ressources | 3 910 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 763 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -17670,14 +17686,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 535 | Capacité d'autofinancement |  |
 | Investissement | 116 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 651 | Total des ressources Diminution du fonds de roulement | 651 |
+| Total | 651 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 651 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -17722,15 +17739,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 279 | Capacité d'autofinancement |  |
 | Investissement | 572 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 289 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 851 | Total des ressources | 289 |
-|  |  | Diminution du fonds de roulement | 1 562 |
+| Total | 1 851 | Total des ressources | 289 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 562 |
 <!-- /tableau -->
 
 <!-- p. 468 -->
@@ -17820,14 +17837,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 267 |
 | Investissement |  | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 267 | Total des ressources Diminution du fonds de roulement | 267 |
+| Total |  | Total des ressources | 267 |
+| Augmentation du fonds de roulement | 267 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -17873,15 +17891,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 1 106 |
 | Investissement | 6 000 | Financement de l'actif par l'Etat | 3 341 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 6 000 | Total des ressources | 4 446 |
-|  |  | Diminution du fonds de roulement | 1 554 |
+| Total | 6 000 | Total des ressources | 4 446 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 554 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -17930,15 +17948,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 470 | Capacité d'autofinancement |  |
 | Investissement | 2 681 | Financement de l'actif par l'Etat | 2 681 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 3 151 | Total des ressources | 2 681 |
-|  |  | Diminution du fonds de roulement | 470 |
+| Total | 3 151 | Total des ressources | 2 681 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 470 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -17986,15 +18004,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 21 807 |
 | Investissement | 56 544 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 3 854 |
 |  |  | Autres ressources | 4 526 |
 | Remboursement des dettes financières | 402 | Augmentation des dettes financières | 140 |
-| Total Augmentation du fonds de roulement | 56 946 | Total des ressources | 30 327 |
-|  |  | Diminution du fonds de roulement | 26 619 |
+| Total | 56 946 | Total des ressources | 30 327 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 26 619 |
 <!-- /tableau -->
 
 <!-- p. 475 -->
@@ -18081,13 +18099,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois › Insuffisance d'autofinancement | Budget › Initial › 2025 | Ressources › Capacité d'autofinancement | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
+| Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
 | Investissement | 24 | Financement de l'actif par l'Etat | 24 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 24 | Total des ressources Diminution du fonds de roulement | 24 |
+| Total | 24 | Total des ressources | 24 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -18138,15 +18158,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 74 |
 | Investissement | 13 491 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 115 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 13 491 | Total des ressources | 189 |
-|  |  | Diminution du fonds de roulement | 13 302 |
+| Total | 13 491 | Total des ressources | 189 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 13 302 |
 <!-- /tableau -->
 
 <!-- p. 479 -->
@@ -18247,15 +18267,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 15 860 |
 | Investissement | 29 730 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 1 354 |
 |  |  | Autres ressources | 14 747 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 29 730 | Total des ressources Diminution du fonds de roulement | 31 961 |
-| Augmentation du fonds de roulement | 2 231 |  |  |
+| Total | 29 730 | Total des ressources | 31 961 |
+| Augmentation du fonds de roulement | 2 231 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -18310,15 +18330,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 8 869 |
 | Investissement | 77 546 | Financement de l'actif par l'Etat | 161 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 22 600 |
 |  |  | Autres ressources | 305 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 77 546 | Total des ressources | 31 934 |
-|  |  | Diminution du fonds de roulement | 45 612 |
+| Total | 77 546 | Total des ressources | 31 934 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 45 612 |
 <!-- /tableau -->
 
 <!-- tableau id=p483-t402 pages=483 -->
@@ -18402,15 +18422,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 8 879 |
 | Investissement | 29 016 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 3 396 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 29 016 | Total des ressources | 12 275 |
-|  |  | Diminution du fonds de roulement | 16 741 |
+| Total | 29 016 | Total des ressources | 12 275 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 16 741 |
 <!-- /tableau -->
 
 <!-- p. 486 -->
@@ -18500,15 +18520,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 518 |
 | Investissement | 228 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 228 | Total des ressources Diminution du fonds de roulement | 518 |
-| Augmentation du fonds de roulement | 290 |  |  |
+| Total | 228 | Total des ressources | 518 |
+| Augmentation du fonds de roulement | 290 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p488-t402 pages=488 -->
@@ -18589,14 +18609,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 032 | Capacité d'autofinancement |  |
 | Investissement | 819 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 850 | Total des ressources Diminution du fonds de roulement | 1 850 |
+| Total | 1 850 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 850 |
 <!-- /tableau -->
 
 <!-- p. 491 -->
@@ -18691,14 +18712,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 8 382 | Capacité d'autofinancement |  |
 | Investissement | 1 168 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 9 550 | Total des ressources Diminution du fonds de roulement | 9 550 |
+| Total | 9 550 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 9 550 |
 <!-- /tableau -->
 
 <!-- tableau id=p493-t416 pages=493 -->
@@ -18789,15 +18811,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 083 | Capacité d'autofinancement |  |
 | Investissement | 2 354 | Financement de l'actif par l'Etat | 350 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 1 379 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 3 436 | Total des ressources | 1 729 |
-|  |  | Diminution du fonds de roulement | 1 708 |
+| Total | 3 436 | Total des ressources | 1 729 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 708 |
 <!-- /tableau -->
 
 <!-- p. 496 -->
@@ -18882,15 +18904,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 2 501 | Capacité d'autofinancement |  |
 | Investissement | 8 860 | Financement de l'actif par l'Etat | 300 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 11 361 | Total des ressources | 300 |
-|  |  | Diminution du fonds de roulement | 11 061 |
+| Total | 11 361 | Total des ressources | 300 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 11 061 |
 <!-- /tableau -->
 
 <!-- tableau id=p498-t402 pages=498 -->
@@ -18976,15 +18998,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 180 | Capacité d'autofinancement |  |
 | Investissement | 461 | Financement de l'actif par l'Etat | 5 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 641 | Total des ressources | 5 |
-|  |  | Diminution du fonds de roulement | 636 |
+| Total | 641 | Total des ressources | 5 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 636 |
 <!-- /tableau -->
 
 <!-- p. 501 -->
@@ -19072,15 +19094,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 169 | Capacité d'autofinancement |  |
 | Investissement | 25 419 | Financement de l'actif par l'Etat | 11 669 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 101 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 26 589 | Total des ressources | 11 770 |
-|  |  | Diminution du fonds de roulement | 14 819 |
+| Total | 26 589 | Total des ressources | 11 770 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 14 819 |
 <!-- /tableau -->
 
 <!-- tableau id=p503-t402 pages=503 -->
@@ -19165,15 +19187,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 85 | Capacité d'autofinancement |  |
 | Investissement | 468 | Financement de l'actif par l'Etat | 93 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 553 | Total des ressources | 93 |
-|  |  | Diminution du fonds de roulement | 460 |
+| Total | 553 | Total des ressources | 93 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 460 |
 <!-- /tableau -->
 
 <!-- p. 506 -->
@@ -19257,14 +19279,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 34 745 | Capacité d'autofinancement |  |
 | Investissement | 7 041 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 41 786 | Total des ressources Diminution du fonds de roulement | 41 786 |
+| Total | 41 786 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 41 786 |
 <!-- /tableau -->
 
 <!-- tableau id=p508-t402 pages=508 -->
@@ -19346,15 +19369,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 26 701 |
 | Investissement | 85 957 | Financement de l'actif par l'Etat | 14 000 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 26 000 |
 |  |  | Autres ressources | 1 000 |
 | Remboursement des dettes financières | 25 | Augmentation des dettes financières | 100 |
-| Total Augmentation du fonds de roulement | 85 982 | Total des ressources | 67 801 |
-|  |  | Diminution du fonds de roulement | 18 181 |
+| Total | 85 982 | Total des ressources | 67 801 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 18 181 |
 <!-- /tableau -->
 
 <!-- p. 511 -->
@@ -19443,15 +19466,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 8 178 | Capacité d'autofinancement |  |
 | Investissement | 4 761 | Financement de l'actif par l'Etat | 1 628 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 12 939 | Total des ressources | 1 628 |
-|  |  | Diminution du fonds de roulement | 11 311 |
+| Total | 12 939 | Total des ressources | 1 628 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 11 311 |
 <!-- /tableau -->
 
 <!-- tableau id=p513-t402 pages=513 -->
@@ -19536,15 +19559,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 41 881 | Capacité d'autofinancement |  |
 | Investissement | 17 141 | Financement de l'actif par l'Etat | 287 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 2 932 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 59 022 | Total des ressources | 3 219 |
-|  |  | Diminution du fonds de roulement | 55 803 |
+| Total | 59 022 | Total des ressources | 3 219 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 55 803 |
 <!-- /tableau -->
 
 <!-- p. 516 -->
@@ -19635,15 +19658,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 845 |
 | Investissement | 600 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 600 | Total des ressources Diminution du fonds de roulement | 845 |
-| Augmentation du fonds de roulement | 245 |  |  |
+| Total | 600 | Total des ressources | 845 |
+| Augmentation du fonds de roulement | 245 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p518-t402 pages=518 -->
@@ -19738,15 +19761,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 57 576 | Capacité d'autofinancement |  |
 | Investissement | 42 000 | Financement de l'actif par l'Etat | 2 300 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 9 650 |
 |  |  | Autres ressources | 25 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 99 576 | Total des ressources | 11 975 |
-|  |  | Diminution du fonds de roulement | 87 601 |
+| Total | 99 576 | Total des ressources | 11 975 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 87 601 |
 <!-- /tableau -->
 
 <!-- p. 521 -->
@@ -19835,14 +19858,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 593 | Capacité d'autofinancement |  |
 | Investissement | 1 747 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 3 340 | Total des ressources Diminution du fonds de roulement | 3 340 |
+| Total | 3 340 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 340 |
 <!-- /tableau -->
 
 <!-- tableau id=p523-t402 pages=523 -->
@@ -19929,15 +19953,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 1 954 |
 | Investissement | 675 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 675 | Total des ressources Diminution du fonds de roulement | 1 954 |
-| Augmentation du fonds de roulement | 1 279 |  |  |
+| Total | 675 | Total des ressources | 1 954 |
+| Augmentation du fonds de roulement | 1 279 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 526 -->
@@ -20018,14 +20042,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 660 | Capacité d'autofinancement |  |
 | Investissement | 488 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 148 | Total des ressources Diminution du fonds de roulement | 2 148 |
+| Total | 2 148 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 148 |
 <!-- /tableau -->
 
 <!-- tableau id=p528-t402 pages=528 -->
@@ -20105,14 +20130,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 713 | Capacité d'autofinancement |  |
 | Investissement | 2 415 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 4 128 | Total des ressources Diminution du fonds de roulement | 4 128 |
+| Total | 4 128 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 4 128 |
 <!-- /tableau -->
 
 <!-- p. 531 -->
@@ -20200,15 +20226,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 2 830 |
 | Investissement | 1 810 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 1 810 | Total des ressources Diminution du fonds de roulement | 2 830 |
-| Augmentation du fonds de roulement | 1 020 |  |  |
+| Total | 1 810 | Total des ressources | 2 830 |
+| Augmentation du fonds de roulement | 1 020 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p533-t402 pages=533 -->
@@ -20289,15 +20315,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 282 |
 | Investissement | 3 884 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 3 884 | Total des ressources | 282 |
-|  |  | Diminution du fonds de roulement | 3 602 |
+| Total | 3 884 | Total des ressources | 282 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 602 |
 <!-- /tableau -->
 
 <!-- p. 536 -->
@@ -20382,15 +20408,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 6 114 |
 | Investissement | 16 489 | Financement de l'actif par l'Etat | 89 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 47 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 16 489 | Total des ressources | 6 250 |
-|  |  | Diminution du fonds de roulement | 10 239 |
+| Total | 16 489 | Total des ressources | 6 250 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 10 239 |
 <!-- /tableau -->
 
 <!-- tableau id=p538-t402 pages=538 -->
@@ -20479,15 +20505,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 3 164 |
 | Investissement | 9 445 | Financement de l'actif par l'Etat | 8 178 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 679 |
 | Remboursement des dettes financières | 1 425 | Augmentation des dettes financières |  |
-| Total | 10 870 | Total des ressources Diminution du fonds de roulement | 12 021 |
-| Augmentation du fonds de roulement | 1 151 |  |  |
+| Total | 10 870 | Total des ressources | 12 021 |
+| Augmentation du fonds de roulement | 1 151 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 541 -->
@@ -20575,15 +20601,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 3 215 |
 | Investissement | 1 738 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 1 425 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 1 738 | Total des ressources Diminution du fonds de roulement | 4 640 |
-| Augmentation du fonds de roulement | 2 902 |  |  |
+| Total | 1 738 | Total des ressources | 4 640 |
+| Augmentation du fonds de roulement | 2 902 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p543-t402 pages=543 -->
@@ -20668,15 +20694,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 3 670 |
 | Investissement | 8 258 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 2 800 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 8 258 | Total des ressources | 6 470 |
-|  |  | Diminution du fonds de roulement | 1 788 |
+| Total | 8 258 | Total des ressources | 6 470 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 788 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -20726,15 +20752,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 1 277 |
 | Investissement | 5 688 | Financement de l'actif par l'Etat | 4 042 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 5 688 | Total des ressources | 5 319 |
-|  |  | Diminution du fonds de roulement | 369 |
+| Total | 5 688 | Total des ressources | 5 319 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 369 |
 <!-- /tableau -->
 
 <!-- tableau id=p547-t402 pages=547 -->
@@ -20820,15 +20846,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 10 655 |
 | Investissement | 30 444 | Financement de l'actif par l'Etat | 11 095 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 50 |
 |  |  | Autres ressources | 367 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 30 444 | Total des ressources | 22 167 |
-|  |  | Diminution du fonds de roulement | 8 277 |
+| Total | 30 444 | Total des ressources | 22 167 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 8 277 |
 <!-- /tableau -->
 
 <!-- p. 550 -->
@@ -20920,15 +20946,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 107 |
 | Investissement | 287 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 287 | Total des ressources | 107 |
-|  |  | Diminution du fonds de roulement | 180 |
+| Total | 287 | Total des ressources | 107 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 180 |
 <!-- /tableau -->
 
 <!-- tableau id=p552-t402 pages=552 -->
@@ -21011,15 +21037,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 199 |
 | Investissement | 3 264 | Financement de l'actif par l'Etat | 388 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 3 264 | Total des ressources | 587 |
-|  |  | Diminution du fonds de roulement | 2 677 |
+| Total | 3 264 | Total des ressources | 587 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 677 |
 <!-- /tableau -->
 
 <!-- p. 555 -->
@@ -21107,15 +21133,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 4 756 |
 | Investissement | 28 960 | Financement de l'actif par l'Etat | 1 473 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 1 284 |
 |  |  | Autres ressources | 5 980 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 28 960 | Total des ressources | 13 493 |
-|  |  | Diminution du fonds de roulement | 15 467 |
+| Total | 28 960 | Total des ressources | 13 493 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 15 467 |
 <!-- /tableau -->
 
 <!-- tableau id=p557-t402 pages=557 -->
@@ -21201,15 +21227,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 881 | Capacité d'autofinancement |  |
 | Investissement | 7 022 | Financement de l'actif par l'Etat | 9 280 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 150 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 7 903 | Total des ressources Diminution du fonds de roulement | 9 430 |
-| Augmentation du fonds de roulement | 1 527 |  |  |
+| Total | 7 903 | Total des ressources | 9 430 |
+| Augmentation du fonds de roulement | 1 527 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 560 -->
@@ -21296,15 +21322,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 144 | Capacité d'autofinancement |  |
 | Investissement | 13 875 | Financement de l'actif par l'Etat | 11 813 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 1 100 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 14 018 | Total des ressources | 12 913 |
-|  |  | Diminution du fonds de roulement | 1 106 |
+| Total | 14 018 | Total des ressources | 12 913 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 106 |
 <!-- /tableau -->
 
 <!-- tableau id=p562-t402 pages=562 -->
@@ -21409,15 +21435,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 2 279 | Capacité d'autofinancement |  |
 | Investissement | 4 929 | Financement de l'actif par l'Etat | 1 175 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 558 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 7 208 | Total des ressources | 1 733 |
-|  |  | Diminution du fonds de roulement | 5 475 |
+| Total | 7 208 | Total des ressources | 1 733 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 5 475 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -21462,15 +21488,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 12 104 |
 | Investissement | 54 726 | Financement de l'actif par l'Etat | 4 778 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 25 008 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 54 726 | Total des ressources | 41 891 |
-|  |  | Diminution du fonds de roulement | 12 835 |
+| Total | 54 726 | Total des ressources | 41 891 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 12 835 |
 <!-- /tableau -->
 
 <!-- p. 567 -->
@@ -21561,15 +21587,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 206 |
 | Investissement | 6 991 | Financement de l'actif par l'Etat | 4 070 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 6 991 | Total des ressources | 4 276 |
-|  |  | Diminution du fonds de roulement | 2 715 |
+| Total | 6 991 | Total des ressources | 4 276 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 715 |
 <!-- /tableau -->
 
 <!-- tableau id=p569-t402 pages=569 -->
@@ -21654,15 +21680,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 171 |
 | Investissement | 100 | Financement de l'actif par l'Etat | 51 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 100 | Total des ressources Diminution du fonds de roulement | 222 |
-| Augmentation du fonds de roulement | 122 |  |  |
+| Total | 100 | Total des ressources | 222 |
+| Augmentation du fonds de roulement | 122 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 572 -->
@@ -21750,15 +21776,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 5 890 | Capacité d'autofinancement |  |
 | Investissement | 6 720 | Financement de l'actif par l'Etat | 9 006 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 12 610 | Total des ressources | 9 006 |
-|  |  | Diminution du fonds de roulement | 3 604 |
+| Total | 12 610 | Total des ressources | 9 006 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 604 |
 <!-- /tableau -->
 
 <!-- tableau id=p574-t402 pages=574 -->
@@ -21843,15 +21869,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 255 |
 | Investissement | 1 552 | Financement de l'actif par l'Etat | 500 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 552 | Total des ressources | 755 |
-|  |  | Diminution du fonds de roulement | 797 |
+| Total | 1 552 | Total des ressources | 755 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 797 |
 <!-- /tableau -->
 
 <!-- p. 577 -->
@@ -21936,15 +21962,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 212 | Capacité d'autofinancement |  |
 | Investissement | 1 745 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 668 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 957 | Total des ressources | 668 |
-|  |  | Diminution du fonds de roulement | 1 289 |
+| Total | 1 957 | Total des ressources | 668 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 289 |
 <!-- /tableau -->
 
 <!-- tableau id=p579-t402 pages=579 -->
@@ -22028,15 +22054,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 11 766 |
 | Investissement | 22 187 | Financement de l'actif par l'Etat | 500 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 50 |
 |  |  | Autres ressources | 400 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 22 187 | Total des ressources | 12 716 |
-|  |  | Diminution du fonds de roulement | 9 471 |
+| Total | 22 187 | Total des ressources | 12 716 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 9 471 |
 <!-- /tableau -->
 
 <!-- p. 582 -->
@@ -22125,14 +22151,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 235 | Capacité d'autofinancement |  |
 | Investissement | 169 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 404 | Total des ressources Diminution du fonds de roulement | 404 |
+| Total | 404 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 404 |
 <!-- /tableau -->
 
 <!-- tableau id=p584-t402 pages=584 -->
@@ -22213,15 +22240,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 14 232 | Capacité d'autofinancement |  |
 | Investissement | 9 130 | Financement de l'actif par l'Etat | 8 883 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 23 362 | Total des ressources | 8 883 |
-|  |  | Diminution du fonds de roulement | 14 479 |
+| Total | 23 362 | Total des ressources | 8 883 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 14 479 |
 <!-- /tableau -->
 
 <!-- p. 587 -->
@@ -22310,15 +22337,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 6 156 | Capacité d'autofinancement |  |
 | Investissement | 1 360 | Financement de l'actif par l'Etat | 1 763 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 7 516 | Total des ressources | 1 763 |
-|  |  | Diminution du fonds de roulement | 5 754 |
+| Total | 7 516 | Total des ressources | 1 763 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 5 754 |
 <!-- /tableau -->
 
 <!-- tableau id=p589-t402 pages=589 -->
@@ -22401,15 +22428,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 5 325 | Capacité d'autofinancement |  |
 | Investissement | 1 056 | Financement de l'actif par l'Etat | 614 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 10 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 6 381 | Total des ressources | 624 |
-|  |  | Diminution du fonds de roulement | 5 757 |
+| Total | 6 381 | Total des ressources | 624 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 5 757 |
 <!-- /tableau -->
 
 <!-- p. 592 -->
@@ -22501,15 +22528,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 21 370 |
 | Investissement | 95 645 | Financement de l'actif par l'Etat | 11 536 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 36 000 |
 | Remboursement des dettes financières | 10 | Augmentation des dettes financières | 10 |
-| Total Augmentation du fonds de roulement | 95 655 | Total des ressources | 68 915 |
-|  |  | Diminution du fonds de roulement | 26 739 |
+| Total | 95 655 | Total des ressources | 68 915 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 26 739 |
 <!-- /tableau -->
 
 <!-- tableau id=p594-t402 pages=594 -->
@@ -22592,15 +22619,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 40 481 |
 | Investissement | 61 259 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 20 426 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 61 259 | Total des ressources | 60 907 |
-|  |  | Diminution du fonds de roulement | 352 |
+| Total | 61 259 | Total des ressources | 60 907 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 352 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -22655,15 +22682,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 3 306 |
 | Investissement | 4 394 | Financement de l'actif par l'Etat | 2 483 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 2 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 4 394 | Total des ressources Diminution du fonds de roulement | 5 791 |
-| Augmentation du fonds de roulement | 1 396 |  |  |
+| Total | 4 394 | Total des ressources | 5 791 |
+| Augmentation du fonds de roulement | 1 396 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p598-t402 pages=598 -->
@@ -22749,15 +22776,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 465 | Capacité d'autofinancement |  |
 | Investissement | 2 469 | Financement de l'actif par l'Etat | 1 573 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 500 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 934 | Total des ressources | 2 073 |
-|  |  | Diminution du fonds de roulement | 862 |
+| Total | 2 934 | Total des ressources | 2 073 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 862 |
 <!-- /tableau -->
 
 <!-- p. 601 -->
@@ -22845,15 +22872,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 7 037 |
 | Investissement | 45 214 | Financement de l'actif par l'Etat | 4 725 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 10 145 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 45 214 | Total des ressources | 21 907 |
-|  |  | Diminution du fonds de roulement | 23 307 |
+| Total | 45 214 | Total des ressources | 21 907 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 23 307 |
 <!-- /tableau -->
 
 <!-- tableau id=p603-t402 pages=603 -->
@@ -22939,15 +22966,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 9 976 |
 | Investissement | 42 945 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 51 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 3 776 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 46 721 | Total des ressources | 10 027 |
-|  |  | Diminution du fonds de roulement | 36 694 |
+| Total | 46 721 | Total des ressources | 10 027 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 36 694 |
 <!-- /tableau -->
 
 <!-- p. 606 -->
@@ -23035,14 +23062,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 950 | Capacité d'autofinancement |  |
 | Investissement | 5 068 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 6 018 | Total des ressources Diminution du fonds de roulement | 6 018 |
+| Total | 6 018 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 6 018 |
 <!-- /tableau -->
 
 <!-- tableau id=p608-t402 pages=608 -->
@@ -23128,15 +23156,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 32 |
 | Investissement | 596 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 596 | Total des ressources | 32 |
-|  |  | Diminution du fonds de roulement | 565 |
+| Total | 596 | Total des ressources | 32 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 565 |
 <!-- /tableau -->
 
 <!-- p. 611 -->
@@ -23219,15 +23247,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 798 | Capacité d'autofinancement |  |
 | Investissement | 13 623 | Financement de l'actif par l'Etat | 5 563 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 2 265 |
 |  |  | Autres ressources | 49 |
 | Remboursement des dettes financières | 12 | Augmentation des dettes financières | 15 |
-| Total Augmentation du fonds de roulement | 15 433 | Total des ressources | 7 892 |
-|  |  | Diminution du fonds de roulement | 7 542 |
+| Total | 15 433 | Total des ressources | 7 892 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 7 542 |
 <!-- /tableau -->
 
 <!-- tableau id=p613-t402 pages=613 -->
@@ -23311,16 +23339,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget | Ressources | Budget |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
-|  | Initial |  | Initial |
-|  | 2025 |  | 2025 |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
 | Investissement |  | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Total |  | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -23365,15 +23392,15 @@ Personnel Fonctionnement Intervention Investissement Total
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 484 | Capacité d'autofinancement |  |
 | Investissement | 4 200 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 84 |
 |  |  | Autres ressources | 8 |
 | Remboursement des dettes financières | 32 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 5 717 | Total des ressources | 92 |
-|  |  | Diminution du fonds de roulement | 5 624 |
+| Total | 5 717 | Total des ressources | 92 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 5 624 |
 <!-- /tableau -->
 
 <!-- tableau id=p617-t402 pages=617 -->
@@ -23458,15 +23485,15 @@ Personnel Fonctionnement Intervention Investissement Total
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 24 003 | Capacité d'autofinancement |  |
 | Investissement | 357 868 | Financement de l'actif par l'Etat | 202 867 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 39 973 |
 |  |  | Autres ressources | 2 059 |
 | Remboursement des dettes financières | 45 156 | Augmentation des dettes financières | 74 569 |
-| Total Augmentation du fonds de roulement | 427 027 | Total des ressources | 319 468 |
-|  |  | Diminution du fonds de roulement | 107 559 |
+| Total | 427 027 | Total des ressources | 319 468 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 107 559 |
 <!-- /tableau -->
 
 <!-- p. 620 -->
@@ -23558,15 +23585,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 458 |
 | Investissement | 91 993 | Financement de l'actif par l'Etat | 51 210 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 5 534 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 97 527 | Total des ressources | 51 668 |
-|  |  | Diminution du fonds de roulement | 45 859 |
+| Total | 97 527 | Total des ressources | 51 668 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 45 859 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -23607,15 +23634,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 226 210 |
 | Investissement | 3 058 075 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières | 3 500 000 |
-| Total | 3 058 075 | Total des ressources Diminution du fonds de roulement | 3 726 210 |
-| Augmentation du fonds de roulement | 668 136 |  |  |
+| Total | 3 058 075 | Total des ressources | 3 726 210 |
+| Augmentation du fonds de roulement | 668 136 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 624 -->
@@ -23706,15 +23733,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 8 522 |
 | Investissement | 25 628 | Financement de l'actif par l'Etat | 9 426 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 356 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 25 628 | Total des ressources | 18 304 |
-|  |  | Diminution du fonds de roulement | 7 324 |
+| Total | 25 628 | Total des ressources | 18 304 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 7 324 |
 <!-- /tableau -->
 
 <!-- p. 627 -->
@@ -23797,16 +23824,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget | Ressources | Budget |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
-|  | Initial |  | Initial |
-|  | 2025 |  | 2025 |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
 | Investissement |  | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Total |  | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -23850,15 +23876,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 488 | Capacité d'autofinancement |  |
 | Investissement | 3 523 | Financement de l'actif par l'Etat | 529 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 4 011 | Total des ressources | 529 |
-|  |  | Diminution du fonds de roulement | 3 481 |
+| Total | 4 011 | Total des ressources | 529 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 481 |
 <!-- /tableau -->
 
 <!-- p. 631 -->
@@ -23945,15 +23971,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 377 | Capacité d'autofinancement |  |
 | Investissement | 1 848 | Financement de l'actif par l'Etat | 515 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 225 | Total des ressources | 515 |
-|  |  | Diminution du fonds de roulement | 1 710 |
+| Total | 2 225 | Total des ressources | 515 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 710 |
 <!-- /tableau -->
 
 <!-- tableau id=p633-t402 pages=633 -->
@@ -24037,15 +24063,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 638 | Capacité d'autofinancement |  |
 | Investissement | 1 684 | Financement de l'actif par l'Etat | 473 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 322 | Total des ressources | 473 |
-|  |  | Diminution du fonds de roulement | 1 850 |
+| Total | 2 322 | Total des ressources | 473 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 850 |
 <!-- /tableau -->
 
 <!-- p. 636 -->
@@ -24134,15 +24160,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 3 373 | Capacité d'autofinancement |  |
 | Investissement | 34 958 | Financement de l'actif par l'Etat | 5 338 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 19 718 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 38 331 | Total des ressources | 25 055 |
-|  |  | Diminution du fonds de roulement | 13 276 |
+| Total | 38 331 | Total des ressources | 25 055 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 13 276 |
 <!-- /tableau -->
 
 <!-- tableau id=p638-t402 pages=638 -->
@@ -24227,15 +24253,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 115 510 | Capacité d'autofinancement |  |
 | Investissement | 1 706 467 | Financement de l'actif par l'Etat | 384 650 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 498 154 |
 |  |  | Autres ressources | 117 643 |
 | Remboursement des dettes financières | 47 533 | Augmentation des dettes financières | 51 084 |
-| Total Augmentation du fonds de roulement | 1 869 509 | Total des ressources | 1 051 531 |
-|  |  | Diminution du fonds de roulement | 817 977 |
+| Total | 1 869 509 | Total des ressources | 1 051 531 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 817 977 |
 <!-- /tableau -->
 
 <!-- p. 641 -->
@@ -24340,15 +24366,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 38 150 |
 | Investissement | 295 824 | Financement de l'actif par l'Etat | 154 521 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 117 231 |
 |  |  | Autres ressources | 866 |
 | Remboursement des dettes financières | 30 813 | Augmentation des dettes financières | 22 513 |
-| Total | 326 637 | Total des ressources Diminution du fonds de roulement | 333 281 |
-| Augmentation du fonds de roulement | 6 644 |  |  |
+| Total | 326 637 | Total des ressources | 333 281 |
+| Augmentation du fonds de roulement | 6 644 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 644 -->
@@ -24434,15 +24460,15 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
+| Emplois | Budget Initial 2025 | Ressources | Budget Initial 2025 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 10 224 |
 | Investissement | 39 560 | Financement de l'actif par l'Etat | 23 774 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 13 960 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 350 | Augmentation des dettes financières | 350 |
-| Total | 39 910 | Total des ressources Diminution du fonds de roulement | 48 308 |
-| Augmentation du fonds de roulement | 8 398 |  |  |
+| Total | 39 910 | Total des ressources | 48 308 |
+| Augmentation du fonds de roulement | 8 398 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p646-t402 pages=646 -->

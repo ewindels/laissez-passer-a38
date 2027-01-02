@@ -8539,14 +8539,15 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 423 | Capacité d'autofinancement |  |
 | Investissement | 25 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 448 | Total des ressources Diminution du fonds de roulement | 448 |
+| Total | 448 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 448 |
 <!-- /tableau -->
 
 <!-- tableau id=p222-t402 pages=222 -->
@@ -8626,15 +8627,15 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 44 434 |
 | Investissement | 97 184 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 97 184 | Total des ressources | 44 434 |
-|  |  | Diminution du fonds de roulement | 52 750 |
+| Total | 97 184 | Total des ressources | 44 434 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 52 750 |
 <!-- /tableau -->
 
 <!-- p. 225 -->
@@ -8721,15 +8722,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 2 874 |
 | Investissement | 50 169 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 90 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 50 169 | Total des ressources | 2 964 |
-|  |  | Diminution du fonds de roulement | 47 205 |
+| Total | 50 169 | Total des ressources | 2 964 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 47 205 |
 <!-- /tableau -->
 
 <!-- tableau id=p227-t402 pages=227 -->
@@ -8837,15 +8838,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 45 118 |
 | Investissement | 51 044 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 8 358 | Augmentation des dettes financières | 8 930 |
-| Total Augmentation du fonds de roulement | 59 402 | Total des ressources | 54 048 |
-|  |  | Diminution du fonds de roulement | 5 354 |
+| Total | 59 402 | Total des ressources | 54 048 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 5 354 |
 <!-- /tableau -->
 
 <!-- tableau id=p230-t416 pages=230 -->
@@ -8923,14 +8924,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 63 982 | Capacité d'autofinancement |  |
 | Investissement |  | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 63 982 | Total des ressources Diminution du fonds de roulement | 63 982 |
+| Total | 63 982 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 63 982 |
 <!-- /tableau -->
 
 <!-- p. 233 -->
@@ -9014,15 +9016,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 100 149 | Capacité d'autofinancement |  |
 | Investissement | 64 045 | Financement de l'actif par l'Etat | 12 000 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 12 000 | Augmentation des dettes financières | 3 347 |
-| Total Augmentation du fonds de roulement | 176 195 | Total des ressources | 15 347 |
-|  |  | Diminution du fonds de roulement | 160 848 |
+| Total | 176 195 | Total des ressources | 15 347 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 160 848 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -9067,15 +9069,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 325 | Capacité d'autofinancement |  |
 | Investissement | 2 370 | Financement de l'actif par l'Etat | 1 307 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 408 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 5 | Augmentation des dettes financières | 5 |
-| Total Augmentation du fonds de roulement | 2 700 | Total des ressources | 1 719 |
-|  |  | Diminution du fonds de roulement | 980 |
+| Total | 2 700 | Total des ressources | 1 719 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 980 |
 <!-- /tableau -->
 
 <!-- p. 237 -->
@@ -9159,15 +9161,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 180 780 | Capacité d'autofinancement |  |
 | Investissement | 128 118 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 200 698 |
 |  |  | Autres ressources | 15 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 308 898 | Total des ressources | 200 713 |
-|  |  | Diminution du fonds de roulement | 108 185 |
+| Total | 308 898 | Total des ressources | 200 713 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 108 185 |
 <!-- /tableau -->
 
 <!-- tableau id=p239-t402 pages=239 -->
@@ -9261,15 +9263,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 131 | Capacité d'autofinancement |  |
 | Investissement | 402 | Financement de l'actif par l'Etat | 402 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 533 | Total des ressources | 402 |
-|  |  | Diminution du fonds de roulement | 1 131 |
+| Total | 1 533 | Total des ressources | 402 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 131 |
 <!-- /tableau -->
 
 <!-- tableau id=p242-t402 pages=242 -->
@@ -9350,14 +9352,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 7 816 | Capacité d'autofinancement |  |
 | Investissement |  | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 7 816 | Total des ressources Diminution du fonds de roulement | 7 816 |
+| Total | 7 816 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 7 816 |
 <!-- /tableau -->
 
 <!-- p. 245 -->
@@ -9446,14 +9449,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 145 149 | Capacité d'autofinancement |  |
 | Investissement | 27 900 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 173 049 | Total des ressources Diminution du fonds de roulement | 173 049 |
+| Total | 173 049 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 173 049 |
 <!-- /tableau -->
 
 <!-- tableau id=p247-t402 pages=247 -->
@@ -9534,15 +9538,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 730 | Capacité d'autofinancement |  |
 | Investissement | 572 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 54 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 301 | Total des ressources | 54 |
-|  |  | Diminution du fonds de roulement | 1 247 |
+| Total | 1 301 | Total des ressources | 54 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 247 |
 <!-- /tableau -->
 
 <!-- p. 250 -->
@@ -9626,15 +9630,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 8 747 | Capacité d'autofinancement |  |
 | Investissement | 20 136 | Financement de l'actif par l'Etat | 6 460 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 7 307 |
 |  |  | Autres ressources | 7 818 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 28 882 | Total des ressources | 21 585 |
-|  |  | Diminution du fonds de roulement | 7 297 |
+| Total | 28 882 | Total des ressources | 21 585 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 7 297 |
 <!-- /tableau -->
 
 <!-- tableau id=p252-t402 pages=252 -->
@@ -9723,15 +9727,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 29 892 |
 | Investissement | 36 184 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 19 025 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 36 184 | Total des ressources Diminution du fonds de roulement | 48 917 |
-| Augmentation du fonds de roulement | 12 733 |  |  |
+| Total | 36 184 | Total des ressources | 48 917 |
+| Augmentation du fonds de roulement | 12 733 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -9783,15 +9787,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 190 | Capacité d'autofinancement |  |
 | Investissement | 21 130 | Financement de l'actif par l'Etat | 3 040 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 50 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières | 9 950 |
-| Total Augmentation du fonds de roulement | 21 320 | Total des ressources | 13 040 |
-|  |  | Diminution du fonds de roulement | 8 280 |
+| Total | 21 320 | Total des ressources | 13 040 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 8 280 |
 <!-- /tableau -->
 
 <!-- tableau id=p256-t402 pages=256 -->
@@ -9877,15 +9881,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 4 606 | Capacité d'autofinancement |  |
 | Investissement | 876 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 10 560 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 5 482 | Total des ressources Diminution du fonds de roulement | 10 560 |
-| Augmentation du fonds de roulement | 5 078 |  |  |
+| Total | 5 482 | Total des ressources | 10 560 |
+| Augmentation du fonds de roulement | 5 078 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 259 -->
@@ -9976,14 +9980,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 193 644 | Capacité d'autofinancement |  |
 | Investissement | 3 667 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 197 310 | Total des ressources Diminution du fonds de roulement | 197 310 |
+| Total | 197 310 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 197 310 |
 <!-- /tableau -->
 
 <!-- tableau id=p261-t402 pages=261 -->
@@ -10065,14 +10070,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 29 851 | Capacité d'autofinancement |  |
 | Investissement | 438 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 30 289 | Total des ressources Diminution du fonds de roulement | 30 289 |
+| Total | 30 289 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 30 289 |
 <!-- /tableau -->
 
 <!-- p. 264 -->
@@ -10158,15 +10164,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 414 |
 | Investissement | 14 202 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 13 800 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 14 202 | Total des ressources Diminution du fonds de roulement | 14 214 |
-| Augmentation du fonds de roulement | 12 |  |  |
+| Total | 14 202 | Total des ressources | 14 214 |
+| Augmentation du fonds de roulement | 12 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p266-t402 pages=266 -->
@@ -10250,15 +10256,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 196 |
 | Investissement | 13 661 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 1 600 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 1 120 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 14 781 | Total des ressources | 1 796 |
-|  |  | Diminution du fonds de roulement | 12 985 |
+| Total | 14 781 | Total des ressources | 1 796 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 12 985 |
 <!-- /tableau -->
 
 <!-- p. 269 -->
@@ -10345,15 +10351,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 13 103 | Capacité d'autofinancement |  |
 | Investissement | 37 849 | Financement de l'actif par l'Etat | 24 365 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 50 952 | Total des ressources | 24 365 |
-|  |  | Diminution du fonds de roulement | 26 587 |
+| Total | 50 952 | Total des ressources | 24 365 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 26 587 |
 <!-- /tableau -->
 
 <!-- tableau id=p271-t402 pages=271 -->
@@ -10438,15 +10444,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 4 890 |
 | Investissement | 51 270 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 6 383 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 51 270 | Total des ressources | 11 272 |
-|  |  | Diminution du fonds de roulement | 39 998 |
+| Total | 51 270 | Total des ressources | 11 272 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 39 998 |
 <!-- /tableau -->
 
 <!-- p. 274 -->
@@ -10540,15 +10546,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 9 |
 | Investissement | 444 | Financement de l'actif par l'Etat | 444 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 444 | Total des ressources Diminution du fonds de roulement | 453 |
-| Augmentation du fonds de roulement | 9 |  |  |
+| Total | 444 | Total des ressources | 453 |
+| Augmentation du fonds de roulement | 9 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p276-t416 pages=276 -->
@@ -10631,15 +10637,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 7 948 | Capacité d'autofinancement |  |
 | Investissement | 10 870 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 133 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 18 817 | Total des ressources | 133 |
-|  |  | Diminution du fonds de roulement | 18 684 |
+| Total | 18 817 | Total des ressources | 133 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 18 684 |
 <!-- /tableau -->
 
 <!-- p. 279 -->
@@ -10730,14 +10736,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 78 665 | Capacité d'autofinancement |  |
 | Investissement | 1 573 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 80 238 | Total des ressources Diminution du fonds de roulement | 80 238 |
+| Total | 80 238 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 80 238 |
 <!-- /tableau -->
 
 <!-- tableau id=p281-t402 pages=281 -->
@@ -10827,15 +10834,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 2 811 |
 | Investissement | 85 657 | Financement de l'actif par l'Etat | 53 285 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 1 015 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 85 657 | Total des ressources | 57 111 |
-|  |  | Diminution du fonds de roulement | 28 546 |
+| Total | 85 657 | Total des ressources | 57 111 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 28 546 |
 <!-- /tableau -->
 
 <!-- p. 284 -->
@@ -10926,14 +10933,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 46 |
 | Investissement |  | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 46 | Total des ressources Diminution du fonds de roulement | 46 |
+| Total |  | Total des ressources | 46 |
+| Augmentation du fonds de roulement | 46 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -10977,15 +10985,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 831 |
 | Investissement | 1 211 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 211 | Total des ressources | 831 |
-|  |  | Diminution du fonds de roulement | 380 |
+| Total | 1 211 | Total des ressources | 831 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 380 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -11039,15 +11047,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 4 040 |
 | Investissement | 194 855 | Financement de l'actif par l'Etat | 29 881 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 83 668 |
 |  |  | Autres ressources | 1 168 |
 | Remboursement des dettes financières | 18 198 | Augmentation des dettes financières | 258 |
-| Total Augmentation du fonds de roulement | 213 053 | Total des ressources | 119 016 |
-|  |  | Diminution du fonds de roulement | 94 037 |
+| Total | 213 053 | Total des ressources | 119 016 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 94 037 |
 <!-- /tableau -->
 
 <!-- tableau id=p289-t402 pages=289 -->
@@ -11146,15 +11154,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 2 322 | Capacité d'autofinancement |  |
 | Investissement | 42 989 | Financement de l'actif par l'Etat | 36 068 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 3 955 |
 |  |  | Autres ressources | 4 346 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 45 311 | Total des ressources | 44 369 |
-|  |  | Diminution du fonds de roulement | 941 |
+| Total | 45 311 | Total des ressources | 44 369 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 941 |
 <!-- /tableau -->
 
 <!-- tableau id=p292-t402 pages=292 -->
@@ -11239,15 +11247,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 101 |
 | Investissement | 4 021 | Financement de l'actif par l'Etat | 2 347 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 4 021 | Total des ressources | 2 448 |
-|  |  | Diminution du fonds de roulement | 1 573 |
+| Total | 4 021 | Total des ressources | 2 448 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 573 |
 <!-- /tableau -->
 
 <!-- p. 295 -->
@@ -11335,15 +11343,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 6 915 |
 | Investissement | 24 592 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 4 369 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 24 592 | Total des ressources | 11 283 |
-|  |  | Diminution du fonds de roulement | 13 309 |
+| Total | 24 592 | Total des ressources | 11 283 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 13 309 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -11392,15 +11400,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 4 185 |
 | Investissement | 13 150 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 56 365 | Augmentation des dettes financières | 60 353 |
-| Total Augmentation du fonds de roulement | 69 515 | Total des ressources | 64 538 |
-|  |  | Diminution du fonds de roulement | 4 977 |
+| Total | 69 515 | Total des ressources | 64 538 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 4 977 |
 <!-- /tableau -->
 
 <!-- p. 299 -->
@@ -11484,15 +11492,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 7 |
 | Investissement | 1 387 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 387 | Total des ressources | 7 |
-|  |  | Diminution du fonds de roulement | 1 380 |
+| Total | 1 387 | Total des ressources | 7 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 380 |
 <!-- /tableau -->
 
 <!-- tableau id=p301-t402 pages=301 -->
@@ -11578,15 +11586,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 434 | Capacité d'autofinancement |  |
 | Investissement | 831 | Financement de l'actif par l'Etat | 855 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 265 | Total des ressources | 855 |
-|  |  | Diminution du fonds de roulement | 1 410 |
+| Total | 2 265 | Total des ressources | 855 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 410 |
 <!-- /tableau -->
 
 <!-- p. 304 -->
@@ -11675,15 +11683,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 109 956 | Capacité d'autofinancement |  |
 | Investissement | 1 567 089 | Financement de l'actif par l'Etat | 1 224 109 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 342 980 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 677 045 | Total des ressources | 1 567 089 |
-|  |  | Diminution du fonds de roulement | 109 956 |
+| Total | 1 677 045 | Total des ressources | 1 567 089 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 109 956 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -11740,15 +11748,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 22 445 |
 | Investissement | 37 854 | Financement de l'actif par l'Etat | 1 582 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 11 372 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 37 854 | Total des ressources | 35 398 |
-|  |  | Diminution du fonds de roulement | 2 456 |
+| Total | 37 854 | Total des ressources | 35 398 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 456 |
 <!-- /tableau -->
 
 <!-- p. 308 -->
@@ -11836,15 +11844,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 829 | Capacité d'autofinancement |  |
 | Investissement | 180 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 12 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 009 | Total des ressources | 12 |
-|  |  | Diminution du fonds de roulement | 997 |
+| Total | 1 009 | Total des ressources | 12 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 997 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -11889,15 +11897,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 6 930 |
 | Investissement | 19 275 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 19 275 | Total des ressources | 6 930 |
-|  |  | Diminution du fonds de roulement | 12 345 |
+| Total | 19 275 | Total des ressources | 6 930 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 12 345 |
 <!-- /tableau -->
 
 <!-- p. 312 -->
@@ -11985,15 +11993,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 415 |
 | Investissement | 1 451 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 451 | Total des ressources | 415 |
-|  |  | Diminution du fonds de roulement | 1 036 |
+| Total | 1 451 | Total des ressources | 415 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 036 |
 <!-- /tableau -->
 
 <!-- tableau id=p314-t402 pages=314 -->
@@ -12075,15 +12083,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 11 500 | Capacité d'autofinancement |  |
 | Investissement | 553 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 2 673 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 12 053 | Total des ressources | 2 673 |
-|  |  | Diminution du fonds de roulement | 9 380 |
+| Total | 12 053 | Total des ressources | 2 673 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 9 380 |
 <!-- /tableau -->
 
 <!-- p. 317 -->
@@ -12170,15 +12178,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 3 600 | Capacité d'autofinancement |  |
 | Investissement | 14 927 | Financement de l'actif par l'Etat | 15 685 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 18 527 | Total des ressources | 15 685 |
-|  |  | Diminution du fonds de roulement | 2 842 |
+| Total | 18 527 | Total des ressources | 15 685 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 842 |
 <!-- /tableau -->
 
 <!-- tableau id=p319-t402 pages=319 -->
@@ -12256,16 +12264,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget | Ressources | Budget |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
-|  | Initial |  | Initial |
-|  | 2024 |  | 2024 |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
 | Investissement |  | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Total |  | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -12310,15 +12317,15 @@ Personnel Fonctionnement Intervention Investissement Total
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 961 |
 | Investissement | 5 560 | Financement de l'actif par l'Etat | 1 500 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 1 100 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 5 560 | Total des ressources | 3 561 |
-|  |  | Diminution du fonds de roulement | 1 999 |
+| Total | 5 560 | Total des ressources | 3 561 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 999 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -12367,15 +12374,15 @@ Personnel Fonctionnement Intervention Investissement Total
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 5 151 |
 | Investissement | 74 237 | Financement de l'actif par l'Etat | 30 222 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 500 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 3 082 | Augmentation des dettes financières | 5 |
-| Total Augmentation du fonds de roulement | 77 319 | Total des ressources | 35 878 |
-|  |  | Diminution du fonds de roulement | 41 441 |
+| Total | 77 319 | Total des ressources | 35 878 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 41 441 |
 <!-- /tableau -->
 
 <!-- p. 325 -->
@@ -12463,15 +12470,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 103 | Capacité d'autofinancement |  |
 | Investissement | 493 | Financement de l'actif par l'Etat | 129 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 20 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 596 | Total des ressources | 149 |
-|  |  | Diminution du fonds de roulement | 447 |
+| Total | 596 | Total des ressources | 149 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 447 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -12515,15 +12522,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 7 642 |
 | Investissement | 30 432 | Financement de l'actif par l'Etat | 17 954 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 2 112 |
 | Remboursement des dettes financières | 1 100 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 31 532 | Total des ressources | 27 709 |
-|  |  | Diminution du fonds de roulement | 3 823 |
+| Total | 31 532 | Total des ressources | 27 709 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 823 |
 <!-- /tableau -->
 
 <!-- p. 329 -->
@@ -12609,15 +12616,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 4 103 | Capacité d'autofinancement |  |
 | Investissement | 4 304 | Financement de l'actif par l'Etat | 2 410 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières | 40 |
-| Total Augmentation du fonds de roulement | 8 408 | Total des ressources | 2 450 |
-|  |  | Diminution du fonds de roulement | 5 958 |
+| Total | 8 408 | Total des ressources | 2 450 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 5 958 |
 <!-- /tableau -->
 
 <!-- tableau id=p331-t402 pages=331 -->
@@ -12702,15 +12709,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 806 | Capacité d'autofinancement |  |
 | Investissement | 1 461 | Financement de l'actif par l'Etat | 285 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 3 267 | Total des ressources | 285 |
-|  |  | Diminution du fonds de roulement | 2 982 |
+| Total | 3 267 | Total des ressources | 285 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 982 |
 <!-- /tableau -->
 
 <!-- p. 334 -->
@@ -12797,15 +12804,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 2 220 |
 | Investissement | 86 948 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 58 360 |
 | Remboursement des dettes financières | 1 380 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 88 328 | Total des ressources | 60 580 |
-|  |  | Diminution du fonds de roulement | 27 749 |
+| Total | 88 328 | Total des ressources | 60 580 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 27 749 |
 <!-- /tableau -->
 
 <!-- tableau id=p336-t402 pages=336 -->
@@ -12893,15 +12900,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 480 | Capacité d'autofinancement |  |
 | Investissement | 1 273 | Financement de l'actif par l'Etat | 700 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 753 | Total des ressources | 700 |
-|  |  | Diminution du fonds de roulement | 1 053 |
+| Total | 1 753 | Total des ressources | 700 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 053 |
 <!-- /tableau -->
 
 <!-- p. 339 -->
@@ -12991,15 +12998,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 11 746 |
 | Investissement | 12 538 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 1 369 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 12 538 | Total des ressources Diminution du fonds de roulement | 13 115 |
-| Augmentation du fonds de roulement | 577 |  |  |
+| Total | 12 538 | Total des ressources | 13 115 |
+| Augmentation du fonds de roulement | 577 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p341-t402 pages=341 -->
@@ -13085,15 +13092,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 34 300 |
 | Investissement | 208 453 | Financement de l'actif par l'Etat | 85 406 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 72 978 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 208 453 | Total des ressources | 192 684 |
-|  |  | Diminution du fonds de roulement | 15 769 |
+| Total | 208 453 | Total des ressources | 192 684 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 15 769 |
 <!-- /tableau -->
 
 <!-- p. 344 -->
@@ -13182,15 +13189,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 533 | Capacité d'autofinancement |  |
 | Investissement | 762 | Financement de l'actif par l'Etat | 78 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 1 600 |
 | Remboursement des dettes financières | 2 200 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 4 495 | Total des ressources | 1 678 |
-|  |  | Diminution du fonds de roulement | 2 817 |
+| Total | 4 495 | Total des ressources | 1 678 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 817 |
 <!-- /tableau -->
 
 <!-- tableau id=p346-t402 pages=346 -->
@@ -13273,14 +13280,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 45 646 | Capacité d'autofinancement |  |
 | Investissement | 1 400 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 47 046 | Total des ressources Diminution du fonds de roulement | 47 046 |
+| Total | 47 046 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 47 046 |
 <!-- /tableau -->
 
 <!-- p. 349 -->
@@ -13370,15 +13378,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 255 | Capacité d'autofinancement |  |
 | Investissement | 1 862 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 113 |
 | Remboursement des dettes financières | 21 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 3 138 | Total des ressources | 113 |
-|  |  | Diminution du fonds de roulement | 3 025 |
+| Total | 3 138 | Total des ressources | 113 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 025 |
 <!-- /tableau -->
 
 <!-- tableau id=p351-t402 pages=351 -->
@@ -13462,15 +13470,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 130 091 |
 | Investissement | 244 328 | Financement de l'actif par l'Etat | 23 185 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 39 556 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 244 328 | Total des ressources | 192 832 |
-|  |  | Diminution du fonds de roulement | 51 496 |
+| Total | 244 328 | Total des ressources | 192 832 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 51 496 |
 <!-- /tableau -->
 
 <!-- p. 354 -->
@@ -13558,15 +13566,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 77 | Capacité d'autofinancement |  |
 | Investissement | 598 | Financement de l'actif par l'Etat | 168 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 675 | Total des ressources | 168 |
-|  |  | Diminution du fonds de roulement | 507 |
+| Total | 675 | Total des ressources | 168 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 507 |
 <!-- /tableau -->
 
 <!-- tableau id=p356-t402 pages=356 -->
@@ -13649,15 +13657,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 058 | Capacité d'autofinancement |  |
 | Investissement | 1 993 | Financement de l'actif par l'Etat | 835 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 10 | Augmentation des dettes financières | 21 |
-| Total Augmentation du fonds de roulement | 3 061 | Total des ressources | 856 |
-|  |  | Diminution du fonds de roulement | 2 205 |
+| Total | 3 061 | Total des ressources | 856 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 205 |
 <!-- /tableau -->
 
 <!-- p. 359 -->
@@ -13745,15 +13753,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 2 991 | Capacité d'autofinancement |  |
 | Investissement | 8 113 | Financement de l'actif par l'Etat | 1 902 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 80 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 11 104 | Total des ressources | 1 982 |
-|  |  | Diminution du fonds de roulement | 9 122 |
+| Total | 11 104 | Total des ressources | 1 982 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 9 122 |
 <!-- /tableau -->
 
 <!-- tableau id=p361-t402 pages=361 -->
@@ -13836,15 +13844,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 875 | Capacité d'autofinancement |  |
 | Investissement | 7 004 | Financement de l'actif par l'Etat | 667 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 629 |
 |  |  | Autres ressources | 60 |
 | Remboursement des dettes financières | 86 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 8 965 | Total des ressources | 1 356 |
-|  |  | Diminution du fonds de roulement | 7 609 |
+| Total | 8 965 | Total des ressources | 1 356 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 7 609 |
 <!-- /tableau -->
 
 <!-- p. 364 -->
@@ -13930,15 +13938,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 12 770 | Capacité d'autofinancement |  |
 | Investissement | 60 418 | Financement de l'actif par l'Etat | 12 547 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 23 178 |
 |  |  | Autres ressources | 23 186 |
 | Remboursement des dettes financières | 10 938 | Augmentation des dettes financières | 308 |
-| Total Augmentation du fonds de roulement | 84 126 | Total des ressources | 59 219 |
-|  |  | Diminution du fonds de roulement | 24 907 |
+| Total | 84 126 | Total des ressources | 59 219 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 24 907 |
 <!-- /tableau -->
 
 <!-- tableau id=p366-t402 pages=366 -->
@@ -14037,15 +14045,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 34 |
 | Investissement | 733 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 733 | Total des ressources | 34 |
-|  |  | Diminution du fonds de roulement | 698 |
+| Total | 733 | Total des ressources | 34 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 698 |
 <!-- /tableau -->
 
 <!-- tableau id=p369-t402 pages=369 -->
@@ -14124,15 +14132,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 363 |
 | Investissement | 1 537 | Financement de l'actif par l'Etat | 322 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 677 |
 |  |  | Autres ressources | 168 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 537 | Total des ressources | 1 530 |
-|  |  | Diminution du fonds de roulement | 7 |
+| Total | 1 537 | Total des ressources | 1 530 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 7 |
 <!-- /tableau -->
 
 <!-- p. 372 -->
@@ -14220,15 +14228,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 251 |
 | Investissement | 947 | Financement de l'actif par l'Etat | 233 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 947 | Total des ressources | 484 |
-|  |  | Diminution du fonds de roulement | 463 |
+| Total | 947 | Total des ressources | 484 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 463 |
 <!-- /tableau -->
 
 <!-- tableau id=p374-t402 pages=374 -->
@@ -14312,15 +14320,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 230 |
 | Investissement | 3 174 | Financement de l'actif par l'Etat | 265 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 185 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 3 174 | Total des ressources | 680 |
-|  |  | Diminution du fonds de roulement | 2 495 |
+| Total | 3 174 | Total des ressources | 680 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 495 |
 <!-- /tableau -->
 
 <!-- p. 377 -->
@@ -14406,15 +14414,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 13 289 | Capacité d'autofinancement |  |
 | Investissement | 23 322 | Financement de l'actif par l'Etat | 2 378 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 1 577 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 36 612 | Total des ressources | 3 955 |
-|  |  | Diminution du fonds de roulement | 32 656 |
+| Total | 36 612 | Total des ressources | 3 955 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 32 656 |
 <!-- /tableau -->
 
 <!-- tableau id=p379-t402 pages=379 -->
@@ -14495,15 +14503,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 947 | Capacité d'autofinancement |  |
 | Investissement | 2 670 | Financement de l'actif par l'Etat | 2 137 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 26 | Augmentation des dettes financières | 26 |
-| Total Augmentation du fonds de roulement | 4 643 | Total des ressources | 2 163 |
-|  |  | Diminution du fonds de roulement | 2 480 |
+| Total | 4 643 | Total des ressources | 2 163 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 480 |
 <!-- /tableau -->
 
 <!-- p. 382 -->
@@ -14588,15 +14596,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 12 624 |
 | Investissement | 59 930 | Financement de l'actif par l'Etat | 21 757 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 6 402 |
 |  |  | Autres ressources | 1 004 |
 | Remboursement des dettes financières | 2 340 | Augmentation des dettes financières | 657 |
-| Total Augmentation du fonds de roulement | 62 270 | Total des ressources | 42 445 |
-|  |  | Diminution du fonds de roulement | 19 825 |
+| Total | 62 270 | Total des ressources | 42 445 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 19 825 |
 <!-- /tableau -->
 
 <!-- tableau id=p384-t402 pages=384 -->
@@ -14684,15 +14692,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 7 216 |
 | Investissement | 211 644 | Financement de l'actif par l'Etat | 16 022 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 75 899 |
 |  |  | Autres ressources | 9 872 |
 | Remboursement des dettes financières | 4 829 | Augmentation des dettes financières | 697 |
-| Total Augmentation du fonds de roulement | 216 473 | Total des ressources | 109 706 |
-|  |  | Diminution du fonds de roulement | 106 767 |
+| Total | 216 473 | Total des ressources | 109 706 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 106 767 |
 <!-- /tableau -->
 
 <!-- p. 387 -->
@@ -14793,15 +14801,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 1 258 |
 | Investissement | 4 237 | Financement de l'actif par l'Etat | 192 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 459 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 4 237 | Total des ressources | 1 909 |
-|  |  | Diminution du fonds de roulement | 2 328 |
+| Total | 4 237 | Total des ressources | 1 909 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 328 |
 <!-- /tableau -->
 
 <!-- p. 390 -->
@@ -14886,15 +14894,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 400 |
 | Investissement | 7 016 | Financement de l'actif par l'Etat | 2 700 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 7 016 | Total des ressources | 3 100 |
-|  |  | Diminution du fonds de roulement | 3 916 |
+| Total | 7 016 | Total des ressources | 3 100 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 916 |
 <!-- /tableau -->
 
 <!-- tableau id=p392-t402 pages=392 -->
@@ -14982,15 +14990,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 2 655 |
 | Investissement | 6 062 | Financement de l'actif par l'Etat | 3 000 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 6 062 | Total des ressources | 5 655 |
-|  |  | Diminution du fonds de roulement | 407 |
+| Total | 6 062 | Total des ressources | 5 655 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 407 |
 <!-- /tableau -->
 
 <!-- p. 395 -->
@@ -15077,15 +15085,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 439 | Capacité d'autofinancement |  |
 | Investissement | 1 559 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 7 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 998 | Total des ressources | 7 |
-|  |  | Diminution du fonds de roulement | 2 991 |
+| Total | 2 998 | Total des ressources | 7 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 991 |
 <!-- /tableau -->
 
 <!-- tableau id=p397-t402 pages=397 -->
@@ -15169,15 +15177,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 15 161 | Capacité d'autofinancement |  |
 | Investissement | 3 160 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 5 | Augmentation des dettes financières | 5 |
-| Total Augmentation du fonds de roulement | 18 326 | Total des ressources | 5 |
-|  |  | Diminution du fonds de roulement | 18 321 |
+| Total | 18 326 | Total des ressources | 5 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 18 321 |
 <!-- /tableau -->
 
 <!-- p. 400 -->
@@ -15266,15 +15274,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 1 764 |
 | Investissement | 2 821 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 1 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 821 | Total des ressources | 1 765 |
-|  |  | Diminution du fonds de roulement | 1 056 |
+| Total | 2 821 | Total des ressources | 1 765 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 056 |
 <!-- /tableau -->
 
 <!-- tableau id=p402-t402 pages=402 -->
@@ -15360,15 +15368,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 1 306 |
 | Investissement | 5 816 | Financement de l'actif par l'Etat | 567 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 116 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 5 816 | Total des ressources | 1 989 |
-|  |  | Diminution du fonds de roulement | 3 827 |
+| Total | 5 816 | Total des ressources | 1 989 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 827 |
 <!-- /tableau -->
 
 <!-- p. 405 -->
@@ -15459,15 +15467,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 2 291 |
 | Investissement | 5 329 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 5 329 | Total des ressources | 2 291 |
-|  |  | Diminution du fonds de roulement | 3 038 |
+| Total | 5 329 | Total des ressources | 2 291 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 038 |
 <!-- /tableau -->
 
 <!-- tableau id=p407-t402 pages=407 -->
@@ -15552,15 +15560,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 14 |
 | Investissement | 1 582 | Financement de l'actif par l'Etat | 892 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 582 | Total des ressources | 907 |
-|  |  | Diminution du fonds de roulement | 675 |
+| Total | 1 582 | Total des ressources | 907 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 675 |
 <!-- /tableau -->
 
 <!-- p. 410 -->
@@ -15647,15 +15655,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 255 | Capacité d'autofinancement |  |
 | Investissement | 522 | Financement de l'actif par l'Etat | 296 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 778 | Total des ressources | 296 |
-|  |  | Diminution du fonds de roulement | 481 |
+| Total | 778 | Total des ressources | 296 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 481 |
 <!-- /tableau -->
 
 <!-- tableau id=p412-t402 pages=412 -->
@@ -15732,16 +15740,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget | Ressources | Budget |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
-|  | Initial |  | Initial |
-|  | 2024 |  | 2024 |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
 | Investissement |  | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Total |  | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -15786,15 +15793,15 @@ Personnel Fonctionnement Intervention Investissement Total
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 2 731 |
 | Investissement | 8 459 | Financement de l'actif par l'Etat | 1 890 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 8 459 | Total des ressources | 4 621 |
-|  |  | Diminution du fonds de roulement | 3 838 |
+| Total | 8 459 | Total des ressources | 4 621 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 838 |
 <!-- /tableau -->
 
 <!-- tableau id=p416-t402 pages=416 -->
@@ -15880,15 +15887,15 @@ Personnel Fonctionnement Intervention Investissement Total
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 32 | Capacité d'autofinancement |  |
 | Investissement | 395 | Financement de l'actif par l'Etat | 426 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 428 | Total des ressources | 426 |
-|  |  | Diminution du fonds de roulement | 2 |
+| Total | 428 | Total des ressources | 426 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 |
 <!-- /tableau -->
 
 <!-- p. 419 -->
@@ -15975,15 +15982,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 851 | Capacité d'autofinancement |  |
 | Investissement | 5 000 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 2 000 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 5 851 | Total des ressources | 2 000 |
-|  |  | Diminution du fonds de roulement | 3 851 |
+| Total | 5 851 | Total des ressources | 2 000 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 851 |
 <!-- /tableau -->
 
 <!-- tableau id=p421-t402 pages=421 -->
@@ -16068,15 +16075,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 1 050 |
 | Investissement | 6 297 | Financement de l'actif par l'Etat | 3 526 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 850 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 6 297 | Total des ressources | 5 426 |
-|  |  | Diminution du fonds de roulement | 871 |
+| Total | 6 297 | Total des ressources | 5 426 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 871 |
 <!-- /tableau -->
 
 <!-- p. 424 -->
@@ -16168,15 +16175,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 1 149 |
 | Investissement | 3 783 | Financement de l'actif par l'Etat | 974 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 1 307 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 3 783 | Total des ressources | 3 431 |
-|  |  | Diminution du fonds de roulement | 352 |
+| Total | 3 783 | Total des ressources | 3 431 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 352 |
 <!-- /tableau -->
 
 <!-- tableau id=p426-t402 pages=426 -->
@@ -16264,15 +16271,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 2 523 |
 | Investissement | 2 879 | Financement de l'actif par l'Etat | 945 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 300 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 78 | Augmentation des dettes financières |  |
-| Total | 2 957 | Total des ressources Diminution du fonds de roulement | 3 768 |
-| Augmentation du fonds de roulement | 811 |  |  |
+| Total | 2 957 | Total des ressources | 3 768 |
+| Augmentation du fonds de roulement | 811 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 429 -->
@@ -16361,15 +16368,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 948 | Capacité d'autofinancement |  |
 | Investissement | 675 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 215 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 623 | Total des ressources | 215 |
-|  |  | Diminution du fonds de roulement | 2 408 |
+| Total | 2 623 | Total des ressources | 215 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 408 |
 <!-- /tableau -->
 
 <!-- tableau id=p431-t402 pages=431 -->
@@ -16451,15 +16458,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 395 | Capacité d'autofinancement |  |
 | Investissement | 2 951 | Financement de l'actif par l'Etat | 576 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 740 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 3 346 | Total des ressources | 1 316 |
-|  |  | Diminution du fonds de roulement | 2 030 |
+| Total | 3 346 | Total des ressources | 1 316 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 030 |
 <!-- /tableau -->
 
 <!-- p. 434 -->
@@ -16547,15 +16554,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 5 032 | Capacité d'autofinancement |  |
 | Investissement | 9 893 | Financement de l'actif par l'Etat | 4 316 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 12 076 |
 |  |  | Autres ressources | 916 |
 | Remboursement des dettes financières | 15 951 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 30 876 | Total des ressources | 17 308 |
-|  |  | Diminution du fonds de roulement | 13 568 |
+| Total | 30 876 | Total des ressources | 17 308 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 13 568 |
 <!-- /tableau -->
 
 <!-- tableau id=p436-t402 pages=436 -->
@@ -16642,15 +16649,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 1 460 |
 | Investissement | 32 131 | Financement de l'actif par l'Etat | 16 949 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 32 131 | Total des ressources | 18 409 |
-|  |  | Diminution du fonds de roulement | 13 722 |
+| Total | 32 131 | Total des ressources | 18 409 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 13 722 |
 <!-- /tableau -->
 
 <!-- p. 439 -->
@@ -16738,15 +16745,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 1 000 |
 | Investissement | 6 660 | Financement de l'actif par l'Etat | 824 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 1 335 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 6 660 | Total des ressources | 3 159 |
-|  |  | Diminution du fonds de roulement | 3 500 |
+| Total | 6 660 | Total des ressources | 3 159 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 500 |
 <!-- /tableau -->
 
 <!-- tableau id=p441-t402 pages=441 -->
@@ -16833,15 +16840,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 1 505 |
 | Investissement | 2 814 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 652 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 3 466 | Total des ressources | 1 505 |
-|  |  | Diminution du fonds de roulement | 1 961 |
+| Total | 3 466 | Total des ressources | 1 505 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 961 |
 <!-- /tableau -->
 
 <!-- p. 444 -->
@@ -16928,15 +16935,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 485 | Capacité d'autofinancement |  |
 | Investissement | 2 495 | Financement de l'actif par l'Etat | 4 088 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 3 980 | Total des ressources Diminution du fonds de roulement | 4 088 |
-| Augmentation du fonds de roulement | 108 |  |  |
+| Total | 3 980 | Total des ressources | 4 088 |
+| Augmentation du fonds de roulement | 108 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p446-t402 pages=446 -->
@@ -17020,15 +17027,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 3 757 | Capacité d'autofinancement |  |
 | Investissement | 12 203 | Financement de l'actif par l'Etat | 7 204 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 306 |
 |  |  | Autres ressources | 325 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 15 960 | Total des ressources | 7 835 |
-|  |  | Diminution du fonds de roulement | 8 125 |
+| Total | 15 960 | Total des ressources | 7 835 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 8 125 |
 <!-- /tableau -->
 
 <!-- p. 449 -->
@@ -17116,15 +17123,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 5 151 |
 | Investissement | 172 737 | Financement de l'actif par l'Etat | 143 780 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 35 807 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 172 737 | Total des ressources Diminution du fonds de roulement | 184 737 |
-| Augmentation du fonds de roulement | 12 000 |  |  |
+| Total | 172 737 | Total des ressources | 184 737 |
+| Augmentation du fonds de roulement | 12 000 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p451-t402 pages=451 -->
@@ -17204,14 +17211,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 265 | Capacité d'autofinancement |  |
 | Investissement | 864 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 129 | Total des ressources Diminution du fonds de roulement | 1 129 |
+| Total | 1 129 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 129 |
 <!-- /tableau -->
 
 <!-- p. 454 -->
@@ -17299,15 +17307,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 10 238 |
 | Investissement | 60 413 | Financement de l'actif par l'Etat | 18 025 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 750 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 60 413 | Total des ressources | 29 013 |
-|  |  | Diminution du fonds de roulement | 31 400 |
+| Total | 60 413 | Total des ressources | 29 013 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 31 400 |
 <!-- /tableau -->
 
 <!-- tableau id=p456-t402 pages=456 -->
@@ -17389,15 +17397,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 42 |
 | Investissement | 17 719 | Financement de l'actif par l'Etat | 11 807 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 150 |
 |  |  | Autres ressources | 640 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 17 719 | Total des ressources | 12 639 |
-|  |  | Diminution du fonds de roulement | 5 080 |
+| Total | 17 719 | Total des ressources | 12 639 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 5 080 |
 <!-- /tableau -->
 
 <!-- p. 459 -->
@@ -17484,14 +17492,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 318 | Capacité d'autofinancement |  |
 | Investissement | 53 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 371 | Total des ressources Diminution du fonds de roulement | 371 |
+| Total | 371 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 371 |
 <!-- /tableau -->
 
 <!-- tableau id=p461-t402 pages=461 -->
@@ -17575,15 +17584,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 293 | Capacité d'autofinancement |  |
 | Investissement | 3 121 | Financement de l'actif par l'Etat | 3 120 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 4 414 | Total des ressources | 3 120 |
-|  |  | Diminution du fonds de roulement | 1 293 |
+| Total | 4 414 | Total des ressources | 3 120 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 293 |
 <!-- /tableau -->
 
 <!-- p. 464 -->
@@ -17670,15 +17679,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 943 |
 | Investissement | 6 051 | Financement de l'actif par l'Etat | 92 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 6 051 | Total des ressources | 1 035 |
-|  |  | Diminution du fonds de roulement | 5 017 |
+| Total | 6 051 | Total des ressources | 1 035 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 5 017 |
 <!-- /tableau -->
 
 <!-- tableau id=p466-t402 pages=466 -->
@@ -17757,14 +17766,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 124 100 | Capacité d'autofinancement |  |
 | Investissement |  | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 124 100 | Total des ressources Diminution du fonds de roulement | 124 100 |
+| Total | 124 100 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 124 100 |
 <!-- /tableau -->
 
 <!-- p. 469 -->
@@ -17855,14 +17865,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 033 425 | Capacité d'autofinancement |  |
 | Investissement | 3 975 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 037 400 | Total des ressources Diminution du fonds de roulement | 1 037 400 |
+| Total | 1 037 400 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 037 400 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -17906,15 +17917,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 141 704 |
 | Investissement | 283 500 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 283 500 | Total des ressources | 141 704 |
-|  |  | Diminution du fonds de roulement | 141 796 |
+| Total | 283 500 | Total des ressources | 141 704 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 141 796 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -17956,15 +17967,15 @@ Personnel Fonctionnement Intervention Investissement Total
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 40 544 | Capacité d'autofinancement |  |
 | Investissement |  | Financement de l'actif par l'Etat | 9 252 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 40 544 | Total des ressources | 9 252 |
-|  |  | Diminution du fonds de roulement | 31 292 |
+| Total | 40 544 | Total des ressources | 9 252 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 31 292 |
 <!-- /tableau -->
 
 <!-- tableau id=p474-t402 pages=474 -->
@@ -18070,14 +18081,15 @@ Personnel Fonctionnement Intervention Investissement Total
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 904 |
 | Investissement | 1 378 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 474 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 378 | Total des ressources Diminution du fonds de roulement | 1 378 |
+| Total | 1 378 | Total des ressources | 1 378 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p477-t402 pages=477 -->
@@ -18160,15 +18172,15 @@ Personnel Fonctionnement Intervention Investissement Total
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 2 500 | Capacité d'autofinancement |  |
 | Investissement | 5 941 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 5 901 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 8 441 | Total des ressources | 5 901 |
-|  |  | Diminution du fonds de roulement | 2 539 |
+| Total | 8 441 | Total des ressources | 5 901 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 539 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -18222,14 +18234,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 660 | Capacité d'autofinancement |  |
 | Investissement | 95 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 755 | Total des ressources Diminution du fonds de roulement | 755 |
+| Total | 755 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 755 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -18274,14 +18287,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 4 840 | Capacité d'autofinancement |  |
 | Investissement | 558 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 5 398 | Total des ressources Diminution du fonds de roulement | 5 398 |
+| Total | 5 398 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 5 398 |
 <!-- /tableau -->
 
 <!-- p. 483 -->
@@ -18371,14 +18385,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 910 | Capacité d'autofinancement |  |
 | Investissement | 863 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 773 | Total des ressources Diminution du fonds de roulement | 2 773 |
+| Total | 2 773 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 773 |
 <!-- /tableau -->
 
 <!-- tableau id=p485-t402 pages=485 -->
@@ -18452,16 +18467,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget | Ressources | Budget |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
-|  | Initial |  | Initial |
-|  | 2024 |  | 2024 |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
 | Investissement |  | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Total |  | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -18511,15 +18525,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 2 431 |
 | Investissement | 8 100 | Financement de l'actif par l'Etat | 4 798 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 8 100 | Total des ressources | 7 228 |
-|  |  | Diminution du fonds de roulement | 872 |
+| Total | 8 100 | Total des ressources | 7 228 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 872 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -18565,15 +18579,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 477 | Capacité d'autofinancement |  |
 | Investissement | 4 246 | Financement de l'actif par l'Etat | 2 946 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 1 300 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 4 723 | Total des ressources | 4 246 |
-|  |  | Diminution du fonds de roulement | 477 |
+| Total | 4 723 | Total des ressources | 4 246 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 477 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -18624,15 +18638,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 10 611 |
 | Investissement | 49 204 | Financement de l'actif par l'Etat | 3 878 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 9 461 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 425 | Augmentation des dettes financières | 170 |
-| Total Augmentation du fonds de roulement | 49 630 | Total des ressources | 24 120 |
-|  |  | Diminution du fonds de roulement | 25 510 |
+| Total | 49 630 | Total des ressources | 24 120 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 25 510 |
 <!-- /tableau -->
 
 <!-- tableau id=p492-t402 pages=492 -->
@@ -18715,13 +18729,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois › Insuffisance d'autofinancement | Budget › Initial › 2024 | Ressources › Capacité d'autofinancement | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
+| Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
 | Investissement | 24 | Financement de l'actif par l'Etat | 24 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 24 | Total des ressources Diminution du fonds de roulement | 24 |
+| Total | 24 | Total des ressources | 24 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -18775,15 +18791,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 2 153 |
 | Investissement | 9 932 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 515 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 9 932 | Total des ressources | 2 667 |
-|  |  | Diminution du fonds de roulement | 7 265 |
+| Total | 9 932 | Total des ressources | 2 667 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 7 265 |
 <!-- /tableau -->
 
 <!-- tableau id=p496-t402 pages=496 -->
@@ -18884,15 +18900,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 11 481 |
 | Investissement | 28 102 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 1 994 |
 |  |  | Autres ressources | 927 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 28 102 | Total des ressources | 14 402 |
-|  |  | Diminution du fonds de roulement | 13 700 |
+| Total | 28 102 | Total des ressources | 14 402 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 13 700 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -18947,15 +18963,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 3 518 |
 | Investissement | 65 735 | Financement de l'actif par l'Etat | 16 825 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 20 385 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 65 735 | Total des ressources | 40 727 |
-|  |  | Diminution du fonds de roulement | 25 008 |
+| Total | 65 735 | Total des ressources | 40 727 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 25 008 |
 <!-- /tableau -->
 
 <!-- tableau id=p501-t402 pages=501 -->
@@ -19038,15 +19054,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 12 287 |
 | Investissement | 34 350 | Financement de l'actif par l'Etat | 10 912 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 3 253 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 34 350 | Total des ressources | 26 452 |
-|  |  | Diminution du fonds de roulement | 7 898 |
+| Total | 34 350 | Total des ressources | 26 452 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 7 898 |
 <!-- /tableau -->
 
 <!-- p. 504 -->
@@ -19135,15 +19151,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 173 |
 | Investissement | 220 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 220 | Total des ressources | 173 |
-|  |  | Diminution du fonds de roulement | 47 |
+| Total | 220 | Total des ressources | 173 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 47 |
 <!-- /tableau -->
 
 <!-- tableau id=p506-t402 pages=506 -->
@@ -19225,14 +19241,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 398 | Capacité d'autofinancement |  |
 | Investissement | 749 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 147 | Total des ressources Diminution du fonds de roulement | 1 147 |
+| Total | 1 147 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 147 |
 <!-- /tableau -->
 
 <!-- p. 509 -->
@@ -19327,14 +19344,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 7 847 | Capacité d'autofinancement |  |
 | Investissement | 1 262 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 9 109 | Total des ressources Diminution du fonds de roulement | 9 109 |
+| Total | 9 109 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 9 109 |
 <!-- /tableau -->
 
 <!-- tableau id=p511-t416 pages=511 -->
@@ -19425,15 +19443,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 628 | Capacité d'autofinancement |  |
 | Investissement | 3 951 | Financement de l'actif par l'Etat | 350 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 1 642 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 5 579 | Total des ressources | 1 992 |
-|  |  | Diminution du fonds de roulement | 3 587 |
+| Total | 5 579 | Total des ressources | 1 992 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 587 |
 <!-- /tableau -->
 
 <!-- p. 514 -->
@@ -19521,15 +19539,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 4 803 |
 | Investissement | 7 250 | Financement de l'actif par l'Etat | 166 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 7 250 | Total des ressources | 4 969 |
-|  |  | Diminution du fonds de roulement | 2 281 |
+| Total | 7 250 | Total des ressources | 4 969 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 281 |
 <!-- /tableau -->
 
 <!-- tableau id=p516-t402 pages=516 -->
@@ -19615,15 +19633,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 125 | Capacité d'autofinancement |  |
 | Investissement | 324 | Financement de l'actif par l'Etat | 5 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 5 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 449 | Total des ressources | 10 |
-|  |  | Diminution du fonds de roulement | 439 |
+| Total | 449 | Total des ressources | 10 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 439 |
 <!-- /tableau -->
 
 <!-- p. 519 -->
@@ -19708,15 +19726,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 992 |
 | Investissement | 16 110 | Financement de l'actif par l'Etat | 10 017 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 95 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 16 110 | Total des ressources | 11 104 |
-|  |  | Diminution du fonds de roulement | 5 006 |
+| Total | 16 110 | Total des ressources | 11 104 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 5 006 |
 <!-- /tableau -->
 
 <!-- tableau id=p521-t402 pages=521 -->
@@ -19800,15 +19818,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 349 | Capacité d'autofinancement |  |
 | Investissement | 531 | Financement de l'actif par l'Etat | 93 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 880 | Total des ressources | 93 |
-|  |  | Diminution du fonds de roulement | 787 |
+| Total | 880 | Total des ressources | 93 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 787 |
 <!-- /tableau -->
 
 <!-- p. 524 -->
@@ -19893,14 +19911,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 29 107 | Capacité d'autofinancement |  |
 | Investissement | 9 150 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 38 257 | Total des ressources Diminution du fonds de roulement | 38 257 |
+| Total | 38 257 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 38 257 |
 <!-- /tableau -->
 
 <!-- tableau id=p526-t402 pages=526 -->
@@ -19982,15 +20001,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 35 968 |
 | Investissement | 84 564 | Financement de l'actif par l'Etat | 12 000 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 26 000 |
 |  |  | Autres ressources | 1 000 |
 | Remboursement des dettes financières | 25 | Augmentation des dettes financières | 100 |
-| Total Augmentation du fonds de roulement | 84 589 | Total des ressources | 75 068 |
-|  |  | Diminution du fonds de roulement | 9 521 |
+| Total | 84 589 | Total des ressources | 75 068 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 9 521 |
 <!-- /tableau -->
 
 <!-- p. 529 -->
@@ -20078,15 +20097,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 16 747 | Capacité d'autofinancement |  |
 | Investissement | 3 499 | Financement de l'actif par l'Etat | 1 628 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 20 245 | Total des ressources | 1 628 |
-|  |  | Diminution du fonds de roulement | 18 617 |
+| Total | 20 245 | Total des ressources | 1 628 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 18 617 |
 <!-- /tableau -->
 
 <!-- tableau id=p531-t402 pages=531 -->
@@ -20171,15 +20190,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 7 591 |
 | Investissement | 22 794 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 812 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 22 794 | Total des ressources | 8 402 |
-|  |  | Diminution du fonds de roulement | 14 391 |
+| Total | 22 794 | Total des ressources | 8 402 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 14 391 |
 <!-- /tableau -->
 
 <!-- p. 534 -->
@@ -20266,15 +20285,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 3 309 | Capacité d'autofinancement |  |
 | Investissement | 3 249 | Financement de l'actif par l'Etat | 1 134 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 6 559 | Total des ressources | 1 134 |
-|  |  | Diminution du fonds de roulement | 5 425 |
+| Total | 6 559 | Total des ressources | 1 134 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 5 425 |
 <!-- /tableau -->
 
 <!-- tableau id=p536-t402 pages=536 -->
@@ -20367,15 +20386,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 31 573 | Capacité d'autofinancement |  |
 | Investissement | 42 000 | Financement de l'actif par l'Etat | 2 900 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 7 500 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 73 573 | Total des ressources | 10 400 |
-|  |  | Diminution du fonds de roulement | 63 173 |
+| Total | 73 573 | Total des ressources | 10 400 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 63 173 |
 <!-- /tableau -->
 
 <!-- p. 539 -->
@@ -20464,14 +20483,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 5 830 | Capacité d'autofinancement |  |
 | Investissement | 2 295 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 8 125 | Total des ressources Diminution du fonds de roulement | 8 125 |
+| Total | 8 125 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 8 125 |
 <!-- /tableau -->
 
 <!-- tableau id=p541-t402 pages=541 -->
@@ -20558,15 +20578,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 67 |
 | Investissement | 702 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 702 | Total des ressources | 67 |
-|  |  | Diminution du fonds de roulement | 635 |
+| Total | 702 | Total des ressources | 67 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 635 |
 <!-- /tableau -->
 
 <!-- p. 544 -->
@@ -20651,15 +20671,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 4 129 | Capacité d'autofinancement |  |
 | Investissement | 1 375 | Financement de l'actif par l'Etat | 1 611 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 5 504 | Total des ressources | 1 611 |
-|  |  | Diminution du fonds de roulement | 3 893 |
+| Total | 5 504 | Total des ressources | 1 611 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 893 |
 <!-- /tableau -->
 
 <!-- tableau id=p546-t402 pages=546 -->
@@ -20742,14 +20762,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 3 411 | Capacité d'autofinancement |  |
 | Investissement | 3 584 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 6 995 | Total des ressources Diminution du fonds de roulement | 6 995 |
+| Total | 6 995 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 6 995 |
 <!-- /tableau -->
 
 <!-- p. 549 -->
@@ -20836,15 +20857,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 429 |
 | Investissement | 903 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 903 | Total des ressources | 429 |
-|  |  | Diminution du fonds de roulement | 475 |
+| Total | 903 | Total des ressources | 429 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 475 |
 <!-- /tableau -->
 
 <!-- tableau id=p551-t402 pages=551 -->
@@ -20925,15 +20946,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 1 088 |
 | Investissement | 4 816 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 4 816 | Total des ressources | 1 088 |
-|  |  | Diminution du fonds de roulement | 3 727 |
+| Total | 4 816 | Total des ressources | 1 088 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 727 |
 <!-- /tableau -->
 
 <!-- p. 554 -->
@@ -21018,15 +21039,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 3 217 |
 | Investissement | 15 842 | Financement de l'actif par l'Etat | 3 313 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 106 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 15 842 | Total des ressources | 6 635 |
-|  |  | Diminution du fonds de roulement | 9 207 |
+| Total | 15 842 | Total des ressources | 6 635 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 9 207 |
 <!-- /tableau -->
 
 <!-- tableau id=p556-t402 pages=556 -->
@@ -21115,15 +21136,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 5 960 |
 | Investissement | 28 786 | Financement de l'actif par l'Etat | 7 114 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 100 |
 | Remboursement des dettes financières | 2 287 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 31 073 | Total des ressources | 13 174 |
-|  |  | Diminution du fonds de roulement | 17 899 |
+| Total | 31 073 | Total des ressources | 13 174 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 17 899 |
 <!-- /tableau -->
 
 <!-- p. 559 -->
@@ -21219,15 +21240,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 3 542 |
 | Investissement | 9 704 | Financement de l'actif par l'Etat | 6 009 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 405 |
 | Remboursement des dettes financières | 1 867 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 11 570 | Total des ressources | 9 956 |
-|  |  | Diminution du fonds de roulement | 1 614 |
+| Total | 11 570 | Total des ressources | 9 956 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 614 |
 <!-- /tableau -->
 
 <!-- p. 562 -->
@@ -21317,15 +21338,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 1 811 |
 | Investissement | 2 114 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 114 | Total des ressources | 1 811 |
-|  |  | Diminution du fonds de roulement | 303 |
+| Total | 2 114 | Total des ressources | 1 811 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 303 |
 <!-- /tableau -->
 
 <!-- tableau id=p564-t402 pages=564 -->
@@ -21410,15 +21431,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 3 348 |
 | Investissement | 14 000 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 2 800 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 14 000 | Total des ressources | 6 148 |
-|  |  | Diminution du fonds de roulement | 7 852 |
+| Total | 14 000 | Total des ressources | 6 148 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 7 852 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -21468,14 +21489,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 18 105 |
 | Investissement | 25 912 | Financement de l'actif par l'Etat | 7 402 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 50 |
 |  |  | Autres ressources | 355 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 25 912 | Total des ressources Diminution du fonds de roulement | 25 912 |
+| Total | 25 912 | Total des ressources | 25 912 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p568-t402 pages=568 -->
@@ -21558,15 +21580,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 248 | Capacité d'autofinancement |  |
 | Investissement | 608 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 264 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 856 | Total des ressources | 264 |
-|  |  | Diminution du fonds de roulement | 592 |
+| Total | 856 | Total des ressources | 264 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 592 |
 <!-- /tableau -->
 
 <!-- p. 571 -->
@@ -21651,15 +21673,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 527 |
 | Investissement | 3 350 | Financement de l'actif par l'Etat | 390 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 3 350 | Total des ressources | 918 |
-|  |  | Diminution du fonds de roulement | 2 432 |
+| Total | 3 350 | Total des ressources | 918 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 432 |
 <!-- /tableau -->
 
 <!-- tableau id=p573-t402 pages=573 -->
@@ -21742,15 +21764,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 5 183 |
 | Investissement | 26 762 | Financement de l'actif par l'Etat | 1 480 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 4 540 |
 |  |  | Autres ressources | 1 000 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 26 762 | Total des ressources | 12 204 |
-|  |  | Diminution du fonds de roulement | 14 558 |
+| Total | 26 762 | Total des ressources | 12 204 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 14 558 |
 <!-- /tableau -->
 
 <!-- p. 576 -->
@@ -21839,15 +21861,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 207 | Capacité d'autofinancement |  |
 | Investissement | 4 425 | Financement de l'actif par l'Etat | 8 106 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 38 |
 |  |  | Autres ressources | 150 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 5 632 | Total des ressources Diminution du fonds de roulement | 8 294 |
-| Augmentation du fonds de roulement | 2 662 |  |  |
+| Total | 5 632 | Total des ressources | 8 294 |
+| Augmentation du fonds de roulement | 2 662 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p578-t402 pages=578 -->
@@ -21931,15 +21953,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 821 | Capacité d'autofinancement |  |
 | Investissement | 10 157 | Financement de l'actif par l'Etat | 8 789 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 1 000 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 11 979 | Total des ressources | 9 789 |
-|  |  | Diminution du fonds de roulement | 2 190 |
+| Total | 11 979 | Total des ressources | 9 789 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 190 |
 <!-- /tableau -->
 
 <!-- p. 581 -->
@@ -22042,15 +22064,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 3 153 | Capacité d'autofinancement |  |
 | Investissement | 4 196 | Financement de l'actif par l'Etat | 1 182 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 1 938 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 7 349 | Total des ressources | 3 120 |
-|  |  | Diminution du fonds de roulement | 4 229 |
+| Total | 7 349 | Total des ressources | 3 120 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 4 229 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -22098,15 +22120,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 14 049 |
 | Investissement | 76 055 | Financement de l'actif par l'Etat | 4 800 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 40 929 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 76 055 | Total des ressources | 59 779 |
-|  |  | Diminution du fonds de roulement | 16 276 |
+| Total | 76 055 | Total des ressources | 59 779 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 16 276 |
 <!-- /tableau -->
 
 <!-- tableau id=p585-t402 pages=585 -->
@@ -22188,15 +22210,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 199 |
 | Investissement | 6 848 | Financement de l'actif par l'Etat | 4 142 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 6 848 | Total des ressources | 4 341 |
-|  |  | Diminution du fonds de roulement | 2 507 |
+| Total | 6 848 | Total des ressources | 4 341 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 507 |
 <!-- /tableau -->
 
 <!-- p. 588 -->
@@ -22283,15 +22305,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 225 |
 | Investissement | 150 | Financement de l'actif par l'Etat | 51 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 150 | Total des ressources Diminution du fonds de roulement | 276 |
-| Augmentation du fonds de roulement | 126 |  |  |
+| Total | 150 | Total des ressources | 276 |
+| Augmentation du fonds de roulement | 126 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p590-t402 pages=590 -->
@@ -22376,15 +22398,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 3 456 | Capacité d'autofinancement |  |
 | Investissement | 8 789 | Financement de l'actif par l'Etat | 12 870 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 12 245 | Total des ressources Diminution du fonds de roulement | 12 870 |
-| Augmentation du fonds de roulement | 625 |  |  |
+| Total | 12 245 | Total des ressources | 12 870 |
+| Augmentation du fonds de roulement | 625 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 593 -->
@@ -22472,15 +22494,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 726 | Capacité d'autofinancement |  |
 | Investissement | 1 533 | Financement de l'actif par l'Etat | 367 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 259 | Total des ressources | 367 |
-|  |  | Diminution du fonds de roulement | 1 892 |
+| Total | 2 259 | Total des ressources | 367 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 892 |
 <!-- /tableau -->
 
 <!-- tableau id=p595-t402 pages=595 -->
@@ -22564,15 +22586,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 90 | Capacité d'autofinancement |  |
 | Investissement | 1 808 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 540 |
 |  |  | Autres ressources | 90 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 898 | Total des ressources | 630 |
-|  |  | Diminution du fonds de roulement | 1 268 |
+| Total | 1 898 | Total des ressources | 630 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 268 |
 <!-- /tableau -->
 
 <!-- p. 598 -->
@@ -22658,15 +22680,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 20 653 |
 | Investissement | 21 122 | Financement de l'actif par l'Etat | 1 000 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 200 |
 |  |  | Autres ressources | 650 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 21 122 | Total des ressources Diminution du fonds de roulement | 22 503 |
-| Augmentation du fonds de roulement | 1 381 |  |  |
+| Total | 21 122 | Total des ressources | 22 503 |
+| Augmentation du fonds de roulement | 1 381 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p600-t402 pages=600 -->
@@ -22748,15 +22770,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 96 |
 | Investissement | 109 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 109 | Total des ressources | 96 |
-|  |  | Diminution du fonds de roulement | 13 |
+| Total | 109 | Total des ressources | 96 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 13 |
 <!-- /tableau -->
 
 <!-- p. 603 -->
@@ -22842,15 +22864,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 6 620 |
 | Investissement | 13 433 | Financement de l'actif par l'Etat | 9 500 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 13 433 | Total des ressources Diminution du fonds de roulement | 16 120 |
-| Augmentation du fonds de roulement | 2 686 |  |  |
+| Total | 13 433 | Total des ressources | 16 120 |
+| Augmentation du fonds de roulement | 2 686 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p605-t402 pages=605 -->
@@ -22936,15 +22958,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 3 079 | Capacité d'autofinancement |  |
 | Investissement | 1 288 | Financement de l'actif par l'Etat | 1 781 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 4 367 | Total des ressources | 1 781 |
-|  |  | Diminution du fonds de roulement | 2 586 |
+| Total | 4 367 | Total des ressources | 1 781 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 586 |
 <!-- /tableau -->
 
 <!-- p. 608 -->
@@ -23030,15 +23052,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 7 028 | Capacité d'autofinancement |  |
 | Investissement | 1 026 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 21 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 8 054 | Total des ressources | 21 |
-|  |  | Diminution du fonds de roulement | 8 033 |
+| Total | 8 054 | Total des ressources | 21 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 8 033 |
 <!-- /tableau -->
 
 <!-- tableau id=p610-t402 pages=610 -->
@@ -23124,15 +23146,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 20 582 |
 | Investissement | 94 708 | Financement de l'actif par l'Etat | 29 830 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 7 820 |
 |  |  | Autres ressources | 21 010 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 94 708 | Total des ressources | 79 242 |
-|  |  | Diminution du fonds de roulement | 15 465 |
+| Total | 94 708 | Total des ressources | 79 242 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 15 465 |
 <!-- /tableau -->
 
 <!-- p. 613 -->
@@ -23219,15 +23241,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 38 111 |
 | Investissement | 60 576 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 22 354 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 60 576 | Total des ressources | 60 465 |
-|  |  | Diminution du fonds de roulement | 111 |
+| Total | 60 576 | Total des ressources | 60 465 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 111 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -23278,15 +23300,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 1 790 |
 | Investissement | 3 718 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 3 718 | Total des ressources | 1 790 |
-|  |  | Diminution du fonds de roulement | 1 928 |
+| Total | 3 718 | Total des ressources | 1 790 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 928 |
 <!-- /tableau -->
 
 <!-- p. 617 -->
@@ -23374,15 +23396,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 378 | Capacité d'autofinancement |  |
 | Investissement | 2 258 | Financement de l'actif par l'Etat | 2 098 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 636 | Total des ressources | 2 098 |
-|  |  | Diminution du fonds de roulement | 538 |
+| Total | 2 636 | Total des ressources | 2 098 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 538 |
 <!-- /tableau -->
 
 <!-- tableau id=p619-t402 pages=619 -->
@@ -23468,15 +23490,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 7 536 |
 | Investissement | 31 832 | Financement de l'actif par l'Etat | 6 115 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 12 771 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 31 832 | Total des ressources | 26 422 |
-|  |  | Diminution du fonds de roulement | 5 410 |
+| Total | 31 832 | Total des ressources | 26 422 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 5 410 |
 <!-- /tableau -->
 
 <!-- p. 622 -->
@@ -23565,15 +23587,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 14 359 |
 | Investissement | 20 404 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 836 |
 |  |  | Autres ressources | 2 186 |
 | Remboursement des dettes financières | 3 745 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 24 149 | Total des ressources | 17 381 |
-|  |  | Diminution du fonds de roulement | 6 768 |
+| Total | 24 149 | Total des ressources | 17 381 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 6 768 |
 <!-- /tableau -->
 
 <!-- tableau id=p624-t402 pages=624 -->
@@ -23658,14 +23680,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 199 | Capacité d'autofinancement |  |
 | Investissement | 4 047 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 4 245 | Total des ressources Diminution du fonds de roulement | 4 245 |
+| Total | 4 245 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 4 245 |
 <!-- /tableau -->
 
 <!-- p. 627 -->
@@ -23753,15 +23776,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 295 |
 | Investissement | 12 707 | Financement de l'actif par l'Etat | 5 137 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 1 619 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières | 7 |
-| Total Augmentation du fonds de roulement | 12 707 | Total des ressources | 7 059 |
-|  |  | Diminution du fonds de roulement | 5 648 |
+| Total | 12 707 | Total des ressources | 7 059 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 5 648 |
 <!-- /tableau -->
 
 <!-- tableau id=p629-t402 pages=629 -->
@@ -23851,15 +23874,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 2 925 |
 | Investissement | 4 876 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 92 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 31 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 4 907 | Total des ressources | 3 017 |
-|  |  | Diminution du fonds de roulement | 1 890 |
+| Total | 4 907 | Total des ressources | 3 017 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 890 |
 <!-- /tableau -->
 
 <!-- p. 632 -->
@@ -23947,15 +23970,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 39 208 | Capacité d'autofinancement |  |
 | Investissement | 286 542 | Financement de l'actif par l'Etat | 173 812 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 23 302 |
 |  |  | Autres ressources | 1 052 |
 | Remboursement des dettes financières | 47 106 | Augmentation des dettes financières | 68 347 |
-| Total Augmentation du fonds de roulement | 372 856 | Total des ressources | 266 512 |
-|  |  | Diminution du fonds de roulement | 106 343 |
+| Total | 372 856 | Total des ressources | 266 512 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 106 343 |
 <!-- /tableau -->
 
 <!-- tableau id=p634-t402 pages=634 -->
@@ -24044,15 +24067,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 11 913 | Capacité d'autofinancement |  |
 | Investissement | 155 579 | Financement de l'actif par l'Etat | 20 234 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | -18 500 |
 | Remboursement des dettes financières | 349 | Augmentation des dettes financières | 50 000 |
-| Total Augmentation du fonds de roulement | 167 841 | Total des ressources | 51 734 |
-|  |  | Diminution du fonds de roulement | 116 106 |
+| Total | 167 841 | Total des ressources | 51 734 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 116 106 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -24096,15 +24119,15 @@ Personnel Fonctionnement Intervention Investissement Total
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 389 837 | Capacité d'autofinancement |  |
 | Investissement | 3 681 946 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 66 071 | Augmentation des dettes financières | 4 200 000 |
-| Total | 4 137 855 | Total des ressources Diminution du fonds de roulement | 4 200 000 |
-| Augmentation du fonds de roulement | 62 145 |  |  |
+| Total | 4 137 855 | Total des ressources | 4 200 000 |
+| Augmentation du fonds de roulement | 62 145 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p638-t402 pages=638 -->
@@ -24191,15 +24214,15 @@ Personnel Fonctionnement Intervention Investissement Total
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 4 987 |
 | Investissement | 15 251 | Financement de l'actif par l'Etat | 6 160 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 1 134 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 15 251 | Total des ressources | 12 281 |
-|  |  | Diminution du fonds de roulement | 2 969 |
+| Total | 15 251 | Total des ressources | 12 281 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 969 |
 <!-- /tableau -->
 
 <!-- p. 641 -->
@@ -24286,14 +24309,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 86 696 | Capacité d'autofinancement |  |
 | Investissement | 1 989 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 88 685 | Total des ressources Diminution du fonds de roulement | 88 685 |
+| Total | 88 685 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 88 685 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -24341,15 +24365,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 486 | Capacité d'autofinancement |  |
 | Investissement | 1 073 | Financement de l'actif par l'Etat | 529 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 559 | Total des ressources | 529 |
-|  |  | Diminution du fonds de roulement | 1 029 |
+| Total | 1 559 | Total des ressources | 529 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 029 |
 <!-- /tableau -->
 
 <!-- p. 645 -->
@@ -24436,15 +24460,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 189 | Capacité d'autofinancement |  |
 | Investissement | 1 220 | Financement de l'actif par l'Etat | 515 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 409 | Total des ressources | 515 |
-|  |  | Diminution du fonds de roulement | 1 894 |
+| Total | 2 409 | Total des ressources | 515 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 894 |
 <!-- /tableau -->
 
 <!-- tableau id=p647-t402 pages=647 -->
@@ -24529,15 +24553,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 741 | Capacité d'autofinancement |  |
 | Investissement | 2 754 | Financement de l'actif par l'Etat | 473 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 3 495 | Total des ressources | 473 |
-|  |  | Diminution du fonds de roulement | 3 023 |
+| Total | 3 495 | Total des ressources | 473 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 023 |
 <!-- /tableau -->
 
 <!-- p. 650 -->
@@ -24627,15 +24651,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 3 115 | Capacité d'autofinancement |  |
 | Investissement | 36 358 | Financement de l'actif par l'Etat | 11 743 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 1 523 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 39 474 | Total des ressources | 13 266 |
-|  |  | Diminution du fonds de roulement | 26 208 |
+| Total | 39 474 | Total des ressources | 13 266 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 26 208 |
 <!-- /tableau -->
 
 <!-- tableau id=p652-t402 pages=652 -->
@@ -24720,15 +24744,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 3 974 | Capacité d'autofinancement |  |
 | Investissement | 1 770 067 | Financement de l'actif par l'Etat | 450 492 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 516 580 |
 |  |  | Autres ressources | 75 844 |
 | Remboursement des dettes financières | 45 961 | Augmentation des dettes financières | 18 634 |
-| Total Augmentation du fonds de roulement | 1 820 002 | Total des ressources | 1 061 550 |
-|  |  | Diminution du fonds de roulement | 758 452 |
+| Total | 1 820 002 | Total des ressources | 1 061 550 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 758 452 |
 <!-- /tableau -->
 
 <!-- p. 655 -->
@@ -24833,15 +24857,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 22 890 |
 | Investissement | 309 563 | Financement de l'actif par l'Etat | 173 491 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 94 678 |
 |  |  | Autres ressources | 671 |
 | Remboursement des dettes financières | 15 525 | Augmentation des dettes financières | 17 725 |
-| Total Augmentation du fonds de roulement | 325 088 | Total des ressources | 309 455 |
-|  |  | Diminution du fonds de roulement | 15 633 |
+| Total | 325 088 | Total des ressources | 309 455 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 15 633 |
 <!-- /tableau -->
 
 <!-- p. 658 -->
@@ -24927,15 +24951,15 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
+| Emplois | Budget Initial 2024 | Ressources | Budget Initial 2024 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 8 403 |
 | Investissement | 33 558 | Financement de l'actif par l'Etat | 23 300 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 22 157 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 33 558 | Total des ressources Diminution du fonds de roulement | 53 860 |
-| Augmentation du fonds de roulement | 20 302 |  |  |
+| Total | 33 558 | Total des ressources | 53 860 |
+| Augmentation du fonds de roulement | 20 302 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p660-t402 pages=660 -->

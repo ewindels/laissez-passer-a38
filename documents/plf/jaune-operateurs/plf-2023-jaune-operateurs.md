@@ -8192,7 +8192,8 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 300 | Total des ressources Diminution du fonds de roulement | 300 |
+| Total | 300 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 300 |
 <!-- /tableau -->
 
 <!-- tableau id=p199-t341 pages=199 -->
@@ -8280,8 +8281,8 @@ Opérateur rattaché au programme 181 « Prévention des risques » de la miss
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 85 |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 53 206 | Total des ressources | 85 |
-|  |  | Diminution du fonds de roulement | 53 121 |
+| Total | 53 206 | Total des ressources | 85 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 53 121 |
 <!-- /tableau -->
 
 <!-- tableau id=p201-t341 pages=201 -->
@@ -8391,8 +8392,8 @@ Opérateur rattaché au programme 185 « Diplomatie culturelle et d'influence 
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 14 973 | Augmentation des dettes fianncières | 7 400 |
-| Total Augmentation du fonds de roulement | 73 339 | Total des ressources | 19 179 |
-|  |  | Diminution du fonds de roulement | 54 160 |
+| Total | 73 339 | Total des ressources | 19 179 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 54 160 |
 <!-- /tableau -->
 
 <!-- p. 204 -->
@@ -8480,7 +8481,8 @@ Opérateur rattaché au programme 304 « Inclusion sociale et protection des pe
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 302 | Total des ressources Diminution du fonds de roulement | 302 |
+| Total | 302 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 302 |
 <!-- /tableau -->
 
 <!-- p. 206 -->
@@ -8566,7 +8568,8 @@ Opérateur rattaché au programme 203 « Infrastructures et services de transpo
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 48 536 | Total des ressources Diminution du fonds de roulement | 48 536 |
+| Total | 48 536 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 48 536 |
 <!-- /tableau -->
 
 <!-- p. 208 -->
@@ -8653,8 +8656,8 @@ Opérateur rattaché au programme 103 « Accompagnement des mutations économiq
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 5 000 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 10 000 | Augmentation des dettes fianncières | 6 650 |
-| Total Augmentation du fonds de roulement | 142 101 | Total des ressources | 28 089 |
-|  |  | Diminution du fonds de roulement | 114 012 |
+| Total | 142 101 | Total des ressources | 28 089 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 114 012 |
 <!-- /tableau -->
 
 ##### DÉPENSES PAR DESTINATION
@@ -8706,8 +8709,8 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 500 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 2 564 | Total des ressources | 2 231 |
-|  |  | Diminution du fonds de roulement | 333 |
+| Total | 2 564 | Total des ressources | 2 231 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 333 |
 <!-- /tableau -->
 
 <!-- p. 211 -->
@@ -8795,8 +8798,8 @@ Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de 
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 232 065 |
 |  |  | Autres ressources | 35 |
 | Remboursement des dettes financières | 5 000 | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 357 184 | Total des ressources | 232 100 |
-|  |  | Diminution du fonds de roulement | 125 084 |
+| Total | 357 184 | Total des ressources | 232 100 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 125 084 |
 <!-- /tableau -->
 
 <!-- p. 213 -->
@@ -8890,7 +8893,8 @@ Opérateur rattaché au programme 310 « Conduite et pilotage de la politique d
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 475 | Total des ressources Diminution du fonds de roulement | 475 |
+| Total | 475 | Total des ressources | 475 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p215-t341 pages=215 -->
@@ -8979,8 +8983,8 @@ Opérateur rattaché au programme 111 « Amélioration de la qualité de l'empl
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total | 899 | Total des ressources Diminution du fonds de roulement | 3 003 |
-| Augmentation du fonds de roulement | 2 104 |  |  |
+| Total | 899 | Total des ressources | 3 003 |
+| Augmentation du fonds de roulement | 2 104 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p217-t341 pages=217 -->
@@ -9069,7 +9073,8 @@ Opérateur rattaché au programme 135 « Urbanisme, territoires et amélioratio
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 126 068 | Total des ressources Diminution du fonds de roulement | 126 068 |
+| Total | 126 068 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 126 068 |
 <!-- /tableau -->
 
 <!-- tableau id=p219-t341 pages=219 -->
@@ -9148,8 +9153,8 @@ Opérateur rattaché au programme 135 « Urbanisme, territoires et amélioratio
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 57 |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 1 509 | Total des ressources | 57 |
-|  |  | Diminution du fonds de roulement | 1 452 |
+| Total | 1 509 | Total des ressources | 57 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 452 |
 <!-- /tableau -->
 
 <!-- p. 221 -->
@@ -9238,8 +9243,8 @@ Opérateur rattaché au programme 112 « Impulsion et coordination de la politi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 7 541 |
 |  |  | Autres ressources | 8 255 |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total | 17 206 | Total des ressources Diminution du fonds de roulement | 26 285 |
-| Augmentation du fonds de roulement | 9 078 |  |  |
+| Total | 17 206 | Total des ressources | 26 285 |
+| Augmentation du fonds de roulement | 9 078 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 223 -->
@@ -9335,8 +9340,8 @@ Opérateur rattaché au programme 174 « Énergie, climat et après-mines » d
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 19 659 |
 | Remboursement des dettes financières | 1 250 | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 42 623 | Total des ressources | 38 829 |
-|  |  | Diminution du fonds de roulement | 3 794 |
+| Total | 42 623 | Total des ressources | 38 829 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 794 |
 <!-- /tableau -->
 
 <!-- p. 225 -->
@@ -9393,8 +9398,8 @@ Opérateur rattaché au programme 134 « Développement des entreprises et rég
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 50 |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 9 437 | Total des ressources | 3 602 |
-|  |  | Diminution du fonds de roulement | 5 835 |
+| Total | 9 437 | Total des ressources | 3 602 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 5 835 |
 <!-- /tableau -->
 
 <!-- tableau id=p226-t341 pages=226 -->
@@ -9485,8 +9490,8 @@ Opérateur rattaché au programme 174 « Énergie, climat et après-mines » d
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 6 661 |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total | 3 277 | Total des ressources Diminution du fonds de roulement | 6 661 |
-| Augmentation du fonds de roulement | 3 384 |  |  |
+| Total | 3 277 | Total des ressources | 6 661 |
+| Augmentation du fonds de roulement | 3 384 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p228-t341 pages=228 -->
@@ -9579,8 +9584,8 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total | 4 848 | Total des ressources Diminution du fonds de roulement | 250 218 |
-| Augmentation du fonds de roulement | 245 370 |  |  |
+| Total | 4 848 | Total des ressources | 250 218 |
+| Augmentation du fonds de roulement | 245 370 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p230-t341 pages=230 -->
@@ -9673,7 +9678,8 @@ Opérateur rattaché au programme 219 « Sport » de la mission « Sport, jeu
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 141 194 | Total des ressources Diminution du fonds de roulement | 141 194 |
+| Total | 141 194 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 141 194 |
 <!-- /tableau -->
 
 <!-- tableau id=p232-t341 pages=232 -->
@@ -9761,8 +9767,8 @@ Opérateur rattaché au programme 161 « Sécurité civile » de la mission «
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 2 400 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 9 180 | Total des ressources | 4 320 |
-|  |  | Diminution du fonds de roulement | 4 860 |
+| Total | 9 180 | Total des ressources | 4 320 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 4 860 |
 <!-- /tableau -->
 
 <!-- tableau id=p234-t341 pages=234 -->
@@ -9849,8 +9855,8 @@ Opérateur rattaché au programme 206 « Sécurité et qualité sanitaires de l
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 4 135 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 11 883 | Total des ressources | 6 094 |
-|  |  | Diminution du fonds de roulement | 5 789 |
+| Total | 11 883 | Total des ressources | 6 094 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 5 789 |
 <!-- /tableau -->
 
 <!-- tableau id=p236-t341 pages=236 -->
@@ -9938,8 +9944,8 @@ Opérateur rattaché au programme 753 « Contrôle et modernisation de la polit
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total | 30 611 | Total des ressources Diminution du fonds de roulement | 31 200 |
-| Augmentation du fonds de roulement | 589 |  |  |
+| Total | 30 611 | Total des ressources | 31 200 |
+| Augmentation du fonds de roulement | 589 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p238-t341 pages=238 -->
@@ -10027,8 +10033,8 @@ Opérateur rattaché au programme 354 « Administration territoriale de l'État
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 58 329 | Total des ressources | 35 895 |
-|  |  | Diminution du fonds de roulement | 22 435 |
+| Total | 58 329 | Total des ressources | 35 895 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 22 435 |
 <!-- /tableau -->
 
 <!-- tableau id=p240-t341 pages=240 -->
@@ -10126,7 +10132,8 @@ Opérateur rattaché au programme 310 « Conduite et pilotage de la politique d
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 969 | Total des ressources Diminution du fonds de roulement | 969 |
+| Total | 969 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 969 |
 <!-- /tableau -->
 
 <!-- tableau id=p242-t341 pages=242 -->
@@ -10214,8 +10221,8 @@ Opérateur rattaché au programme 124 « Conduite et soutien des politiques san
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 10 458 | Total des ressources | 5 086 |
-|  |  | Diminution du fonds de roulement | 5 372 |
+| Total | 10 458 | Total des ressources | 5 086 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 5 372 |
 <!-- /tableau -->
 
 <!-- tableau id=p244-t341 pages=244 -->
@@ -10302,7 +10309,8 @@ Opérateur rattaché au programme 163 « Jeunesse et vie associative » de la 
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 94 528 | Total des ressources Diminution du fonds de roulement | 94 528 |
+| Total | 94 528 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 94 528 |
 <!-- /tableau -->
 
 <!-- p. 246 -->
@@ -10403,8 +10411,8 @@ Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'ag
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 510 |
 |  |  | Autres ressources | 520 |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 73 158 | Total des ressources | 62 169 |
-|  |  | Diminution du fonds de roulement | 10 989 |
+| Total | 73 158 | Total des ressources | 62 169 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 10 989 |
 <!-- /tableau -->
 
 <!-- tableau id=p248-t341 pages=248 -->
@@ -10500,7 +10508,8 @@ Opérateur rattaché au programme 142 « Enseignement supérieur et recherche a
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 60 | Total des ressources Diminution du fonds de roulement | 60 |
+| Total |  | Total des ressources | 60 |
+| Augmentation du fonds de roulement | 60 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 ##### DÉPENSES PAR DESTINATION
@@ -10549,7 +10558,8 @@ Opérateur rattaché au programme 134 « Développement des entreprises et rég
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 1 276 | Total des ressources Diminution du fonds de roulement | 1 276 |
+| Total |  | Total des ressources | 1 276 |
+| Augmentation du fonds de roulement | 1 276 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 ##### DÉPENSES PAR DESTINATION
@@ -10607,8 +10617,8 @@ Opérateur rattaché au programme 150 « Formations supérieures et recherche u
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 36 383 |
 |  |  | Autres ressources | 1 089 |
 | Remboursement des dettes financières | 15 257 | Augmentation des dettes fianncières | 234 |
-| Total Augmentation du fonds de roulement | 154 155 | Total des ressources | 97 603 |
-|  |  | Diminution du fonds de roulement | 56 552 |
+| Total | 154 155 | Total des ressources | 97 603 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 56 552 |
 <!-- /tableau -->
 
 <!-- p. 253 -->
@@ -10715,8 +10725,8 @@ Opérateur rattaché au programme 334 « Livre et industries culturelles » de
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 1 194 |
 |  |  | Autres ressources | 4 662 |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 47 481 | Total des ressources | 41 702 |
-|  |  | Diminution du fonds de roulement | 5 779 |
+| Total | 47 481 | Total des ressources | 41 702 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 5 779 |
 <!-- /tableau -->
 
 <!-- tableau id=p255-t341 pages=255 -->
@@ -10809,8 +10819,8 @@ Opérateur rattaché au programme 334 « Livre et industries culturelles » de
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total | 1 935 | Total des ressources Diminution du fonds de roulement | 8 733 |
-| Augmentation du fonds de roulement | 6 798 |  |  |
+| Total | 1 935 | Total des ressources | 8 733 |
+| Augmentation du fonds de roulement | 6 798 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p257-t341 pages=257 -->
@@ -10900,8 +10910,8 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 4 106 |
 |  |  | Autres ressources | 4 138 |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total | 14 507 | Total des ressources Diminution du fonds de roulement | 16 615 |
-| Augmentation du fonds de roulement | 2 107 |  |  |
+| Total | 14 507 | Total des ressources | 16 615 |
+| Augmentation du fonds de roulement | 2 107 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 ##### DÉPENSES PAR DESTINATION
@@ -10951,8 +10961,8 @@ Opérateur rattaché au programme 134 « Développement des entreprises et rég
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 30 184 | Augmentation des dettes fianncières | 41 960 |
-| Total | 39 179 | Total des ressources Diminution du fonds de roulement | 45 420 |
-| Augmentation du fonds de roulement | 6 240 |  |  |
+| Total | 39 179 | Total des ressources | 45 420 |
+| Augmentation du fonds de roulement | 6 240 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p260-t341 pages=260 -->
@@ -11041,8 +11051,8 @@ Opérateur rattaché au programme 185 « Diplomatie culturelle et d'influence 
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 1 632 | Total des ressources | 794 |
-|  |  | Diminution du fonds de roulement | 838 |
+| Total | 1 632 | Total des ressources | 794 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 838 |
 <!-- /tableau -->
 
 <!-- tableau id=p262-t341 pages=262 -->
@@ -11136,8 +11146,8 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 1 370 | Total des ressources | 872 |
-|  |  | Diminution du fonds de roulement | 498 |
+| Total | 1 370 | Total des ressources | 872 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 498 |
 <!-- /tableau -->
 
 <!-- tableau id=p264-t341 pages=264 -->
@@ -11228,8 +11238,8 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 238 191 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 1 152 941 | Total des ressources | 1 120 441 |
-|  |  | Diminution du fonds de roulement | 32 500 |
+| Total | 1 152 941 | Total des ressources | 1 120 441 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 32 500 |
 <!-- /tableau -->
 
 ##### DÉPENSES PAR DESTINATION
@@ -11293,8 +11303,8 @@ Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de 
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 8 323 |
 |  |  | Autres ressources | 368 |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 39 750 | Total des ressources | 39 187 |
-|  |  | Diminution du fonds de roulement | 563 |
+| Total | 39 750 | Total des ressources | 39 187 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 563 |
 <!-- /tableau -->
 
 <!-- p. 268 -->
@@ -11387,8 +11397,8 @@ Opérateur rattaché au programme 103 « Accompagnement des mutations économiq
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 11 |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 288 | Total des ressources | 77 |
-|  |  | Diminution du fonds de roulement | 211 |
+| Total | 288 | Total des ressources | 77 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 211 |
 <!-- /tableau -->
 
 ##### DÉPENSES PAR DESTINATION
@@ -11440,8 +11450,8 @@ Opérateur rattaché au programme 159 « Expertise, information géographique e
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 10 956 | Total des ressources | 3 777 |
-|  |  | Diminution du fonds de roulement | 7 179 |
+| Total | 10 956 | Total des ressources | 3 777 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 7 179 |
 <!-- /tableau -->
 
 <!-- p. 271 -->
@@ -11540,7 +11550,8 @@ Opérateur rattaché au programme 214 « Soutien de la politique de l'éducatio
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 361 | Total des ressources Diminution du fonds de roulement | 361 |
+| Total | 361 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 361 |
 <!-- /tableau -->
 
 <!-- tableau id=p273-t341 pages=273 -->
@@ -11627,8 +11638,8 @@ Opérateur rattaché au programme 135 « Urbanisme, territoires et amélioratio
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 2 103 |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total | 5 584 | Total des ressources Diminution du fonds de roulement | 30 753 |
-| Augmentation du fonds de roulement | 25 169 |  |  |
+| Total | 5 584 | Total des ressources | 30 753 |
+| Augmentation du fonds de roulement | 25 169 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p275-t341 pages=275 -->
@@ -11713,8 +11724,8 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total | 8 083 | Total des ressources Diminution du fonds de roulement | 9 696 |
-| Augmentation du fonds de roulement | 1 613 |  |  |
+| Total | 8 083 | Total des ressources | 9 696 |
+| Augmentation du fonds de roulement | 1 613 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 277 -->
@@ -11794,11 +11805,12 @@ Opérateur rattaché au programme 334 « Livre et industries culturelles » de
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissement |  | Financement de l'actif par l'Etat |  |
-| › |  | Financement de l'actif par les tiers autres que l'Etat |  |
-| › |  | Autres ressources |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissement |  | Financement de l'actif par l'Etat |  |
+|  |  | Financement de l'actif par les tiers autres que l'Etat |  |
+|  |  | Autres ressources |  |
+| Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
+| Total |  | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 279 -->
@@ -11849,8 +11861,8 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 4 900 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 12 000 | Total des ressources | 8 107 |
-|  |  | Diminution du fonds de roulement | 3 893 |
+| Total | 12 000 | Total des ressources | 8 107 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 893 |
 <!-- /tableau -->
 
 <!-- p. 280 -->
@@ -11900,7 +11912,8 @@ Opérateur rattaché au programme 174 « Énergie, climat et après-mines » d
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 177 | Total des ressources Diminution du fonds de roulement | 177 |
+| Total | 177 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 177 |
 <!-- /tableau -->
 
 <!-- p. 281 -->
@@ -11957,8 +11970,8 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 3 348 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 3 082 | Augmentation des dettes fianncières | 5 |
-| Total Augmentation du fonds de roulement | 140 378 | Total des ressources | 90 218 |
-|  |  | Diminution du fonds de roulement | 50 160 |
+| Total | 140 378 | Total des ressources | 90 218 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 50 160 |
 <!-- /tableau -->
 
 <!-- tableau id=p282-t341 pages=282 -->
@@ -12040,11 +12053,12 @@ Opérateur rattaché au programme 361 « Transmission des savoirs et démocrati
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissement |  | Financement de l'actif par l'Etat |  |
-| › |  | Financement de l'actif par les tiers autres que l'Etat |  |
-| › |  | Autres ressources |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissement |  | Financement de l'actif par l'Etat |  |
+|  |  | Financement de l'actif par les tiers autres que l'Etat |  |
+|  |  | Autres ressources |  |
+| Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
+| Total |  | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 ##### DÉPENSES PAR DESTINATION
@@ -12094,8 +12108,8 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 9 500 |
 |  |  | Autres ressources | 5 725 |
 | Remboursement des dettes financières | 1 300 | Augmentation des dettes fianncières | 130 |
-| Total | 28 218 | Total des ressources Diminution du fonds de roulement | 28 596 |
-| Augmentation du fonds de roulement | 378 |  |  |
+| Total | 28 218 | Total des ressources | 28 596 |
+| Augmentation du fonds de roulement | 378 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p285-t341 pages=285 -->
@@ -12188,8 +12202,8 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 15 | Augmentation des dettes fianncières | 93 |
-| Total Augmentation du fonds de roulement | 9 840 | Total des ressources | 2 927 |
-|  |  | Diminution du fonds de roulement | 6 913 |
+| Total | 9 840 | Total des ressources | 2 927 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 6 913 |
 <!-- /tableau -->
 
 <!-- tableau id=p287-t341 pages=287 -->
@@ -12279,8 +12293,8 @@ Opérateur rattaché au programme 216 « Conduite et pilotage des politiques de
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 530 | Total des ressources | 294 |
-|  |  | Diminution du fonds de roulement | 236 |
+| Total | 530 | Total des ressources | 294 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 236 |
 <!-- /tableau -->
 
 <!-- tableau id=p289-t341 pages=289 -->
@@ -12369,8 +12383,8 @@ Opérateur rattaché au programme 334 « Livre et industries culturelles » de
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 49 760 |
 | Remboursement des dettes financières | 11 276 | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 144 946 | Total des ressources | 49 760 |
-|  |  | Diminution du fonds de roulement | 95 186 |
+| Total | 144 946 | Total des ressources | 49 760 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 95 186 |
 <!-- /tableau -->
 
 <!-- tableau id=p291-t341 pages=291 -->
@@ -12463,8 +12477,8 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 1 604 | Total des ressources | 657 |
-|  |  | Diminution du fonds de roulement | 947 |
+| Total | 1 604 | Total des ressources | 657 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 947 |
 <!-- /tableau -->
 
 <!-- tableau id=p293-t341 pages=293 -->
@@ -12556,8 +12570,8 @@ Opérateur rattaché au programme 214 « Soutien de la politique de l'éducatio
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 2 538 |
 |  |  | Autres ressources | 6 |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total | 14 103 | Total des ressources Diminution du fonds de roulement | 18 247 |
-| Augmentation du fonds de roulement | 4 144 |  |  |
+| Total | 14 103 | Total des ressources | 18 247 |
+| Augmentation du fonds de roulement | 4 144 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p295-t341 pages=295 -->
@@ -12649,8 +12663,8 @@ Opérateur rattaché au programme 193 « Recherche spatiale » de la mission �
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 30 176 |
 |  |  | Autres ressources | 10 |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 173 975 | Total des ressources | 164 848 |
-|  |  | Diminution du fonds de roulement | 9 127 |
+| Total | 173 975 | Total des ressources | 164 848 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 9 127 |
 <!-- /tableau -->
 
 <!-- tableau id=p297-t341 pages=297 -->
@@ -12743,8 +12757,8 @@ Opérateur rattaché au programme 334 « Livre et industries culturelles » de
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 1 700 |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 3 948 | Total des ressources | 1 790 |
-|  |  | Diminution du fonds de roulement | 2 158 |
+| Total | 3 948 | Total des ressources | 1 790 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 158 |
 <!-- /tableau -->
 
 <!-- tableau id=p299-t341 pages=299 -->
@@ -12832,8 +12846,8 @@ Opérateur rattaché au programme 334 « Livre et industries culturelles » de
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 500 |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 165 533 | Total des ressources | 500 |
-|  |  | Diminution du fonds de roulement | 165 033 |
+| Total | 165 533 | Total des ressources | 500 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 165 033 |
 <!-- /tableau -->
 
 <!-- tableau id=p301-t341 pages=301 -->
@@ -12923,8 +12937,8 @@ Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'ag
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 2 934 | Total des ressources | 1 046 |
-|  |  | Diminution du fonds de roulement | 1 888 |
+| Total | 2 934 | Total des ressources | 1 046 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 888 |
 <!-- /tableau -->
 
 <!-- tableau id=p303-t341 pages=303 -->
@@ -13013,8 +13027,8 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 41 180 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 292 618 | Total des ressources | 263 607 |
-|  |  | Diminution du fonds de roulement | 29 011 |
+| Total | 292 618 | Total des ressources | 263 607 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 29 011 |
 <!-- /tableau -->
 
 <!-- tableau id=p305-t341 pages=305 -->
@@ -13106,8 +13120,8 @@ Opérateur rattaché au programme 361 « Transmission des savoirs et démocrati
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 216 | Total des ressources | 98 |
-|  |  | Diminution du fonds de roulement | 117 |
+| Total | 216 | Total des ressources | 98 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 117 |
 <!-- /tableau -->
 
 <!-- tableau id=p307-t341 pages=307 -->
@@ -13200,8 +13214,8 @@ Opérateur rattaché au programme 361 « Transmission des savoirs et démocrati
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 5 |
 | Remboursement des dettes financières | 6 | Augmentation des dettes fianncières | 15 |
-| Total Augmentation du fonds de roulement | 9 507 | Total des ressources | 3 755 |
-|  |  | Diminution du fonds de roulement | 5 752 |
+| Total | 9 507 | Total des ressources | 3 755 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 5 752 |
 <!-- /tableau -->
 
 <!-- tableau id=p309-t341 pages=309 -->
@@ -13294,8 +13308,8 @@ Opérateur rattaché au programme 361 « Transmission des savoirs et démocrati
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 12 233 | Total des ressources | 8 642 |
-|  |  | Diminution du fonds de roulement | 3 591 |
+| Total | 12 233 | Total des ressources | 8 642 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 591 |
 <!-- /tableau -->
 
 <!-- tableau id=p311-t341 pages=311 -->
@@ -13388,8 +13402,8 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 55 |
 | Remboursement des dettes financières | 86 | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 5 268 | Total des ressources | 397 |
-|  |  | Diminution du fonds de roulement | 4 872 |
+| Total | 5 268 | Total des ressources | 397 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 4 872 |
 <!-- /tableau -->
 
 <!-- tableau id=p313-t341 pages=313 -->
@@ -13478,8 +13492,8 @@ Opérateur rattaché au programme 150 « Formations supérieures et recherche u
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 50 724 |
 |  |  | Autres ressources | 120 |
 | Remboursement des dettes financières | 9 842 | Augmentation des dettes fianncières | 26 000 |
-| Total Augmentation du fonds de roulement | 87 813 | Total des ressources | 80 213 |
-|  |  | Diminution du fonds de roulement | 7 600 |
+| Total | 87 813 | Total des ressources | 80 213 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 7 600 |
 <!-- /tableau -->
 
 <!-- tableau id=p315-t341 pages=315 -->
@@ -13585,8 +13599,8 @@ Opérateur rattaché au programme 169 « Reconnaissance et réparation en faveu
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 121 | Total des ressources | 50 |
-|  |  | Diminution du fonds de roulement | 71 |
+| Total | 121 | Total des ressources | 50 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 71 |
 <!-- /tableau -->
 
 <!-- p. 318 -->
@@ -13673,8 +13687,8 @@ Opérateur rattaché au programme 178 « Préparation et emploi des forces » 
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 256 |
 |  |  | Autres ressources | 121 |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total | 1 257 | Total des ressources Diminution du fonds de roulement | 1 315 |
-| Augmentation du fonds de roulement | 58 |  |  |
+| Total | 1 257 | Total des ressources | 1 315 |
+| Augmentation du fonds de roulement | 58 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 320 -->
@@ -13768,8 +13782,8 @@ Opérateur rattaché au programme 361 « Transmission des savoirs et démocrati
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 1 865 | Total des ressources | 267 |
-|  |  | Diminution du fonds de roulement | 1 598 |
+| Total | 1 865 | Total des ressources | 267 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 598 |
 <!-- /tableau -->
 
 <!-- p. 322 -->
@@ -13863,8 +13877,8 @@ Opérateur rattaché au programme 178 « Préparation et emploi des forces » 
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 44 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 3 349 | Total des ressources | 1 242 |
-|  |  | Diminution du fonds de roulement | 2 107 |
+| Total | 3 349 | Total des ressources | 1 242 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 107 |
 <!-- /tableau -->
 
 <!-- p. 324 -->
@@ -13958,8 +13972,8 @@ Opérateur rattaché au programme 361 « Transmission des savoirs et démocrati
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 2 455 |
 |  |  | Autres ressources | 62 |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières | 200 |
-| Total Augmentation du fonds de roulement | 35 554 | Total des ressources | 17 612 |
-|  |  | Diminution du fonds de roulement | 17 943 |
+| Total | 35 554 | Total des ressources | 17 612 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 17 943 |
 <!-- /tableau -->
 
 <!-- p. 326 -->
@@ -14052,8 +14066,8 @@ Opérateur rattaché au programme 361 « Transmission des savoirs et démocrati
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 26 | Augmentation des dettes fianncières | 26 |
-| Total Augmentation du fonds de roulement | 4 895 | Total des ressources | 2 494 |
-|  |  | Diminution du fonds de roulement | 2 402 |
+| Total | 4 895 | Total des ressources | 2 494 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 402 |
 <!-- /tableau -->
 
 <!-- p. 328 -->
@@ -14147,8 +14161,8 @@ Opérateur rattaché au programme 142 « Enseignement supérieur et recherche a
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 9 525 |
 |  |  | Autres ressources | 165 |
 | Remboursement des dettes financières | 2 359 | Augmentation des dettes fianncières | 598 |
-| Total Augmentation du fonds de roulement | 67 816 | Total des ressources | 36 599 |
-|  |  | Diminution du fonds de roulement | 31 217 |
+| Total | 67 816 | Total des ressources | 36 599 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 31 217 |
 <!-- /tableau -->
 
 <!-- p. 330 -->
@@ -14239,8 +14253,8 @@ Opérateur rattaché au programme 150 « Formations supérieures et recherche u
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 83 482 |
 |  |  | Autres ressources | 19 012 |
 | Remboursement des dettes financières | 4 463 | Augmentation des dettes fianncières | 538 |
-| Total Augmentation du fonds de roulement | 251 992 | Total des ressources | 196 511 |
-|  |  | Diminution du fonds de roulement | 55 481 |
+| Total | 251 992 | Total des ressources | 196 511 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 55 481 |
 <!-- /tableau -->
 
 <!-- p. 332 -->
@@ -14349,8 +14363,8 @@ Opérateur rattaché au programme 219 « Sport » de la mission « Sport, jeu
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 982 |
 |  |  | Autres ressources | 10 |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 7 067 | Total des ressources | 3 711 |
-|  |  | Diminution du fonds de roulement | 3 356 |
+| Total | 7 067 | Total des ressources | 3 711 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 356 |
 <!-- /tableau -->
 
 <!-- p. 335 -->
@@ -14437,8 +14451,8 @@ Opérateur rattaché au programme 212 « Soutien de la politique de la défense
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 8 800 | Total des ressources | 3 216 |
-|  |  | Diminution du fonds de roulement | 5 584 |
+| Total | 8 800 | Total des ressources | 3 216 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 5 584 |
 <!-- /tableau -->
 
 <!-- p. 337 -->
@@ -14530,8 +14544,8 @@ Opérateur rattaché au programme 613 « Soutien aux prestations de l'aviation 
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 15 350 | Total des ressources | 8 525 |
-|  |  | Diminution du fonds de roulement | 6 825 |
+| Total | 15 350 | Total des ressources | 8 525 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 6 825 |
 <!-- /tableau -->
 
 <!-- p. 339 -->
@@ -14622,7 +14636,8 @@ Opérateur rattaché au programme 107 « Administration pénitentiaire » de l
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 4 087 | Total des ressources Diminution du fonds de roulement | 4 087 |
+| Total | 4 087 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 4 087 |
 <!-- /tableau -->
 
 <!-- p. 341 -->
@@ -14713,8 +14728,8 @@ Opérateur rattaché au programme 197 « Régimes de retraite et de sécurité 
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 5 | Augmentation des dettes fianncières | 5 |
-| Total | 2 865 | Total des ressources Diminution du fonds de roulement | 14 313 |
-| Augmentation du fonds de roulement | 11 448 |  |  |
+| Total | 2 865 | Total des ressources | 14 313 |
+| Augmentation du fonds de roulement | 11 448 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 343 -->
@@ -14806,8 +14821,8 @@ Opérateur rattaché au programme 166 « Justice judiciaire » de la mission �
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 1 |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 1 472 | Total des ressources | 1 |
-|  |  | Diminution du fonds de roulement | 1 471 |
+| Total | 1 472 | Total des ressources | 1 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 471 |
 <!-- /tableau -->
 
 <!-- p. 345 -->
@@ -14899,8 +14914,8 @@ Opérateur rattaché au programme 217 « Conduite et pilotage des politiques de
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 624 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 4 558 | Total des ressources | 956 |
-|  |  | Diminution du fonds de roulement | 3 601 |
+| Total | 4 558 | Total des ressources | 956 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 601 |
 <!-- /tableau -->
 
 <!-- p. 347 -->
@@ -14993,8 +15008,8 @@ Opérateur rattaché au programme 361 « Transmission des savoirs et démocrati
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 184 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 2 799 | Total des ressources | 602 |
-|  |  | Diminution du fonds de roulement | 2 196 |
+| Total | 2 799 | Total des ressources | 602 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 196 |
 <!-- /tableau -->
 
 <!-- p. 349 -->
@@ -15087,8 +15102,8 @@ Opérateur rattaché au programme 361 « Transmission des savoirs et démocrati
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 80 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 3 594 | Total des ressources | 528 |
-|  |  | Diminution du fonds de roulement | 3 066 |
+| Total | 3 594 | Total des ressources | 528 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 066 |
 <!-- /tableau -->
 
 <!-- p. 351 -->
@@ -15179,8 +15194,8 @@ Opérateur rattaché au programme 361 « Transmission des savoirs et démocrati
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 24 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 2 333 | Total des ressources | 1 194 |
-|  |  | Diminution du fonds de roulement | 1 139 |
+| Total | 2 333 | Total des ressources | 1 194 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 139 |
 <!-- /tableau -->
 
 <!-- p. 353 -->
@@ -15262,11 +15277,12 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissement |  | Financement de l'actif par l'Etat |  |
-| › |  | Financement de l'actif par les tiers autres que l'Etat |  |
-| › |  | Autres ressources |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissement |  | Financement de l'actif par l'Etat |  |
+|  |  | Financement de l'actif par les tiers autres que l'Etat |  |
+|  |  | Autres ressources |  |
+| Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
+| Total |  | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 ##### DÉPENSES PAR DESTINATION
@@ -15317,8 +15333,8 @@ Opérateur rattaché au programme 205 « Affaires maritimes, pêche et aquacult
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 4 034 | Total des ressources | 3 672 |
-|  |  | Diminution du fonds de roulement | 362 |
+| Total | 4 034 | Total des ressources | 3 672 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 362 |
 <!-- /tableau -->
 
 <!-- p. 356 -->
@@ -15409,8 +15425,8 @@ Opérateur rattaché au programme 361 « Transmission des savoirs et démocrati
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 1 004 | Total des ressources | 505 |
-|  |  | Diminution du fonds de roulement | 499 |
+| Total | 1 004 | Total des ressources | 505 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 499 |
 <!-- /tableau -->
 
 <!-- p. 358 -->
@@ -15500,7 +15516,8 @@ Opérateur rattaché au programme 176 « Police nationale » de la mission «�
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 3 671 | Total des ressources Diminution du fonds de roulement | 3 671 |
+| Total | 3 671 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 671 |
 <!-- /tableau -->
 
 <!-- p. 360 -->
@@ -15593,8 +15610,8 @@ Opérateur rattaché au programme 144 « Environnement et prospective de la pol
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 263 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total | 1 895 | Total des ressources Diminution du fonds de roulement | 2 490 |
-| Augmentation du fonds de roulement | 595 |  |  |
+| Total | 1 895 | Total des ressources | 2 490 |
+| Augmentation du fonds de roulement | 595 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 362 -->
@@ -15688,8 +15705,8 @@ Opérateur rattaché au programme 144 « Environnement et prospective de la pol
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 432 |
 | Remboursement des dettes financières | 123 | Augmentation des dettes fianncières | 118 |
-| Total Augmentation du fonds de roulement | 8 977 | Total des ressources | 2 468 |
-|  |  | Diminution du fonds de roulement | 6 509 |
+| Total | 8 977 | Total des ressources | 2 468 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 6 509 |
 <!-- /tableau -->
 
 <!-- p. 364 -->
@@ -15779,8 +15796,8 @@ Opérateur rattaché au programme 217 « Conduite et pilotage des politiques de
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 454 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 6 534 | Total des ressources | 5 231 |
-|  |  | Diminution du fonds de roulement | 1 304 |
+| Total | 6 534 | Total des ressources | 5 231 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 304 |
 <!-- /tableau -->
 
 <!-- p. 366 -->
@@ -15872,7 +15889,8 @@ Opérateur rattaché au programme 150 « Formations supérieures et recherche u
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 1 258 | Total des ressources Diminution du fonds de roulement | 1 258 |
+| Total | 1 258 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 258 |
 <!-- /tableau -->
 
 <!-- p. 368 -->
@@ -15962,8 +15980,8 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 88 |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 2 051 | Total des ressources | 482 |
-|  |  | Diminution du fonds de roulement | 1 569 |
+| Total | 2 051 | Total des ressources | 482 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 569 |
 <!-- /tableau -->
 
 <!-- p. 370 -->
@@ -16056,8 +16074,8 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 10 998 |
 |  |  | Autres ressources | 220 |
 | Remboursement des dettes financières | 14 796 | Augmentation des dettes fianncières |  |
-| Total | 22 568 | Total des ressources Diminution du fonds de roulement | 23 204 |
-| Augmentation du fonds de roulement | 636 |  |  |
+| Total | 22 568 | Total des ressources | 23 204 |
+| Augmentation du fonds de roulement | 636 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 372 -->
@@ -16153,8 +16171,8 @@ Opérateur rattaché au programme 102 « Accès et retour à l'emploi » de la
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 20 283 | Total des ressources | 7 215 |
-|  |  | Diminution du fonds de roulement | 13 068 |
+| Total | 20 283 | Total des ressources | 7 215 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 13 068 |
 <!-- /tableau -->
 
 <!-- p. 374 -->
@@ -16246,8 +16264,8 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 1 878 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 7 732 | Total des ressources | 3 064 |
-|  |  | Diminution du fonds de roulement | 4 668 |
+| Total | 7 732 | Total des ressources | 3 064 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 4 668 |
 <!-- /tableau -->
 
 <!-- p. 376 -->
@@ -16343,8 +16361,8 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 250 |
 |  |  | Autres ressources | 1 914 |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total | 765 | Total des ressources Diminution du fonds de roulement | 2 164 |
-| Augmentation du fonds de roulement | 1 399 |  |  |
+| Total | 765 | Total des ressources | 2 164 |
+| Augmentation du fonds de roulement | 1 399 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 378 -->
@@ -16434,8 +16452,8 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 8 468 | Total des ressources | 5 097 |
-|  |  | Diminution du fonds de roulement | 3 371 |
+| Total | 8 468 | Total des ressources | 5 097 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 371 |
 <!-- /tableau -->
 
 <!-- p. 380 -->
@@ -16528,8 +16546,8 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 2 049 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 19 617 | Total des ressources | 13 675 |
-|  |  | Diminution du fonds de roulement | 5 942 |
+| Total | 19 617 | Total des ressources | 13 675 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 5 942 |
 <!-- /tableau -->
 
 <!-- p. 382 -->
@@ -16621,8 +16639,8 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 38 555 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total | 87 828 | Total des ressources Diminution du fonds de roulement | 131 445 |
-| Augmentation du fonds de roulement | 43 616 |  |  |
+| Total | 87 828 | Total des ressources | 131 445 |
+| Augmentation du fonds de roulement | 43 616 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 384 -->
@@ -16710,7 +16728,8 @@ Opérateur rattaché au programme 203 « Infrastructures et services de transpo
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 724 | Total des ressources Diminution du fonds de roulement | 724 |
+| Total | 724 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 724 |
 <!-- /tableau -->
 
 <!-- p. 386 -->
@@ -16801,8 +16820,8 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 4 653 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 69 962 | Total des ressources | 47 373 |
-|  |  | Diminution du fonds de roulement | 22 590 |
+| Total | 69 962 | Total des ressources | 47 373 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 22 590 |
 <!-- /tableau -->
 
 <!-- p. 388 -->
@@ -16895,8 +16914,8 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 900 |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 21 349 | Total des ressources | 11 861 |
-|  |  | Diminution du fonds de roulement | 9 488 |
+| Total | 21 349 | Total des ressources | 11 861 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 9 488 |
 <!-- /tableau -->
 
 <!-- p. 390 -->
@@ -16990,7 +17009,8 @@ Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de 
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 602 | Total des ressources Diminution du fonds de roulement | 602 |
+| Total | 602 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 602 |
 <!-- /tableau -->
 
 <!-- p. 392 -->
@@ -17070,13 +17090,15 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois › Insufffisance d'autofinancement | Budget Initial 2022 | Ressources › Capacité d'autofinancement | Budget Initial 2022 |
+| Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
+| Insufffisance d'autofinancement |  | Capacité d'autofinancement |  |
 | Investissement | 2 400 | Financement de l'actif par l'Etat | 2 400 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 2 400 | Total des ressources Diminution du fonds de roulement | 2 400 |
+| Total | 2 400 | Total des ressources | 2 400 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 394 -->
@@ -17167,8 +17189,8 @@ Opérateur rattaché au programme 214 « Soutien de la politique de l'éducatio
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 3 339 | Total des ressources | 50 |
-|  |  | Diminution du fonds de roulement | 3 289 |
+| Total | 3 339 | Total des ressources | 50 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 289 |
 <!-- /tableau -->
 
 <!-- p. 396 -->
@@ -17254,7 +17276,8 @@ Opérateur rattaché au programme 135 « Urbanisme, territoires et amélioratio
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 98 517 | Total des ressources Diminution du fonds de roulement | 98 517 |
+| Total |  | Total des ressources | 98 517 |
+| Augmentation du fonds de roulement | 98 517 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 398 -->
@@ -17347,7 +17370,8 @@ Opérateur rattaché au programme 103 « Accompagnement des mutations économiq
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 3 753 872 | Total des ressources Diminution du fonds de roulement | 3 753 872 |
+| Total | 3 753 872 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 753 872 |
 <!-- /tableau -->
 
 ##### DÉPENSES PAR DESTINATION
@@ -17398,8 +17422,8 @@ Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'ag
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 173 818 | Total des ressources | 9 077 |
-|  |  | Diminution du fonds de roulement | 164 741 |
+| Total | 173 818 | Total des ressources | 9 077 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 164 741 |
 <!-- /tableau -->
 
 <!-- tableau id=p401-t366 pages=401 -->
@@ -17507,7 +17531,8 @@ Opérateur rattaché au programme 192 « Recherche et enseignement supérieur e
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 1 308 | Total des ressources Diminution du fonds de roulement | 1 308 |
+| Total | 1 308 | Total des ressources | 1 308 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 404 -->
@@ -17595,8 +17620,8 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 5 620 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 10 089 | Total des ressources | 5 620 |
-|  |  | Diminution du fonds de roulement | 4 469 |
+| Total | 10 089 | Total des ressources | 5 620 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 4 469 |
 <!-- /tableau -->
 
 ##### DÉPENSES PAR DESTINATION
@@ -17643,8 +17668,8 @@ Opérateur rattaché au programme 181 « Prévention des risques » de la miss
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 85 | Total des ressources | 25 |
-|  |  | Diminution du fonds de roulement | 60 |
+| Total | 85 | Total des ressources | 25 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 60 |
 <!-- /tableau -->
 
 ##### DÉPENSES PAR DESTINATION
@@ -17695,8 +17720,8 @@ Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'ag
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total | 468 | Total des ressources Diminution du fonds de roulement | 515 |
-| Augmentation du fonds de roulement | 47 |  |  |
+| Total | 468 | Total des ressources | 515 |
+| Augmentation du fonds de roulement | 47 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 408 -->
@@ -17778,11 +17803,12 @@ Opérateur rattaché au programme 103 « Accompagnement des mutations économiq
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissement |  | Financement de l'actif par l'Etat |  |
-| › |  | Financement de l'actif par les tiers autres que l'Etat |  |
-| › |  | Autres ressources |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissement |  | Financement de l'actif par l'Etat |  |
+|  |  | Financement de l'actif par les tiers autres que l'Etat |  |
+|  |  | Autres ressources |  |
+| Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
+| Total |  | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 ##### DÉPENSES PAR DESTINATION
@@ -17822,11 +17848,12 @@ Opérateur rattaché au programme 102 « Accès et retour à l'emploi » de la
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissement |  | Financement de l'actif par l'Etat |  |
-| › |  | Financement de l'actif par les tiers autres que l'Etat |  |
-| › |  | Autres ressources |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissement |  | Financement de l'actif par l'Etat |  |
+|  |  | Financement de l'actif par les tiers autres que l'Etat |  |
+|  |  | Autres ressources |  |
+| Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
+| Total |  | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 ##### DÉPENSES PAR DESTINATION
@@ -17870,13 +17897,15 @@ Opérateur rattaché au programme 129 « Coordination du travail gouvernemental
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois › Insufffisance d'autofinancement | Budget Initial 2022 | Ressources › Capacité d'autofinancement | Budget Initial 2022 |
+| Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
+| Insufffisance d'autofinancement |  | Capacité d'autofinancement |  |
 | Investissement | 2 351 | Financement de l'actif par l'Etat | 2 351 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 2 351 | Total des ressources Diminution du fonds de roulement | 2 351 |
+| Total | 2 351 | Total des ressources | 2 351 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 ##### DÉPENSES PAR DESTINATION
@@ -17931,8 +17960,8 @@ Opérateur rattaché au programme 192 « Recherche et enseignement supérieur e
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 3 801 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 424 | Augmentation des dettes fianncières | 181 |
-| Total Augmentation du fonds de roulement | 55 086 | Total des ressources | 44 672 |
-|  |  | Diminution du fonds de roulement | 10 413 |
+| Total | 55 086 | Total des ressources | 44 672 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 10 413 |
 <!-- /tableau -->
 
 <!-- p. 413 -->
@@ -18023,7 +18052,8 @@ Opérateur rattaché au programme 310 « Conduite et pilotage de la politique d
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 10 | Total des ressources Diminution du fonds de roulement | 10 |
+| Total | 10 | Total des ressources | 10 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 ##### DÉPENSES PAR DESTINATION
@@ -18080,8 +18110,8 @@ Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'ag
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 15 |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total | 7 671 | Total des ressources Diminution du fonds de roulement | 7 915 |
-| Augmentation du fonds de roulement | 244 |  |  |
+| Total | 7 671 | Total des ressources | 7 915 |
+| Augmentation du fonds de roulement | 244 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 416 -->
@@ -18178,8 +18208,8 @@ Opérateur rattaché au programme 190 « Recherche dans les domaines de l'éner
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 5 500 |
 |  |  | Autres ressources | 3 600 |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 39 800 | Total des ressources | 9 100 |
-|  |  | Diminution du fonds de roulement | 30 700 |
+| Total | 39 800 | Total des ressources | 9 100 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 30 700 |
 <!-- /tableau -->
 
 ##### DÉPENSES PAR DESTINATION
@@ -18238,8 +18268,8 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 19 260 |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 44 847 | Total des ressources | 22 913 |
-|  |  | Diminution du fonds de roulement | 21 933 |
+| Total | 44 847 | Total des ressources | 22 913 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 21 933 |
 <!-- /tableau -->
 
 <!-- p. 420 -->
@@ -18328,8 +18358,8 @@ Opérateur rattaché au programme 159 « Expertise, information géographique e
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 4 000 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total | 45 000 | Total des ressources Diminution du fonds de roulement | 48 180 |
-| Augmentation du fonds de roulement | 3 180 |  |  |
+| Total | 45 000 | Total des ressources | 48 180 |
+| Augmentation du fonds de roulement | 3 180 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 422 -->
@@ -18423,8 +18453,8 @@ Opérateur rattaché au programme 129 « Coordination du travail gouvernemental
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 463 | Total des ressources | 215 |
-|  |  | Diminution du fonds de roulement | 248 |
+| Total | 463 | Total des ressources | 215 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 248 |
 <!-- /tableau -->
 
 <!-- p. 424 -->
@@ -18513,8 +18543,8 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total | 10 | Total des ressources Diminution du fonds de roulement | 27 |
-| Augmentation du fonds de roulement | 17 |  |  |
+| Total | 10 | Total des ressources | 27 |
+| Augmentation du fonds de roulement | 17 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 426 -->
@@ -18599,7 +18629,8 @@ Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'ag
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 1 433 | Total des ressources Diminution du fonds de roulement | 1 433 |
+| Total | 1 433 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 433 |
 <!-- /tableau -->
 
 <!-- p. 428 -->
@@ -18695,7 +18726,8 @@ Opérateur rattaché au programme 204 « Prévention, sécurité sanitaire et o
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 7 782 | Total des ressources Diminution du fonds de roulement | 7 782 |
+| Total | 7 782 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 7 782 |
 <!-- /tableau -->
 
 <!-- p. 430 -->
@@ -18796,8 +18828,8 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 1 776 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total | 1 158 | Total des ressources Diminution du fonds de roulement | 1 809 |
-| Augmentation du fonds de roulement | 652 |  |  |
+| Total | 1 158 | Total des ressources | 1 809 |
+| Augmentation du fonds de roulement | 652 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p432-t341 pages=432 -->
@@ -18892,8 +18924,8 @@ Opérateur rattaché au programme 181 « Prévention des risques » de la miss
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 7 000 | Total des ressources | 3 847 |
-|  |  | Diminution du fonds de roulement | 3 153 |
+| Total | 7 000 | Total des ressources | 3 847 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 153 |
 <!-- /tableau -->
 
 <!-- tableau id=p434-t341 pages=434 -->
@@ -18984,8 +19016,8 @@ Opérateur rattaché au programme 215 « Conduite et pilotage des politiques de
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 254 | Total des ressources | 152 |
-|  |  | Diminution du fonds de roulement | 103 |
+| Total | 254 | Total des ressources | 152 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 103 |
 <!-- /tableau -->
 
 <!-- tableau id=p436-t341 pages=436 -->
@@ -19074,8 +19106,8 @@ Opérateur rattaché au programme 169 « Reconnaissance et réparation en faveu
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 19 494 | Total des ressources | 8 779 |
-|  |  | Diminution du fonds de roulement | 10 716 |
+| Total | 19 494 | Total des ressources | 8 779 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 10 716 |
 <!-- /tableau -->
 
 <!-- tableau id=p438-t341 pages=438 -->
@@ -19165,8 +19197,8 @@ Opérateur rattaché au programme 361 « Transmission des savoirs et démocrati
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 703 | Total des ressources | 110 |
-|  |  | Diminution du fonds de roulement | 593 |
+| Total | 703 | Total des ressources | 110 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 593 |
 <!-- /tableau -->
 
 <!-- tableau id=p440-t341 pages=440 -->
@@ -19252,7 +19284,8 @@ Opérateur rattaché au programme 134 « Développement des entreprises et rég
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 43 918 | Total des ressources Diminution du fonds de roulement | 43 918 |
+| Total | 43 918 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 43 918 |
 <!-- /tableau -->
 
 <!-- tableau id=p442-t341 pages=442 -->
@@ -19341,8 +19374,8 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 12 500 |
 |  |  | Autres ressources | 2 300 |
 | Remboursement des dettes financières | 25 | Augmentation des dettes fianncières | 100 |
-| Total Augmentation du fonds de roulement | 80 968 | Total des ressources | 41 906 |
-|  |  | Diminution du fonds de roulement | 39 062 |
+| Total | 80 968 | Total des ressources | 41 906 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 39 062 |
 <!-- /tableau -->
 
 <!-- tableau id=p444-t341 pages=444 -->
@@ -19433,8 +19466,8 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 6 850 | Total des ressources | 3 904 |
-|  |  | Diminution du fonds de roulement | 2 946 |
+| Total | 6 850 | Total des ressources | 3 904 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 946 |
 <!-- /tableau -->
 
 <!-- tableau id=p446-t341 pages=446 -->
@@ -19523,8 +19556,8 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 1 632 |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 24 697 | Total des ressources | 5 108 |
-|  |  | Diminution du fonds de roulement | 19 589 |
+| Total | 24 697 | Total des ressources | 5 108 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 19 589 |
 <!-- /tableau -->
 
 <!-- tableau id=p448-t341 pages=448 -->
@@ -19618,8 +19651,8 @@ Opérateur rattaché au programme 219 « Sport » de la mission « Sport, jeu
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total | 1 476 | Total des ressources Diminution du fonds de roulement | 3 513 |
-| Augmentation du fonds de roulement | 2 037 |  |  |
+| Total | 1 476 | Total des ressources | 3 513 |
+| Augmentation du fonds de roulement | 2 037 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p450-t341 pages=450 -->
@@ -19721,8 +19754,8 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 15 880 |
 |  |  | Autres ressources | 50 |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières | 312 |
-| Total Augmentation du fonds de roulement | 51 178 | Total des ressources | 16 242 |
-|  |  | Diminution du fonds de roulement | 34 937 |
+| Total | 51 178 | Total des ressources | 16 242 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 34 937 |
 <!-- /tableau -->
 
 <!-- p. 453 -->
@@ -19816,8 +19849,8 @@ Opérateur rattaché au programme 148 « Fonction publique » de la mission «
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total | 1 500 | Total des ressources Diminution du fonds de roulement | 1 864 |
-| Augmentation du fonds de roulement | 364 |  |  |
+| Total | 1 500 | Total des ressources | 1 864 |
+| Augmentation du fonds de roulement | 364 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 455 -->
@@ -19910,7 +19943,8 @@ Opérateur rattaché au programme 185 « Diplomatie culturelle et d'influence 
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 2 405 | Total des ressources Diminution du fonds de roulement | 2 405 |
+| Total | 2 405 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 405 |
 <!-- /tableau -->
 
 <!-- p. 457 -->
@@ -20002,7 +20036,8 @@ Opérateur rattaché au programme 155 « Conception, gestion et évaluation des
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 2 211 | Total des ressources Diminution du fonds de roulement | 2 211 |
+| Total | 2 211 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 211 |
 <!-- /tableau -->
 
 <!-- p. 459 -->
@@ -20089,8 +20124,8 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 5 331 | Total des ressources | 2 926 |
-|  |  | Diminution du fonds de roulement | 2 405 |
+| Total | 5 331 | Total des ressources | 2 926 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 405 |
 <!-- /tableau -->
 
 <!-- p. 461 -->
@@ -20180,7 +20215,8 @@ Opérateur rattaché au programme 144 « Environnement et prospective de la pol
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 2 523 | Total des ressources Diminution du fonds de roulement | 2 523 |
+| Total | 2 523 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 523 |
 <!-- /tableau -->
 
 <!-- p. 463 -->
@@ -20271,7 +20307,8 @@ Opérateur rattaché au programme 148 « Fonction publique » de la mission «
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 3 526 | Total des ressources Diminution du fonds de roulement | 3 526 |
+| Total | 3 526 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 526 |
 <!-- /tableau -->
 
 <!-- p. 465 -->
@@ -20359,8 +20396,8 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 14 379 | Total des ressources | 13 980 |
-|  |  | Diminution du fonds de roulement | 399 |
+| Total | 14 379 | Total des ressources | 13 980 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 399 |
 <!-- /tableau -->
 
 <!-- p. 467 -->
@@ -20456,8 +20493,8 @@ Opérateur rattaché au programme 190 « Recherche dans les domaines de l'éner
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 100 |
 | Remboursement des dettes financières | 2 235 | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 26 399 | Total des ressources | 26 185 |
-|  |  | Diminution du fonds de roulement | 214 |
+| Total | 26 399 | Total des ressources | 26 185 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 214 |
 <!-- /tableau -->
 
 <!-- p. 469 -->
@@ -20556,8 +20593,8 @@ Opérateur rattaché au programme 144 « Environnement et prospective de la pol
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 2 056 | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 18 757 | Total des ressources | 18 390 |
-|  |  | Diminution du fonds de roulement | 367 |
+| Total | 18 757 | Total des ressources | 18 390 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 367 |
 <!-- /tableau -->
 
 <!-- tableau id=p471-t341 pages=471 -->
@@ -20649,8 +20686,8 @@ Opérateur rattaché au programme 138 « Emploi outre-mer » de la mission «�
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 965 |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total | 1 073 | Total des ressources Diminution du fonds de roulement | 5 952 |
-| Augmentation du fonds de roulement | 4 879 |  |  |
+| Total | 1 073 | Total des ressources | 5 952 |
+| Augmentation du fonds de roulement | 4 879 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p473-t341 pages=473 -->
@@ -20738,8 +20775,8 @@ Opérateur rattaché au programme 192 « Recherche et enseignement supérieur e
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 130 | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 10 130 | Total des ressources | 6 690 |
-|  |  | Diminution du fonds de roulement | 3 440 |
+| Total | 10 130 | Total des ressources | 6 690 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 440 |
 <!-- /tableau -->
 
 ##### DÉPENSES PAR DESTINATION
@@ -20789,8 +20826,8 @@ Opérateur rattaché au programme 159 « Expertise, information géographique e
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 50 |
 |  |  | Autres ressources | 310 |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 20 678 | Total des ressources | 19 778 |
-|  |  | Diminution du fonds de roulement | 900 |
+| Total | 20 678 | Total des ressources | 19 778 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 900 |
 <!-- /tableau -->
 
 <!-- tableau id=p476-t341 pages=476 -->
@@ -20884,7 +20921,8 @@ Opérateur rattaché au programme 219 « Sport » de la mission « Sport, jeu
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 137 | Total des ressources Diminution du fonds de roulement | 137 |
+| Total | 137 | Total des ressources | 137 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p478-t341 pages=478 -->
@@ -20970,8 +21008,8 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 984 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 3 460 | Total des ressources | 2 068 |
-|  |  | Diminution du fonds de roulement | 1 391 |
+| Total | 3 460 | Total des ressources | 2 068 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 391 |
 <!-- /tableau -->
 
 <!-- tableau id=p480-t341 pages=480 -->
@@ -21061,8 +21099,8 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 9 675 |
 |  |  | Autres ressources | 1 640 |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 20 134 | Total des ressources | 11 465 |
-|  |  | Diminution du fonds de roulement | 8 669 |
+| Total | 20 134 | Total des ressources | 11 465 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 8 669 |
 <!-- /tableau -->
 
 <!-- tableau id=p482-t341 pages=482 -->
@@ -21153,8 +21191,8 @@ Opérateur rattaché au programme 212 « Soutien de la politique de la défense
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 17 731 | Total des ressources | 9 351 |
-|  |  | Diminution du fonds de roulement | 8 380 |
+| Total | 17 731 | Total des ressources | 9 351 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 8 380 |
 <!-- /tableau -->
 
 <!-- tableau id=p484-t341 pages=484 -->
@@ -21241,8 +21279,8 @@ Opérateur rattaché au programme 212 « Soutien de la politique de la défense
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 1 019 |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 12 397 | Total des ressources | 7 476 |
-|  |  | Diminution du fonds de roulement | 4 922 |
+| Total | 12 397 | Total des ressources | 7 476 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 4 922 |
 <!-- /tableau -->
 
 <!-- tableau id=p486-t341 pages=486 -->
@@ -21343,11 +21381,12 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissement |  | Financement de l'actif par l'Etat |  |
-| › |  | Financement de l'actif par les tiers autres que l'Etat |  |
-| › |  | Autres ressources |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissement |  | Financement de l'actif par l'Etat |  |
+|  |  | Financement de l'actif par les tiers autres que l'Etat |  |
+|  |  | Autres ressources |  |
+| Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
+| Total |  | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 ##### DÉPENSES PAR DESTINATION
@@ -21399,8 +21438,8 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 24 230 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 95 710 | Total des ressources | 31 323 |
-|  |  | Diminution du fonds de roulement | 64 387 |
+| Total | 95 710 | Total des ressources | 31 323 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 64 387 |
 <!-- /tableau -->
 
 <!-- p. 490 -->
@@ -21494,8 +21533,8 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 4 654 | Total des ressources | 1 244 |
-|  |  | Diminution du fonds de roulement | 3 410 |
+| Total | 4 654 | Total des ressources | 1 244 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 410 |
 <!-- /tableau -->
 
 <!-- p. 492 -->
@@ -21587,8 +21626,8 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 130 | Total des ressources | 110 |
-|  |  | Diminution du fonds de roulement | 20 |
+| Total | 130 | Total des ressources | 110 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 20 |
 <!-- /tableau -->
 
 <!-- p. 494 -->
@@ -21679,8 +21718,8 @@ Opérateur rattaché au programme 212 « Soutien de la politique de la défense
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 40 503 | Total des ressources | 4 866 |
-|  |  | Diminution du fonds de roulement | 35 637 |
+| Total | 40 503 | Total des ressources | 4 866 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 35 637 |
 <!-- /tableau -->
 
 <!-- p. 496 -->
@@ -21782,8 +21821,8 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 7 033 | Total des ressources | 427 |
-|  |  | Diminution du fonds de roulement | 6 605 |
+| Total | 7 033 | Total des ressources | 427 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 6 605 |
 <!-- /tableau -->
 
 <!-- tableau id=p498-t341 pages=498 -->
@@ -21872,8 +21911,8 @@ Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'ag
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 540 |
 |  |  | Autres ressources | 90 |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 1 620 | Total des ressources | 650 |
-|  |  | Diminution du fonds de roulement | 970 |
+| Total | 1 620 | Total des ressources | 650 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 970 |
 <!-- /tableau -->
 
 <!-- tableau id=p500-t341 pages=500 -->
@@ -21963,8 +22002,8 @@ Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de 
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 200 |
 |  |  | Autres ressources | 650 |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 27 491 | Total des ressources | 850 |
-|  |  | Diminution du fonds de roulement | 26 641 |
+| Total | 27 491 | Total des ressources | 850 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 26 641 |
 <!-- /tableau -->
 
 <!-- tableau id=p502-t341 pages=502 -->
@@ -22057,7 +22096,8 @@ Opérateur rattaché au programme 129 « Coordination du travail gouvernemental
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 114 | Total des ressources Diminution du fonds de roulement | 114 |
+| Total | 114 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 114 |
 <!-- /tableau -->
 
 <!-- tableau id=p504-t341 pages=504 -->
@@ -22145,8 +22185,8 @@ Opérateur rattaché au programme 104 « Intégration et accès à la nationali
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 12 722 | Total des ressources | 12 463 |
-|  |  | Diminution du fonds de roulement | 259 |
+| Total | 12 722 | Total des ressources | 12 463 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 259 |
 <!-- /tableau -->
 
 <!-- tableau id=p506-t341 pages=506 -->
@@ -22236,7 +22276,8 @@ Opérateur rattaché au programme 303 « Immigration et asile » de la mission
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 2 615 | Total des ressources Diminution du fonds de roulement | 2 615 |
+| Total | 2 615 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 615 |
 <!-- /tableau -->
 
 <!-- tableau id=p508-t341 pages=508 -->
@@ -22324,8 +22365,8 @@ Opérateur rattaché au programme 169 « Reconnaissance et réparation en faveu
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 1 205 |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 6 898 | Total des ressources | 1 205 |
-|  |  | Diminution du fonds de roulement | 5 693 |
+| Total | 6 898 | Total des ressources | 1 205 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 5 693 |
 <!-- /tableau -->
 
 <!-- tableau id=p510-t341 pages=510 -->
@@ -22420,8 +22461,8 @@ Opérateur rattaché au programme 144 « Environnement et prospective de la pol
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 5 754 |
 |  |  | Autres ressources | 26 000 |
 | Remboursement des dettes financières | 10 | Augmentation des dettes fianncières | 10 |
-| Total Augmentation du fonds de roulement | 70 892 | Total des ressources | 52 178 |
-|  |  | Diminution du fonds de roulement | 18 714 |
+| Total | 70 892 | Total des ressources | 52 178 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 18 714 |
 <!-- /tableau -->
 
 <!-- tableau id=p512-t341 pages=512 -->
@@ -22509,8 +22550,8 @@ Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'ag
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 15 924 |
 |  |  | Autres ressources | 16 485 |
 | Remboursement des dettes financières | 38 | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 63 018 | Total des ressources | 51 072 |
-|  |  | Diminution du fonds de roulement | 11 946 |
+| Total | 63 018 | Total des ressources | 51 072 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 11 946 |
 <!-- /tableau -->
 
 ##### DÉPENSES PAR DESTINATION
@@ -22560,8 +22601,8 @@ Opérateur rattaché au programme 214 « Soutien de la politique de l'éducatio
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 1 784 | Total des ressources | 250 |
-|  |  | Diminution du fonds de roulement | 1 534 |
+| Total | 1 784 | Total des ressources | 250 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 534 |
 <!-- /tableau -->
 
 <!-- tableau id=p515-t341 pages=515 -->
@@ -22651,8 +22692,8 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 30 |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 2 545 | Total des ressources | 318 |
-|  |  | Diminution du fonds de roulement | 2 227 |
+| Total | 2 545 | Total des ressources | 318 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 227 |
 <!-- /tableau -->
 
 <!-- tableau id=p517-t341 pages=517 -->
@@ -22743,8 +22784,8 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 3 066 |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 32 974 | Total des ressources | 29 096 |
-|  |  | Diminution du fonds de roulement | 3 878 |
+| Total | 32 974 | Total des ressources | 29 096 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 878 |
 <!-- /tableau -->
 
 <!-- tableau id=p519-t341 pages=519 -->
@@ -22835,8 +22876,8 @@ Opérateur rattaché au programme 150 « Formations supérieures et recherche u
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 50 |
 |  |  | Autres ressources | 2 058 |
 | Remboursement des dettes financières | 3 678 | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 30 076 | Total des ressources | 3 093 |
-|  |  | Diminution du fonds de roulement | 26 982 |
+| Total | 30 076 | Total des ressources | 3 093 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 26 982 |
 <!-- /tableau -->
 
 <!-- tableau id=p521-t341 pages=521 -->
@@ -22930,7 +22971,8 @@ Opérateur rattaché au programme 224 « Soutien aux politiques du ministère d
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 883 | Total des ressources Diminution du fonds de roulement | 883 |
+| Total | 883 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 883 |
 <!-- /tableau -->
 
 <!-- tableau id=p523-t341 pages=523 -->
@@ -23020,8 +23062,8 @@ Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de 
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 3 063 |
 |  |  | Autres ressources | 509 |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 15 749 | Total des ressources | 14 054 |
-|  |  | Diminution du fonds de roulement | 1 696 |
+| Total | 15 749 | Total des ressources | 14 054 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 696 |
 <!-- /tableau -->
 
 <!-- tableau id=p525-t341 pages=525 -->
@@ -23115,7 +23157,8 @@ Opérateur rattaché au programme 102 « Accès et retour à l'emploi » de la
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 251 800 | Total des ressources Diminution du fonds de roulement | 251 800 |
+| Total | 251 800 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 251 800 |
 <!-- /tableau -->
 
 ##### DÉPENSES PAR DESTINATION
@@ -23165,8 +23208,8 @@ Opérateur rattaché au programme 214 « Soutien de la politique de l'éducatio
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 29 | Augmentation des dettes fianncières |  |
-| Total | 4 985 | Total des ressources Diminution du fonds de roulement | 5 889 |
-| Augmentation du fonds de roulement | 904 |  |  |
+| Total | 4 985 | Total des ressources | 5 889 |
+| Augmentation du fonds de roulement | 904 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p528-t341 pages=528 -->
@@ -23259,8 +23302,8 @@ Opérateur rattaché au programme 231 « Vie étudiante » de la mission « R
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 22 729 |
 |  |  | Autres ressources | 2 175 |
 | Remboursement des dettes financières | 44 536 | Augmentation des dettes fianncières | 59 596 |
-| Total Augmentation du fonds de roulement | 468 790 | Total des ressources | 395 434 |
-|  |  | Diminution du fonds de roulement | 73 356 |
+| Total | 468 790 | Total des ressources | 395 434 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 73 356 |
 <!-- /tableau -->
 
 <!-- tableau id=p530-t341 pages=530 -->
@@ -23352,8 +23395,8 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 384 | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 80 979 | Total des ressources | 27 977 |
-|  |  | Diminution du fonds de roulement | 53 002 |
+| Total | 80 979 | Total des ressources | 27 977 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 53 002 |
 <!-- /tableau -->
 
 ##### DÉPENSES PAR DESTINATION
@@ -23401,8 +23444,8 @@ Opérateur rattaché au programme 203 « Infrastructures et services de transpo
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 25 000 | Augmentation des dettes fianncières | 7 000 000 |
-| Total | 3 771 997 | Total des ressources Diminution du fonds de roulement | 7 007 433 |
-| Augmentation du fonds de roulement | 3 235 436 |  |  |
+| Total | 3 771 997 | Total des ressources | 7 007 433 |
+| Augmentation du fonds de roulement | 3 235 436 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p533-t341 pages=533 -->
@@ -23499,8 +23542,8 @@ Opérateur rattaché au programme 212 « Soutien de la politique de la défense
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 1 048 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 14 802 | Total des ressources | 10 229 |
-|  |  | Diminution du fonds de roulement | 4 573 |
+| Total | 14 802 | Total des ressources | 10 229 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 4 573 |
 <!-- /tableau -->
 
 <!-- p. 536 -->
@@ -23591,7 +23634,8 @@ Opérateur rattaché au programme 350 « Jeux olympiques et paralympiques 2024�
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 151 590 | Total des ressources Diminution du fonds de roulement | 151 590 |
+| Total | 151 590 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 151 590 |
 <!-- /tableau -->
 
 <!-- p. 538 -->
@@ -23647,8 +23691,8 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 1 959 | Total des ressources | 538 |
-|  |  | Diminution du fonds de roulement | 1 422 |
+| Total | 1 959 | Total des ressources | 538 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 422 |
 <!-- /tableau -->
 
 <!-- tableau id=p539-t341 pages=539 -->
@@ -23737,8 +23781,8 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 1 697 | Total des ressources | 427 |
-|  |  | Diminution du fonds de roulement | 1 269 |
+| Total | 1 697 | Total des ressources | 427 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 269 |
 <!-- /tableau -->
 
 <!-- tableau id=p541-t341 pages=541 -->
@@ -23827,8 +23871,8 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 16 | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 3 372 | Total des ressources | 384 |
-|  |  | Diminution du fonds de roulement | 2 988 |
+| Total | 3 372 | Total des ressources | 384 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 988 |
 <!-- /tableau -->
 
 <!-- tableau id=p543-t341 pages=543 -->
@@ -23920,8 +23964,8 @@ Opérateur rattaché au programme 361 « Transmission des savoirs et démocrati
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 365 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 28 139 | Total des ressources | 6 533 |
-|  |  | Diminution du fonds de roulement | 21 606 |
+| Total | 28 139 | Total des ressources | 6 533 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 21 606 |
 <!-- /tableau -->
 
 <!-- tableau id=p545-t341 pages=545 -->
@@ -24011,8 +24055,8 @@ Opérateur rattaché au programme 150 « Formations supérieures et recherche u
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 442 102 |
 |  |  | Autres ressources | 141 837 |
 | Remboursement des dettes financières | 38 994 | Augmentation des dettes fianncières | 219 986 |
-| Total Augmentation du fonds de roulement | 2 147 179 | Total des ressources | 1 722 150 |
-|  |  | Diminution du fonds de roulement | 425 030 |
+| Total | 2 147 179 | Total des ressources | 1 722 150 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 425 030 |
 <!-- /tableau -->
 
 <!-- tableau id=p547-t341 pages=547 -->
@@ -24119,8 +24163,8 @@ Opérateur rattaché au programme 203 « Infrastructures et services de transpo
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 70 345 |
 |  |  | Autres ressources | 1 050 |
 | Remboursement des dettes financières | 600 | Augmentation des dettes fianncières | 300 |
-| Total Augmentation du fonds de roulement | 345 301 | Total des ressources | 335 988 |
-|  |  | Diminution du fonds de roulement | 9 313 |
+| Total | 345 301 | Total des ressources | 335 988 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 9 313 |
 <!-- /tableau -->
 
 <!-- p. 550 -->
@@ -24213,8 +24257,8 @@ Opérateur rattaché au programme 144 « Environnement et prospective de la pol
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 19 600 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes fianncières |  |
-| Total Augmentation du fonds de roulement | 36 989 | Total des ressources | 31 890 |
-|  |  | Diminution du fonds de roulement | 5 098 |
+| Total | 36 989 | Total des ressources | 31 890 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 5 098 |
 <!-- /tableau -->
 
 <!-- p. 552 -->

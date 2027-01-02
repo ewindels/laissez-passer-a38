@@ -6995,7 +6995,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 156 | Total des ressources Diminution du fonds de roulement | 156 |
+| Total des emplois | 156 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 156 |
 <!-- /tableau -->
 
 <!-- tableau id=p204-t341 pages=204 -->
@@ -7088,8 +7089,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 281 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 118 070 | Total des ressources | 281 |
-|  |  | Diminution du fonds de roulement | 117 789 |
+| Total des emplois | 118 070 | Total des ressources | 281 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 117 789 |
 <!-- /tableau -->
 
 <!-- tableau id=p206-t341 pages=206 -->
@@ -7190,8 +7191,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières | 28 581 | Augmentation des dettes financières | 4 000 |
-| Total des emplois Augmentation du fonds de roulement | 96 392 | Total des ressources | 4 000 |
-|  |  | Diminution du fonds de roulement | 92 392 |
+| Total des emplois | 96 392 | Total des ressources | 4 000 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 92 392 |
 <!-- /tableau -->
 
 <!-- tableau id=p208-t341 pages=208 -->
@@ -7284,7 +7285,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 379 | Total des ressources Diminution du fonds de roulement | 379 |
+| Total des emplois | 379 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 379 |
 <!-- /tableau -->
 
 <!-- tableau id=p210-t341 pages=210 -->
@@ -7375,7 +7377,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 13 454 | Total des ressources Diminution du fonds de roulement | 13 454 |
+| Total des emplois | 13 454 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 13 454 |
 <!-- /tableau -->
 
 <!-- tableau id=p212-t341 pages=212 -->
@@ -7466,8 +7469,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par des tiers autres que l'État | 5 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières | 18 | Augmentation des dettes financières | 7 |
-| Total des emplois Augmentation du fonds de roulement | 190 | Total des ressources | 40 |
-|  |  | Diminution du fonds de roulement | 151 |
+| Total des emplois | 190 | Total des ressources | 40 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 151 |
 <!-- /tableau -->
 
 ### AFR - ACADÉMIE DE FRANCE À ROME
@@ -7507,11 +7510,12 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 | Emplois | Budget Initial 2021 | Ressources | Budget Initial 2021 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
-| ›› |  | Financement de l'actif par des tiers autres que l'État |  |
-| ›› |  | Autres ressources : |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
+|  |  | Financement de l'actif par des tiers autres que l'État |  |
+|  |  | Autres ressources : |  |
+| Remboursement des dettes financières |  | Augmentation des dettes financières |  |
+| Total des emplois |  | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p215-t341 pages=215 -->
@@ -7579,8 +7583,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 230 509 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 377 164 | Total des ressources | 230 509 |
-|  |  | Diminution du fonds de roulement | 146 655 |
+| Total des emplois | 377 164 | Total des ressources | 230 509 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 146 655 |
 <!-- /tableau -->
 
 <!-- p. 217 -->
@@ -7679,7 +7683,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 6 909 | Total des ressources Diminution du fonds de roulement | 6 909 |
+| Total des emplois | 6 909 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 6 909 |
 <!-- /tableau -->
 
 <!-- tableau id=p219-t341 pages=219 -->
@@ -7775,7 +7780,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 966 | Total des ressources Diminution du fonds de roulement | 966 |
+| Total des emplois | 966 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 966 |
 <!-- /tableau -->
 
 <!-- tableau id=p221-t341 pages=221 -->
@@ -7870,7 +7876,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 70 248 | Total des ressources Diminution du fonds de roulement | 70 248 |
+| Total des emplois | 70 248 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 70 248 |
 <!-- /tableau -->
 
 <!-- tableau id=p223-t341 pages=223 -->
@@ -7962,8 +7969,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 56 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 1 148 | Total des ressources | 56 |
-|  |  | Diminution du fonds de roulement | 1 092 |
+| Total des emplois | 1 148 | Total des ressources | 56 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 092 |
 <!-- /tableau -->
 
 <!-- tableau id=p225-t341 pages=225 -->
@@ -8054,8 +8061,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par des tiers autres que l'État | 7 028 |
 |  |  | Autres ressources : | 7 039 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 22 005 | Total des ressources | 17 961 |
-|  |  | Diminution du fonds de roulement | 4 044 |
+| Total des emplois | 22 005 | Total des ressources | 17 961 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 4 044 |
 <!-- /tableau -->
 
 <!-- tableau id=p227-t341 pages=227 -->
@@ -8152,8 +8159,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 17 527 |
 | Remboursement des dettes financières | 1 250 | Augmentation des dettes financières |  |
-| Total des emplois | 36 585 | Total des ressources Diminution du fonds de roulement | 42 401 |
-| Augmentation du fonds de roulement | 5 816 |  |  |
+| Total des emplois | 36 585 | Total des ressources | 42 401 |
+| Augmentation du fonds de roulement | 5 816 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 ### DÉPENSES PAR DESTINATION
@@ -8213,8 +8220,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 50 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 9 920 | Total des ressources | 3 950 |
-|  |  | Diminution du fonds de roulement | 5 970 |
+| Total des emplois | 9 920 | Total des ressources | 3 950 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 5 970 |
 <!-- /tableau -->
 
 <!-- p. 231 -->
@@ -8309,8 +8316,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 11 003 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 13 415 | Total des ressources | 11 003 |
-|  |  | Diminution du fonds de roulement | 2 412 |
+| Total des emplois | 13 415 | Total des ressources | 11 003 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 412 |
 <!-- /tableau -->
 
 <!-- p. 233 -->
@@ -8406,8 +8413,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 2 827 | Total des ressources Diminution du fonds de roulement | 424 049 |
-| Augmentation du fonds de roulement | 421 222 |  |  |
+| Total des emplois | 2 827 | Total des ressources | 424 049 |
+| Augmentation du fonds de roulement | 421 222 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 235 -->
@@ -8505,8 +8512,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 535 | Total des ressources Diminution du fonds de roulement | 19 667 |
-| Augmentation du fonds de roulement | 19 132 |  |  |
+| Total des emplois | 535 | Total des ressources | 19 667 |
+| Augmentation du fonds de roulement | 19 132 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 237 -->
@@ -8598,8 +8605,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par des tiers autres que l'État | 8 000 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 10 477 | Total des ressources Diminution du fonds de roulement | 10 670 |
-| Augmentation du fonds de roulement | 193 |  |  |
+| Total des emplois | 10 477 | Total des ressources | 10 670 |
+| Augmentation du fonds de roulement | 193 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 239 -->
@@ -8690,8 +8697,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par des tiers autres que l'État | 457 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 10 260 | Total des ressources | 6 541 |
-|  |  | Diminution du fonds de roulement | 3 719 |
+| Total des emplois | 10 260 | Total des ressources | 6 541 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 719 |
 <!-- /tableau -->
 
 <!-- p. 241 -->
@@ -8784,8 +8791,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 50 024 | Total des ressources | 25 126 |
-|  |  | Diminution du fonds de roulement | 24 898 |
+| Total des emplois | 50 024 | Total des ressources | 25 126 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 24 898 |
 <!-- /tableau -->
 
 <!-- p. 243 -->
@@ -8880,8 +8887,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 51 304 | Total des ressources Diminution du fonds de roulement | 58 875 |
-| Augmentation du fonds de roulement | 7 570 |  |  |
+| Total des emplois | 51 304 | Total des ressources | 58 875 |
+| Augmentation du fonds de roulement | 7 570 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 245 -->
@@ -8986,7 +8993,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 581 | Total des ressources Diminution du fonds de roulement | 581 |
+| Total des emplois | 581 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 581 |
 <!-- /tableau -->
 
 <!-- tableau id=p247-t341 pages=247 -->
@@ -9079,8 +9087,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 8 265 | Total des ressources Diminution du fonds de roulement | 9 644 |
-| Augmentation du fonds de roulement | 1 379 |  |  |
+| Total des emplois | 8 265 | Total des ressources | 9 644 |
+| Augmentation du fonds de roulement | 1 379 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p249-t341 pages=249 -->
@@ -9172,8 +9180,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 3 000 | Total des ressources Diminution du fonds de roulement | 85 031 |
-| Augmentation du fonds de roulement | 82 031 |  |  |
+| Total des emplois | 3 000 | Total des ressources | 85 031 |
+| Augmentation du fonds de roulement | 82 031 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p251-t341 pages=251 -->
@@ -9275,8 +9283,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par des tiers autres que l'État | 628 |
 |  |  | Autres ressources : | 8 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 90 468 | Total des ressources | 42 505 |
-|  |  | Diminution du fonds de roulement | 47 963 |
+| Total des emplois | 90 468 | Total des ressources | 42 505 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 47 963 |
 <!-- /tableau -->
 
 <!-- tableau id=p253-t366 pages=253 -->
@@ -9378,8 +9386,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 200 | Total des ressources | 69 |
-|  |  | Diminution du fonds de roulement | 131 |
+| Total des emplois | 200 | Total des ressources | 69 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 131 |
 <!-- /tableau -->
 
 ### DÉPENSES PAR DESTINATION
@@ -9434,7 +9442,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 827 | Total des ressources Diminution du fonds de roulement | 827 |
+| Total des emplois |  | Total des ressources | 827 |
+| Augmentation du fonds de roulement | 827 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 ### DÉPENSES PAR DESTINATION
@@ -9496,8 +9505,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par des tiers autres que l'État | 42 436 |
 |  |  | Autres ressources : | 883 |
 | Remboursement des dettes financières | 21 566 | Augmentation des dettes financières | 27 273 |
-| Total des emplois Augmentation du fonds de roulement | 189 071 | Total des ressources | 126 386 |
-|  |  | Diminution du fonds de roulement | 62 686 |
+| Total des emplois | 189 071 | Total des ressources | 126 386 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 62 686 |
 <!-- /tableau -->
 
 <!-- p. 258 -->
@@ -9608,8 +9617,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par des tiers autres que l'État | 743 |
 |  |  | Autres ressources : | 13 713 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 50 815 | Total des ressources | 40 632 |
-|  |  | Diminution du fonds de roulement | 10 183 |
+| Total des emplois | 50 815 | Total des ressources | 40 632 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 10 183 |
 <!-- /tableau -->
 
 <!-- p. 261 -->
@@ -9702,8 +9711,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 3 863 | Total des ressources | 3 622 |
-|  |  | Diminution du fonds de roulement | 241 |
+| Total des emplois | 3 863 | Total des ressources | 3 622 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 241 |
 <!-- /tableau -->
 
 <!-- p. 263 -->
@@ -9797,8 +9806,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par des tiers autres que l'État | 3 738 |
 |  |  | Autres ressources : | 5 330 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 13 000 | Total des ressources Diminution du fonds de roulement | 23 554 |
-| Augmentation du fonds de roulement | 10 554 |  |  |
+| Total des emplois | 13 000 | Total des ressources | 23 554 |
+| Augmentation du fonds de roulement | 10 554 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 265 -->
@@ -9842,8 +9851,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par des tiers autres que l'État | 700 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières | 41 995 | Augmentation des dettes financières | 44 890 |
-| Total des emplois Augmentation du fonds de roulement | 51 505 | Total des ressources | 45 590 |
-|  |  | Diminution du fonds de roulement | 5 915 |
+| Total des emplois | 51 505 | Total des ressources | 45 590 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 5 915 |
 <!-- /tableau -->
 
 <!-- p. 266 -->
@@ -9938,8 +9947,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 1 370 | Total des ressources | 255 |
-|  |  | Diminution du fonds de roulement | 1 115 |
+| Total des emplois | 1 370 | Total des ressources | 255 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 115 |
 <!-- /tableau -->
 
 <!-- p. 268 -->
@@ -10033,8 +10042,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 2 559 | Total des ressources | 872 |
-|  |  | Diminution du fonds de roulement | 1 687 |
+| Total des emplois | 2 559 | Total des ressources | 872 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 687 |
 <!-- /tableau -->
 
 <!-- p. 270 -->
@@ -10129,8 +10138,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 |  |  | Financement de l'actif par des tiers autres que l'État | 120 000 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 1 309 400 | Total des ressources Diminution du fonds de roulement | 1 398 600 |
-| Augmentation du fonds de roulement | 89 200 |  |  |
+| Total des emplois | 1 309 400 | Total des ressources | 1 398 600 |
+| Augmentation du fonds de roulement | 89 200 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 ### DÉPENSES PAR DESTINATION
@@ -10201,8 +10210,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 7 012 |
 |  |  | Autres ressources : | 6 132 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 39 145 | Total des ressources Diminution du fonds de roulement | 40 075 |
-| Augmentation du fonds de roulement | 930 |  |  |
+| Total des emplois | 39 145 | Total des ressources | 40 075 |
+| Augmentation du fonds de roulement | 930 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p273-t341 pages=273 -->
@@ -10299,8 +10308,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 11 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 329 | Total des ressources | 11 |
-|  |  | Diminution du fonds de roulement | 318 |
+| Total des emplois | 329 | Total des ressources | 11 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 318 |
 <!-- /tableau -->
 
 ### DÉPENSES PAR DESTINATION
@@ -10355,8 +10364,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 6 100 | Total des ressources | 5 562 |
-|  |  | Diminution du fonds de roulement | 538 |
+| Total des emplois | 6 100 | Total des ressources | 5 562 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 538 |
 <!-- /tableau -->
 
 <!-- p. 277 -->
@@ -10460,8 +10469,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 936 | Total des ressources | 71 |
-|  |  | Diminution du fonds de roulement | 865 |
+| Total des emplois | 936 | Total des ressources | 71 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 865 |
 <!-- /tableau -->
 
 <!-- tableau id=p279-t341 pages=279 -->
@@ -10555,8 +10564,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 2 381 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 5 610 | Total des ressources Diminution du fonds de roulement | 33 811 |
-| Augmentation du fonds de roulement | 28 201 |  |  |
+| Total des emplois | 5 610 | Total des ressources | 33 811 |
+| Augmentation du fonds de roulement | 28 201 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p281-t341 pages=281 -->
@@ -10643,11 +10652,12 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 | Emplois | Budget Initial 2021 | Ressources | Budget Initial 2021 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
-| ›› |  | Financement de l'actif par des tiers autres que l'État |  |
-| ›› |  | Autres ressources : |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
+|  |  | Financement de l'actif par des tiers autres que l'État |  |
+|  |  | Autres ressources : |  |
+| Remboursement des dettes financières |  | Augmentation des dettes financières |  |
+| Total des emplois |  | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p283-t341 pages=283 -->
@@ -10724,11 +10734,12 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 | Emplois | Budget Initial 2021 | Ressources | Budget Initial 2021 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
-| ›› |  | Financement de l'actif par des tiers autres que l'État |  |
-| ›› |  | Autres ressources : |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
+|  |  | Financement de l'actif par des tiers autres que l'État |  |
+|  |  | Autres ressources : |  |
+| Remboursement des dettes financières |  | Augmentation des dettes financières |  |
+| Total des emplois |  | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 ### CIRAD - CENTRE DE COOPÉRATION INTERNATIONALE EN RECHERCHE AGRONOMIQUE POUR LE DÉVELOPPEMENT
@@ -10772,8 +10783,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 4 892 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 9 352 | Total des ressources | 8 085 |
-|  |  | Diminution du fonds de roulement | 1 267 |
+| Total des emplois | 9 352 | Total des ressources | 8 085 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 267 |
 <!-- /tableau -->
 
 ### CITEPA - CENTRE INTERPROFESSIONNEL TECHNIQUE D'ÉTUDES DE LA POLLUTION ATMOSPHÉRIQUE
@@ -10810,13 +10821,15 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois › Insuffisance d'autofinancement | Budget Initial 2021 | Ressources › Capacité d'autofinancement | Budget Initial 2021 |
+| Emplois | Budget Initial 2021 | Ressources | Budget Initial 2021 |
 | --- | --- | --- | --- |
+| Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
 | Investissements | 50 | Financement de l'actif par l'État (dotation en fonds propres) |  |
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 50 | Total des ressources Diminution du fonds de roulement | 50 |
+| Total des emplois | 50 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 50 |
 <!-- /tableau -->
 
 ### DÉPENSES PAR DESTINATION
@@ -10877,8 +10890,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 7 390 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières | 20 | Augmentation des dettes financières | 20 |
-| Total des emplois Augmentation du fonds de roulement | 146 705 | Total des ressources | 140 676 |
-|  |  | Diminution du fonds de roulement | 6 029 |
+| Total des emplois | 146 705 | Total des ressources | 140 676 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 6 029 |
 <!-- /tableau -->
 
 <!-- p. 289 -->
@@ -10971,11 +10984,12 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 | Emplois | Budget Initial 2021 | Ressources | Budget Initial 2021 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
-| ›› |  | Financement de l'actif par des tiers autres que l'État |  |
-| ›› |  | Autres ressources : |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
+|  |  | Financement de l'actif par des tiers autres que l'État |  |
+|  |  | Autres ressources : |  |
+| Remboursement des dettes financières |  | Augmentation des dettes financières |  |
+| Total des emplois |  | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 291 -->
@@ -11019,8 +11033,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 3 000 |
 |  |  | Autres ressources : | 2 448 |
 | Remboursement des dettes financières | 1 300 | Augmentation des dettes financières | 130 |
-| Total des emplois Augmentation du fonds de roulement | 30 334 | Total des ressources | 21 719 |
-|  |  | Diminution du fonds de roulement | 8 615 |
+| Total des emplois | 30 334 | Total des ressources | 21 719 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 8 615 |
 <!-- /tableau -->
 
 <!-- p. 292 -->
@@ -11114,11 +11128,12 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 | Emplois | Budget Initial 2021 | Ressources | Budget Initial 2021 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
-| ›› |  | Financement de l'actif par des tiers autres que l'État |  |
-| ›› |  | Autres ressources : |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
+|  |  | Financement de l'actif par des tiers autres que l'État |  |
+|  |  | Autres ressources : |  |
+| Remboursement des dettes financières |  | Augmentation des dettes financières |  |
+| Total des emplois |  | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 294 -->
@@ -11187,8 +11202,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 505 | Total des ressources | 500 |
-|  |  | Diminution du fonds de roulement | 5 |
+| Total des emplois | 505 | Total des ressources | 500 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 5 |
 <!-- /tableau -->
 
 <!-- p. 296 -->
@@ -11281,8 +11296,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 65 760 |
 | Remboursement des dettes financières | 1 227 | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 153 641 | Total des ressources | 65 760 |
-|  |  | Diminution du fonds de roulement | 87 881 |
+| Total des emplois | 153 641 | Total des ressources | 65 760 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 87 881 |
 <!-- /tableau -->
 
 <!-- p. 298 -->
@@ -11375,11 +11390,12 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 | Emplois | Budget Initial 2021 | Ressources | Budget Initial 2021 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
-| ›› |  | Financement de l'actif par des tiers autres que l'État |  |
-| ›› |  | Autres ressources : |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
+|  |  | Financement de l'actif par des tiers autres que l'État |  |
+|  |  | Autres ressources : |  |
+| Remboursement des dettes financières |  | Augmentation des dettes financières |  |
+| Total des emplois |  | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 300 -->
@@ -11448,8 +11464,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 700 |
 |  |  | Autres ressources : | 6 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 13 419 | Total des ressources Diminution du fonds de roulement | 14 289 |
-| Augmentation du fonds de roulement | 870 |  |  |
+| Total des emplois | 13 419 | Total des ressources | 14 289 |
+| Augmentation du fonds de roulement | 870 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 302 -->
@@ -11547,8 +11563,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 30 958 |
 |  |  | Autres ressources : | 27 531 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 203 583 | Total des ressources | 188 524 |
-|  |  | Diminution du fonds de roulement | 15 059 |
+| Total des emplois | 203 583 | Total des ressources | 188 524 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 15 059 |
 <!-- /tableau -->
 
 <!-- p. 304 -->
@@ -11647,8 +11663,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 1 700 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 1 372 | Total des ressources Diminution du fonds de roulement | 2 299 |
-| Augmentation du fonds de roulement | 927 |  |  |
+| Total des emplois | 1 372 | Total des ressources | 2 299 |
+| Augmentation du fonds de roulement | 927 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 306 -->
@@ -11743,8 +11759,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 998 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 89 043 | Total des ressources | 998 |
-|  |  | Diminution du fonds de roulement | 88 045 |
+| Total des emplois | 89 043 | Total des ressources | 998 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 88 045 |
 <!-- /tableau -->
 
 <!-- p. 308 -->
@@ -11838,8 +11854,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 1 |
 |  |  | Autres ressources : | 861 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 3 705 | Total des ressources | 2 514 |
-|  |  | Diminution du fonds de roulement | 1 191 |
+| Total des emplois | 3 705 | Total des ressources | 2 514 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 191 |
 <!-- /tableau -->
 
 <!-- p. 310 -->
@@ -11932,8 +11948,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 54 669 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 237 060 | Total des ressources | 158 039 |
-|  |  | Diminution du fonds de roulement | 79 021 |
+| Total des emplois | 237 060 | Total des ressources | 158 039 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 79 021 |
 <!-- /tableau -->
 
 <!-- p. 312 -->
@@ -12026,11 +12042,12 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 | Emplois | Budget Initial 2021 | Ressources | Budget Initial 2021 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
-| ›› |  | Financement de l'actif par des tiers autres que l'État |  |
-| ›› |  | Autres ressources : |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
+|  |  | Financement de l'actif par des tiers autres que l'État |  |
+|  |  | Autres ressources : |  |
+| Remboursement des dettes financières |  | Augmentation des dettes financières |  |
+| Total des emplois |  | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 314 -->
@@ -12110,8 +12127,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 5 |
 | Remboursement des dettes financières | 6 | Augmentation des dettes financières | 6 |
-| Total des emplois | 2 432 | Total des ressources Diminution du fonds de roulement | 2 716 |
-| Augmentation du fonds de roulement | 284 |  |  |
+| Total des emplois | 2 432 | Total des ressources | 2 716 |
+| Augmentation du fonds de roulement | 284 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 316 -->
@@ -12204,8 +12221,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 80 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 12 478 | Total des ressources | 1 282 |
-|  |  | Diminution du fonds de roulement | 11 196 |
+| Total des emplois | 12 478 | Total des ressources | 1 282 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 11 196 |
 <!-- /tableau -->
 
 <!-- p. 318 -->
@@ -12302,8 +12319,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 170 |
 |  |  | Autres ressources : | 55 |
 | Remboursement des dettes financières | 86 | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 3 734 | Total des ressources | 567 |
-|  |  | Diminution du fonds de roulement | 3 167 |
+| Total des emplois | 3 734 | Total des ressources | 567 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 167 |
 <!-- /tableau -->
 
 <!-- p. 320 -->
@@ -12396,8 +12413,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 59 001 |
 |  |  | Autres ressources : | 50 |
 | Remboursement des dettes financières | 11 305 | Augmentation des dettes financières | 44 070 |
-| Total des emplois Augmentation du fonds de roulement | 112 482 | Total des ressources | 104 634 |
-|  |  | Diminution du fonds de roulement | 7 848 |
+| Total des emplois | 112 482 | Total des ressources | 104 634 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 7 848 |
 <!-- /tableau -->
 
 <!-- p. 322 -->
@@ -12508,7 +12525,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 178 | Total des ressources Diminution du fonds de roulement | 178 |
+| Total des emplois | 178 | Total des ressources | 178 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 325 -->
@@ -12595,8 +12613,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 121 |
 |  |  | Autres ressources : | 96 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 1 591 | Total des ressources | 675 |
-|  |  | Diminution du fonds de roulement | 917 |
+| Total des emplois | 1 591 | Total des ressources | 675 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 917 |
 <!-- /tableau -->
 
 <!-- p. 327 -->
@@ -12689,11 +12707,12 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 | Emplois | Budget Initial 2021 | Ressources | Budget Initial 2021 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
-| ›› |  | Financement de l'actif par des tiers autres que l'État |  |
-| ›› |  | Autres ressources : |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
+|  |  | Financement de l'actif par des tiers autres que l'État |  |
+|  |  | Autres ressources : |  |
+| Remboursement des dettes financières |  | Augmentation des dettes financières |  |
+| Total des emplois |  | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 329 -->
@@ -12773,8 +12792,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 112 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 3 486 | Total des ressources | 3 230 |
-|  |  | Diminution du fonds de roulement | 256 |
+| Total des emplois | 3 486 | Total des ressources | 3 230 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 256 |
 <!-- /tableau -->
 
 <!-- p. 331 -->
@@ -12872,7 +12891,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 7 225 | Total des ressources Diminution du fonds de roulement | 7 225 |
+| Total des emplois |  | Total des ressources | 7 225 |
+| Augmentation du fonds de roulement | 7 225 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 333 -->
@@ -12937,11 +12957,12 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 | Emplois | Budget Initial 2021 | Ressources | Budget Initial 2021 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
-| ›› |  | Financement de l'actif par des tiers autres que l'État |  |
-| ›› |  | Autres ressources : |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
+|  |  | Financement de l'actif par des tiers autres que l'État |  |
+|  |  | Autres ressources : |  |
+| Remboursement des dettes financières |  | Augmentation des dettes financières |  |
+| Total des emplois |  | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 335 -->
@@ -13010,8 +13031,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 13 231 |
 |  |  | Autres ressources : | 423 |
 | Remboursement des dettes financières | 1 039 | Augmentation des dettes financières | 36 040 |
-| Total des emplois Augmentation du fonds de roulement | 102 650 | Total des ressources | 78 014 |
-|  |  | Diminution du fonds de roulement | 24 636 |
+| Total des emplois | 102 650 | Total des ressources | 78 014 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 24 636 |
 <!-- /tableau -->
 
 <!-- p. 337 -->
@@ -13104,8 +13125,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 60 441 |
 |  |  | Autres ressources : | 17 892 |
 | Remboursement des dettes financières | 4 579 | Augmentation des dettes financières | 512 |
-| Total des emplois Augmentation du fonds de roulement | 210 473 | Total des ressources | 158 822 |
-|  |  | Diminution du fonds de roulement | 51 651 |
+| Total des emplois | 210 473 | Total des ressources | 158 822 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 51 651 |
 <!-- /tableau -->
 
 <!-- p. 339 -->
@@ -13217,8 +13238,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 7 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 1 859 | Total des ressources | 1 369 |
-|  |  | Diminution du fonds de roulement | 490 |
+| Total des emplois | 1 859 | Total des ressources | 1 369 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 490 |
 <!-- /tableau -->
 
 <!-- p. 342 -->
@@ -13308,8 +13329,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 5 536 | Total des ressources | 3 348 |
-|  |  | Diminution du fonds de roulement | 2 188 |
+| Total des emplois | 5 536 | Total des ressources | 3 348 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 188 |
 <!-- /tableau -->
 
 <!-- p. 344 -->
@@ -13403,7 +13424,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 1 359 | Total des ressources Diminution du fonds de roulement | 1 359 |
+| Total des emplois | 1 359 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 359 |
 <!-- /tableau -->
 
 <!-- p. 346 -->
@@ -13500,8 +13522,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 114 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 6 762 | Total des ressources | 2 114 |
-|  |  | Diminution du fonds de roulement | 4 648 |
+| Total des emplois | 6 762 | Total des ressources | 2 114 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 4 648 |
 <!-- /tableau -->
 
 <!-- p. 348 -->
@@ -13593,7 +13615,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 3 666 | Total des ressources Diminution du fonds de roulement | 3 666 |
+| Total des emplois | 3 666 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 666 |
 <!-- /tableau -->
 
 <!-- p. 350 -->
@@ -13684,8 +13707,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières | 5 | Augmentation des dettes financières | 5 |
-| Total des emplois | 4 050 | Total des ressources Diminution du fonds de roulement | 6 435 |
-| Augmentation du fonds de roulement | 2 385 |  |  |
+| Total des emplois | 4 050 | Total des ressources | 6 435 |
+| Augmentation du fonds de roulement | 2 385 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 352 -->
@@ -13780,8 +13803,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 1 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 3 190 | Total des ressources | 1 |
-|  |  | Diminution du fonds de roulement | 3 189 |
+| Total des emplois | 3 190 | Total des ressources | 1 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 189 |
 <!-- /tableau -->
 
 <!-- p. 354 -->
@@ -13877,8 +13900,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 1 002 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 4 710 | Total des ressources | 1 799 |
-|  |  | Diminution du fonds de roulement | 2 911 |
+| Total des emplois | 4 710 | Total des ressources | 1 799 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 911 |
 <!-- /tableau -->
 
 <!-- p. 356 -->
@@ -13970,11 +13993,12 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 | Emplois | Budget Initial 2021 | Ressources | Budget Initial 2021 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
-| ›› |  | Financement de l'actif par des tiers autres que l'État |  |
-| ›› |  | Autres ressources : |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
+|  |  | Financement de l'actif par des tiers autres que l'État |  |
+|  |  | Autres ressources : |  |
+| Remboursement des dettes financières |  | Augmentation des dettes financières |  |
+| Total des emplois |  | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 358 -->
@@ -14054,8 +14078,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 90 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 2 485 | Total des ressources | 466 |
-|  |  | Diminution du fonds de roulement | 2 019 |
+| Total des emplois | 2 485 | Total des ressources | 466 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 019 |
 <!-- /tableau -->
 
 <!-- p. 360 -->
@@ -14145,11 +14169,12 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 | Emplois | Budget Initial 2021 | Ressources | Budget Initial 2021 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
-| ›› |  | Financement de l'actif par des tiers autres que l'État |  |
-| ›› |  | Autres ressources : |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
+|  |  | Financement de l'actif par des tiers autres que l'État |  |
+|  |  | Autres ressources : |  |
+| Remboursement des dettes financières |  | Augmentation des dettes financières |  |
+| Total des emplois |  | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 362 -->
@@ -14225,11 +14250,12 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 | Emplois | Budget Initial 2021 | Ressources | Budget Initial 2021 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
-| ›› |  | Financement de l'actif par des tiers autres que l'État |  |
-| ›› |  | Autres ressources : |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
+|  |  | Financement de l'actif par des tiers autres que l'État |  |
+|  |  | Autres ressources : |  |
+| Remboursement des dettes financières |  | Augmentation des dettes financières |  |
+| Total des emplois |  | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 364 -->
@@ -14273,8 +14299,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 100 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 3 368 | Total des ressources | 820 |
-|  |  | Diminution du fonds de roulement | 2 548 |
+| Total des emplois | 3 368 | Total des ressources | 820 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 548 |
 <!-- /tableau -->
 
 <!-- p. 365 -->
@@ -14363,11 +14389,12 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 | Emplois | Budget Initial 2021 | Ressources | Budget Initial 2021 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
-| ›› |  | Financement de l'actif par des tiers autres que l'État |  |
-| ›› |  | Autres ressources : |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
+|  |  | Financement de l'actif par des tiers autres que l'État |  |
+|  |  | Autres ressources : |  |
+| Remboursement des dettes financières |  | Augmentation des dettes financières |  |
+| Total des emplois |  | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 367 -->
@@ -14447,8 +14474,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 1 218 | Total des ressources | 886 |
-|  |  | Diminution du fonds de roulement | 332 |
+| Total des emplois | 1 218 | Total des ressources | 886 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 332 |
 <!-- /tableau -->
 
 <!-- p. 369 -->
@@ -14542,8 +14569,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 1 081 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 1 987 | Total des ressources Diminution du fonds de roulement | 2 427 |
-| Augmentation du fonds de roulement | 440 |  |  |
+| Total des emplois | 1 987 | Total des ressources | 2 427 |
+| Augmentation du fonds de roulement | 440 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 371 -->
@@ -14639,8 +14666,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 229 |
 | Remboursement des dettes financières | 115 | Augmentation des dettes financières | 117 |
-| Total des emplois Augmentation du fonds de roulement | 2 869 | Total des ressources | 2 378 |
-|  |  | Diminution du fonds de roulement | 491 |
+| Total des emplois | 2 869 | Total des ressources | 2 378 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 491 |
 <!-- /tableau -->
 
 <!-- p. 373 -->
@@ -14733,8 +14760,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 360 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 2 768 | Total des ressources | 2 537 |
-|  |  | Diminution du fonds de roulement | 231 |
+| Total des emplois | 2 768 | Total des ressources | 2 537 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 231 |
 <!-- /tableau -->
 
 <!-- p. 375 -->
@@ -14830,7 +14857,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 714 | Total des ressources Diminution du fonds de roulement | 714 |
+| Total des emplois | 714 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 714 |
 <!-- /tableau -->
 
 <!-- p. 377 -->
@@ -14923,8 +14951,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 196 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 3 428 | Total des ressources | 2 303 |
-|  |  | Diminution du fonds de roulement | 1 125 |
+| Total des emplois | 3 428 | Total des ressources | 2 303 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 125 |
 <!-- /tableau -->
 
 <!-- p. 379 -->
@@ -15023,8 +15051,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 10 453 |
 |  |  | Autres ressources : | 500 |
 | Remboursement des dettes financières | 13 800 | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 17 663 | Total des ressources | 15 217 |
-|  |  | Diminution du fonds de roulement | 2 446 |
+| Total des emplois | 17 663 | Total des ressources | 15 217 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 446 |
 <!-- /tableau -->
 
 <!-- p. 381 -->
@@ -15122,8 +15150,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 21 192 | Total des ressources | 9 345 |
-|  |  | Diminution du fonds de roulement | 11 847 |
+| Total des emplois | 21 192 | Total des ressources | 9 345 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 11 847 |
 <!-- /tableau -->
 
 <!-- p. 383 -->
@@ -15217,8 +15245,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 2 104 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 8 001 | Total des ressources | 3 980 |
-|  |  | Diminution du fonds de roulement | 4 022 |
+| Total des emplois | 8 001 | Total des ressources | 3 980 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 4 022 |
 <!-- /tableau -->
 
 <!-- p. 385 -->
@@ -15311,11 +15339,12 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 | Emplois | Budget Initial 2021 | Ressources | Budget Initial 2021 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
-| ›› |  | Financement de l'actif par des tiers autres que l'État |  |
-| ›› |  | Autres ressources : |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
+|  |  | Financement de l'actif par des tiers autres que l'État |  |
+|  |  | Autres ressources : |  |
+| Remboursement des dettes financières |  | Augmentation des dettes financières |  |
+| Total des emplois |  | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 387 -->
@@ -15405,8 +15434,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 7 045 | Total des ressources | 1 691 |
-|  |  | Diminution du fonds de roulement | 5 354 |
+| Total des emplois | 7 045 | Total des ressources | 1 691 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 5 354 |
 <!-- /tableau -->
 
 <!-- p. 389 -->
@@ -15501,8 +15530,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 703 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 14 813 | Total des ressources | 10 371 |
-|  |  | Diminution du fonds de roulement | 4 442 |
+| Total des emplois | 14 813 | Total des ressources | 10 371 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 4 442 |
 <!-- /tableau -->
 
 <!-- p. 391 -->
@@ -15596,8 +15625,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 51 353 | Total des ressources | 16 065 |
-|  |  | Diminution du fonds de roulement | 35 288 |
+| Total des emplois | 51 353 | Total des ressources | 16 065 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 35 288 |
 <!-- /tableau -->
 
 <!-- p. 393 -->
@@ -15679,7 +15708,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 1 628 | Total des ressources Diminution du fonds de roulement | 1 628 |
+| Total des emplois | 1 628 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 628 |
 <!-- /tableau -->
 
 <!-- p. 395 -->
@@ -15773,8 +15803,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 127 |
 |  |  | Autres ressources : | 10 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 47 857 | Total des ressources | 35 514 |
-|  |  | Diminution du fonds de roulement | 12 344 |
+| Total des emplois | 47 857 | Total des ressources | 35 514 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 12 344 |
 <!-- /tableau -->
 
 <!-- p. 397 -->
@@ -15870,8 +15900,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 490 |
 |  |  | Autres ressources : | 1 362 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 17 521 | Total des ressources | 12 663 |
-|  |  | Diminution du fonds de roulement | 4 858 |
+| Total des emplois | 17 521 | Total des ressources | 12 663 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 4 858 |
 <!-- /tableau -->
 
 <!-- p. 399 -->
@@ -15969,7 +15999,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 744 | Total des ressources Diminution du fonds de roulement | 744 |
+| Total des emplois | 744 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 744 |
 <!-- /tableau -->
 
 <!-- p. 401 -->
@@ -16062,7 +16093,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 3 137 | Total des ressources Diminution du fonds de roulement | 3 137 |
+| Total des emplois | 3 137 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 137 |
 <!-- /tableau -->
 
 <!-- p. 403 -->
@@ -16157,7 +16189,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 6 854 | Total des ressources Diminution du fonds de roulement | 6 854 |
+| Total des emplois |  | Total des ressources | 6 854 |
+| Augmentation du fonds de roulement | 6 854 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 405 -->
@@ -16247,7 +16280,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 1 124 935 | Total des ressources Diminution du fonds de roulement | 1 124 935 |
+| Total des emplois | 1 124 935 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 124 935 |
 <!-- /tableau -->
 
 ### DÉPENSES PAR DESTINATION
@@ -16304,8 +16338,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 82 876 | Total des ressources | 8 500 |
-|  |  | Diminution du fonds de roulement | 74 376 |
+| Total des emplois | 82 876 | Total des ressources | 8 500 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 74 376 |
 <!-- /tableau -->
 
 <!-- p. 408 -->
@@ -16409,8 +16443,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 474 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 1 757 | Total des ressources Diminution du fonds de roulement | 2 231 |
-| Augmentation du fonds de roulement | 474 |  |  |
+| Total des emplois | 1 757 | Total des ressources | 2 231 |
+| Augmentation du fonds de roulement | 474 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p410-t341 pages=410 -->
@@ -16505,8 +16539,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 9 587 |
 |  |  | Autres ressources : | 92 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 9 587 | Total des ressources Diminution du fonds de roulement | 9 727 |
-| Augmentation du fonds de roulement | 139 |  |  |
+| Total des emplois | 9 587 | Total des ressources | 9 727 |
+| Augmentation du fonds de roulement | 139 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 ### GEODERIS
@@ -16550,8 +16584,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 45 | Total des ressources | 3 |
-|  |  | Diminution du fonds de roulement | 42 |
+| Total des emplois | 45 | Total des ressources | 3 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 42 |
 <!-- /tableau -->
 
 ### DÉPENSES PAR DESTINATION
@@ -16607,7 +16641,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 1 104 | Total des ressources Diminution du fonds de roulement | 1 104 |
+| Total des emplois |  | Total des ressources | 1 104 |
+| Augmentation du fonds de roulement | 1 104 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 415 -->
@@ -16693,13 +16728,15 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois › Insuffisance d'autofinancement | Budget Initial 2021 | Ressources › Capacité d'autofinancement | Budget Initial 2021 |
+| Emplois | Budget Initial 2021 | Ressources | Budget Initial 2021 |
 | --- | --- | --- | --- |
+| Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
 | Investissements | 2 484 | Financement de l'actif par l'État (dotation en fonds propres) | 2 484 |
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 2 484 | Total des ressources Diminution du fonds de roulement | 2 484 |
+| Total des emplois | 2 484 | Total des ressources | 2 484 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 417 -->
@@ -16760,8 +16797,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 8 929 |
 |  |  | Autres ressources : | 10 |
 | Remboursement des dettes financières | 479 | Augmentation des dettes financières | 243 |
-| Total des emplois Augmentation du fonds de roulement | 36 981 | Total des ressources | 26 782 |
-|  |  | Diminution du fonds de roulement | 10 199 |
+| Total des emplois | 36 981 | Total des ressources | 26 782 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 10 199 |
 <!-- /tableau -->
 
 <!-- tableau id=p418-t341 pages=418 -->
@@ -16858,8 +16895,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 2 100 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 6 544 | Total des ressources | 6 107 |
-|  |  | Diminution du fonds de roulement | 437 |
+| Total des emplois | 6 544 | Total des ressources | 6 107 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 437 |
 <!-- /tableau -->
 
 <!-- tableau id=p420-t341 pages=420 -->
@@ -16963,8 +17000,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 409 |
 | Remboursement des dettes financières | 2 536 | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 22 273 | Total des ressources | 18 016 |
-|  |  | Diminution du fonds de roulement | 4 257 |
+| Total des emplois | 22 273 | Total des ressources | 18 016 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 4 257 |
 <!-- /tableau -->
 
 <!-- p. 423 -->
@@ -17008,8 +17045,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 6 639 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 35 401 | Total des ressources | 19 361 |
-|  |  | Diminution du fonds de roulement | 16 040 |
+| Total des emplois | 35 401 | Total des ressources | 19 361 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 16 040 |
 <!-- /tableau -->
 
 <!-- p. 424 -->
@@ -17103,8 +17140,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 14 000 | Total des ressources | 8 871 |
-|  |  | Diminution du fonds de roulement | 5 129 |
+| Total des emplois | 14 000 | Total des ressources | 8 871 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 5 129 |
 <!-- /tableau -->
 
 <!-- p. 426 -->
@@ -17199,8 +17236,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 155 | Total des ressources Diminution du fonds de roulement | 357 |
-| Augmentation du fonds de roulement | 202 |  |  |
+| Total des emplois | 155 | Total des ressources | 357 |
+| Augmentation du fonds de roulement | 202 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 428 -->
@@ -17293,7 +17330,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 200 | Total des ressources Diminution du fonds de roulement | 200 |
+| Total des emplois | 200 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 200 |
 <!-- /tableau -->
 
 <!-- p. 430 -->
@@ -17385,8 +17423,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 426 | Total des ressources Diminution du fonds de roulement | 449 |
-| Augmentation du fonds de roulement | 23 |  |  |
+| Total des emplois | 426 | Total des ressources | 449 |
+| Augmentation du fonds de roulement | 23 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 432 -->
@@ -17486,8 +17524,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 644 | Total des ressources Diminution du fonds de roulement | 8 585 |
-| Augmentation du fonds de roulement | 7 941 |  |  |
+| Total des emplois | 644 | Total des ressources | 8 585 |
+| Augmentation du fonds de roulement | 7 941 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 434 -->
@@ -17588,8 +17626,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 3 739 | Total des ressources | 530 |
-|  |  | Diminution du fonds de roulement | 3 209 |
+| Total des emplois | 3 739 | Total des ressources | 530 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 209 |
 <!-- /tableau -->
 
 <!-- tableau id=p436-t341 pages=436 -->
@@ -17686,8 +17724,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 5 700 | Total des ressources | 4 349 |
-|  |  | Diminution du fonds de roulement | 1 351 |
+| Total des emplois | 5 700 | Total des ressources | 4 349 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 351 |
 <!-- /tableau -->
 
 <!-- tableau id=p438-t341 pages=438 -->
@@ -17783,8 +17821,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 213 | Total des ressources | 11 |
-|  |  | Diminution du fonds de roulement | 202 |
+| Total des emplois | 213 | Total des ressources | 11 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 202 |
 <!-- /tableau -->
 
 <!-- tableau id=p440-t341 pages=440 -->
@@ -17878,8 +17916,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 10 237 | Total des ressources | 3 552 |
-|  |  | Diminution du fonds de roulement | 6 685 |
+| Total des emplois | 10 237 | Total des ressources | 3 552 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 6 685 |
 <!-- /tableau -->
 
 <!-- tableau id=p442-t341 pages=442 -->
@@ -17970,11 +18008,12 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 | Emplois | Budget Initial 2021 | Ressources | Budget Initial 2021 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
-| ›› |  | Financement de l'actif par des tiers autres que l'État |  |
-| ›› |  | Autres ressources : |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
+|  |  | Financement de l'actif par des tiers autres que l'État |  |
+|  |  | Autres ressources : |  |
+| Remboursement des dettes financières |  | Augmentation des dettes financières |  |
+| Total des emplois |  | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p444-t341 pages=444 -->
@@ -18055,7 +18094,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 28 214 | Total des ressources Diminution du fonds de roulement | 28 214 |
+| Total des emplois | 28 214 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 28 214 |
 <!-- /tableau -->
 
 <!-- tableau id=p446-t341 pages=446 -->
@@ -18149,8 +18189,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 11 000 |
 |  |  | Autres ressources : | 2 200 |
 | Remboursement des dettes financières | 25 | Augmentation des dettes financières | 100 |
-| Total des emplois Augmentation du fonds de roulement | 69 551 | Total des ressources | 61 293 |
-|  |  | Diminution du fonds de roulement | 8 258 |
+| Total des emplois | 69 551 | Total des ressources | 61 293 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 8 258 |
 <!-- /tableau -->
 
 <!-- tableau id=p448-t341 pages=448 -->
@@ -18247,8 +18287,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 2 869 | Total des ressources Diminution du fonds de roulement | 4 329 |
-| Augmentation du fonds de roulement | 1 460 |  |  |
+| Total des emplois | 2 869 | Total des ressources | 4 329 |
+| Augmentation du fonds de roulement | 1 460 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p450-t341 pages=450 -->
@@ -18342,8 +18382,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 987 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 19 807 | Total des ressources | 7 634 |
-|  |  | Diminution du fonds de roulement | 12 172 |
+| Total des emplois | 19 807 | Total des ressources | 7 634 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 12 172 |
 <!-- /tableau -->
 
 <!-- tableau id=p452-t341 pages=452 -->
@@ -18443,8 +18483,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 1 138 | Total des ressources Diminution du fonds de roulement | 3 743 |
-| Augmentation du fonds de roulement | 2 605 |  |  |
+| Total des emplois | 1 138 | Total des ressources | 3 743 |
+| Augmentation du fonds de roulement | 2 605 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p454-t341 pages=454 -->
@@ -18547,8 +18587,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 8 362 |
 | Remboursement des dettes financières | 128 | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 35 395 | Total des ressources | 19 137 |
-|  |  | Diminution du fonds de roulement | 16 258 |
+| Total des emplois | 35 395 | Total des ressources | 19 137 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 16 258 |
 <!-- /tableau -->
 
 <!-- p. 457 -->
@@ -18646,8 +18686,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 1 060 | Total des ressources | 534 |
-|  |  | Diminution du fonds de roulement | 526 |
+| Total des emplois | 1 060 | Total des ressources | 534 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 526 |
 <!-- /tableau -->
 
 <!-- p. 459 -->
@@ -18742,7 +18782,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 1 214 | Total des ressources Diminution du fonds de roulement | 1 214 |
+| Total des emplois | 1 214 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 214 |
 <!-- /tableau -->
 
 <!-- p. 461 -->
@@ -18833,8 +18874,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 3 988 | Total des ressources | 1 216 |
-|  |  | Diminution du fonds de roulement | 2 773 |
+| Total des emplois | 3 988 | Total des ressources | 1 216 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 773 |
 <!-- /tableau -->
 
 <!-- p. 463 -->
@@ -18927,8 +18968,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 1 483 | Total des ressources | 423 |
-|  |  | Diminution du fonds de roulement | 1 061 |
+| Total des emplois | 1 483 | Total des ressources | 423 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 061 |
 <!-- /tableau -->
 
 <!-- p. 465 -->
@@ -19027,8 +19068,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières | 866 | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 2 513 | Total des ressources | 43 |
-|  |  | Diminution du fonds de roulement | 2 470 |
+| Total des emplois | 2 513 | Total des ressources | 43 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 470 |
 <!-- /tableau -->
 
 <!-- p. 467 -->
@@ -19120,8 +19161,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 11 859 | Total des ressources | 7 494 |
-|  |  | Diminution du fonds de roulement | 4 365 |
+| Total des emplois | 11 859 | Total des ressources | 7 494 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 4 365 |
 <!-- /tableau -->
 
 <!-- p. 469 -->
@@ -19220,8 +19261,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 100 |
 | Remboursement des dettes financières | 2 210 | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 16 211 | Total des ressources | 14 706 |
-|  |  | Diminution du fonds de roulement | 1 505 |
+| Total des emplois | 16 211 | Total des ressources | 14 706 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 505 |
 <!-- /tableau -->
 
 <!-- p. 471 -->
@@ -19324,8 +19365,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières | 2 055 | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 9 017 | Total des ressources | 6 970 |
-|  |  | Diminution du fonds de roulement | 2 047 |
+| Total des emplois | 9 017 | Total des ressources | 6 970 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 047 |
 <!-- /tableau -->
 
 <!-- tableau id=p473-t341 pages=473 -->
@@ -19423,8 +19464,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 967 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 1 264 | Total des ressources Diminution du fonds de roulement | 33 482 |
-| Augmentation du fonds de roulement | 32 218 |  |  |
+| Total des emplois | 1 264 | Total des ressources | 33 482 |
+| Augmentation du fonds de roulement | 32 218 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p475-t341 pages=475 -->
@@ -19517,8 +19558,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 50 |
 | Remboursement des dettes financières | 130 | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 6 130 | Total des ressources | 5 500 |
-|  |  | Diminution du fonds de roulement | 630 |
+| Total des emplois | 6 130 | Total des ressources | 5 500 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 630 |
 <!-- /tableau -->
 
 ### MÉTÉO-FRANCE
@@ -19562,8 +19603,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 50 |
 |  |  | Autres ressources : | 682 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 19 440 | Total des ressources | 19 427 |
-|  |  | Diminution du fonds de roulement | 13 |
+| Total des emplois | 19 440 | Total des ressources | 19 427 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 13 |
 <!-- /tableau -->
 
 <!-- tableau id=p478-t341 pages=478 -->
@@ -19662,7 +19703,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 2 | Total des ressources Diminution du fonds de roulement | 2 |
+| Total des emplois |  | Total des ressources | 2 |
+| Augmentation du fonds de roulement | 2 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 ### DÉPENSES PAR DESTINATION
@@ -19723,8 +19765,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 476 | Total des ressources | 98 |
-|  |  | Diminution du fonds de roulement | 377 |
+| Total des emplois | 476 | Total des ressources | 98 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 377 |
 <!-- /tableau -->
 
 <!-- p. 482 -->
@@ -19817,8 +19859,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 664 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 2 371 | Total des ressources | 1 748 |
-|  |  | Diminution du fonds de roulement | 623 |
+| Total des emplois | 2 371 | Total des ressources | 1 748 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 623 |
 <!-- /tableau -->
 
 <!-- p. 484 -->
@@ -19915,8 +19957,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 7 506 |
 |  |  | Autres ressources : | 1 750 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 13 800 | Total des ressources | 12 639 |
-|  |  | Diminution du fonds de roulement | 1 161 |
+| Total des emplois | 13 800 | Total des ressources | 12 639 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 161 |
 <!-- /tableau -->
 
 <!-- p. 486 -->
@@ -20011,8 +20053,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 12 417 | Total des ressources | 1 302 |
-|  |  | Diminution du fonds de roulement | 11 115 |
+| Total des emplois | 12 417 | Total des ressources | 1 302 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 11 115 |
 <!-- /tableau -->
 
 <!-- p. 488 -->
@@ -20106,8 +20148,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 838 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 9 841 | Total des ressources | 2 155 |
-|  |  | Diminution du fonds de roulement | 7 686 |
+| Total des emplois | 9 841 | Total des ressources | 2 155 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 7 686 |
 <!-- /tableau -->
 
 <!-- p. 490 -->
@@ -20224,8 +20266,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 3 429 | Total des ressources | 1 533 |
-|  |  | Diminution du fonds de roulement | 1 896 |
+| Total des emplois | 3 429 | Total des ressources | 1 533 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 896 |
 <!-- /tableau -->
 
 <!-- p. 493 -->
@@ -20283,8 +20325,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 20 555 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 64 814 | Total des ressources | 23 499 |
-|  |  | Diminution du fonds de roulement | 41 315 |
+| Total des emplois | 64 814 | Total des ressources | 23 499 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 41 315 |
 <!-- /tableau -->
 
 <!-- tableau id=p494-t341 pages=494 -->
@@ -20382,8 +20424,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 1 510 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 5 724 | Total des ressources | 2 754 |
-|  |  | Diminution du fonds de roulement | 2 970 |
+| Total des emplois | 5 724 | Total des ressources | 2 754 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 970 |
 <!-- /tableau -->
 
 <!-- tableau id=p496-t341 pages=496 -->
@@ -20474,7 +20516,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 637 | Total des ressources Diminution du fonds de roulement | 637 |
+| Total des emplois |  | Total des ressources | 637 |
+| Augmentation du fonds de roulement | 637 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p498-t341 pages=498 -->
@@ -20565,8 +20608,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 37 422 | Total des ressources | 9 758 |
-|  |  | Diminution du fonds de roulement | 27 664 |
+| Total des emplois | 37 422 | Total des ressources | 9 758 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 27 664 |
 <!-- /tableau -->
 
 <!-- tableau id=p500-t341 pages=500 -->
@@ -20671,8 +20714,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 6 012 | Total des ressources | 427 |
-|  |  | Diminution du fonds de roulement | 5 585 |
+| Total des emplois | 6 012 | Total des ressources | 427 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 5 585 |
 <!-- /tableau -->
 
 <!-- tableau id=p502-t366 pages=502 -->
@@ -20763,8 +20806,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 340 |
 |  |  | Autres ressources : | 90 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 1 620 | Total des ressources | 712 |
-|  |  | Diminution du fonds de roulement | 907 |
+| Total des emplois | 1 620 | Total des ressources | 712 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 907 |
 <!-- /tableau -->
 
 <!-- tableau id=p504-t341 pages=504 -->
@@ -20859,8 +20902,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 200 |
 |  |  | Autres ressources : | 650 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 20 459 | Total des ressources | 850 |
-|  |  | Diminution du fonds de roulement | 19 609 |
+| Total des emplois | 20 459 | Total des ressources | 850 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 19 609 |
 <!-- /tableau -->
 
 <!-- tableau id=p506-t341 pages=506 -->
@@ -20959,7 +21002,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 118 | Total des ressources Diminution du fonds de roulement | 118 |
+| Total des emplois | 118 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 118 |
 <!-- /tableau -->
 
 <!-- tableau id=p508-t341 pages=508 -->
@@ -21053,8 +21097,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 2 300 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 12 230 | Total des ressources Diminution du fonds de roulement | 19 982 |
-| Augmentation du fonds de roulement | 7 752 |  |  |
+| Total des emplois | 12 230 | Total des ressources | 19 982 |
+| Augmentation du fonds de roulement | 7 752 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p510-t341 pages=510 -->
@@ -21150,7 +21194,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 1 000 | Total des ressources Diminution du fonds de roulement | 1 000 |
+| Total des emplois | 1 000 | Total des ressources | 1 000 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p512-t341 pages=512 -->
@@ -21235,8 +21280,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 854 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 6 567 | Total des ressources | 854 |
-|  |  | Diminution du fonds de roulement | 5 713 |
+| Total des emplois | 6 567 | Total des ressources | 854 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 5 713 |
 <!-- /tableau -->
 
 <!-- tableau id=p514-t341 pages=514 -->
@@ -21336,8 +21381,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 8 300 |
 |  |  | Autres ressources : | 12 000 |
 | Remboursement des dettes financières | 160 | Augmentation des dettes financières | 10 |
-| Total des emplois Augmentation du fonds de roulement | 65 518 | Total des ressources | 41 156 |
-|  |  | Diminution du fonds de roulement | 24 362 |
+| Total des emplois | 65 518 | Total des ressources | 41 156 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 24 362 |
 <!-- /tableau -->
 
 <!-- tableau id=p516-t341 pages=516 -->
@@ -21431,8 +21476,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 9 400 |
 |  |  | Autres ressources : | 10 651 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières | 100 000 |
-| Total des emplois Augmentation du fonds de roulement | 169 992 | Total des ressources | 120 051 |
-|  |  | Diminution du fonds de roulement | 49 941 |
+| Total des emplois | 169 992 | Total des ressources | 120 051 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 49 941 |
 <!-- /tableau -->
 
 ### ONISEP - OFFICE NATIONAL D'INFORMATION SUR LES ENSEIGNEMENTS ET LES PROFESSIONS
@@ -21476,8 +21521,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 1 222 | Total des ressources | 1 210 |
-|  |  | Diminution du fonds de roulement | 12 |
+| Total des emplois | 1 222 | Total des ressources | 1 210 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 12 |
 <!-- /tableau -->
 
 <!-- tableau id=p519-t341 pages=519 -->
@@ -21566,14 +21611,15 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois › Insuffisance d'autofinancement | Budget Initial 2021 | Ressources › Capacité d'autofinancement | Budget Initial 2021 |
+| Emplois | Budget Initial 2021 | Ressources | Budget Initial 2021 |
 | --- | --- | --- | --- |
+| Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
 | Investissements | 1 588 | Financement de l'actif par l'État (dotation en fonds propres) | 288 |
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 30 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 1 588 | Total des ressources | 318 |
-|  |  | Diminution du fonds de roulement | 1 270 |
+| Total des emplois | 1 588 | Total des ressources | 318 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 270 |
 <!-- /tableau -->
 
 <!-- tableau id=p521-t341 pages=521 -->
@@ -21668,8 +21714,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 960 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 28 665 | Total des ressources | 23 200 |
-|  |  | Diminution du fonds de roulement | 5 465 |
+| Total des emplois | 28 665 | Total des ressources | 23 200 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 5 465 |
 <!-- /tableau -->
 
 <!-- tableau id=p523-t341 pages=523 -->
@@ -21764,8 +21810,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 1 301 |
 |  |  | Autres ressources : | 5 827 |
 | Remboursement des dettes financières | 3 655 | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 37 323 | Total des ressources | 20 541 |
-|  |  | Diminution du fonds de roulement | 16 782 |
+| Total des emplois | 37 323 | Total des ressources | 20 541 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 16 782 |
 <!-- /tableau -->
 
 <!-- tableau id=p525-t341 pages=525 -->
@@ -21865,7 +21911,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 170 | Total des ressources Diminution du fonds de roulement | 170 |
+| Total des emplois | 170 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 170 |
 <!-- /tableau -->
 
 <!-- tableau id=p527-t341 pages=527 -->
@@ -21959,8 +22006,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 1 043 |
 |  |  | Autres ressources : | 1 934 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières | 31 |
-| Total des emplois Augmentation du fonds de roulement | 13 683 | Total des ressources | 7 827 |
-|  |  | Diminution du fonds de roulement | 5 856 |
+| Total des emplois | 13 683 | Total des ressources | 7 827 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 5 856 |
 <!-- /tableau -->
 
 <!-- tableau id=p529-t341 pages=529 -->
@@ -22059,8 +22106,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 194 200 | Total des ressources | 157 150 |
-|  |  | Diminution du fonds de roulement | 37 050 |
+| Total des emplois | 194 200 | Total des ressources | 157 150 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 37 050 |
 <!-- /tableau -->
 
 ### RÉSEAU CANOPÉ
@@ -22104,8 +22151,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 34 |
 |  |  | Autres ressources : | 2 100 |
 | Remboursement des dettes financières | 30 | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 4 996 | Total des ressources | 2 487 |
-|  |  | Diminution du fonds de roulement | 2 509 |
+| Total des emplois | 4 996 | Total des ressources | 2 487 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 509 |
 <!-- /tableau -->
 
 <!-- tableau id=p532-t341 pages=532 -->
@@ -22202,8 +22249,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 15 308 |
 |  |  | Autres ressources : | 2 179 |
 | Remboursement des dettes financières | 43 745 | Augmentation des dettes financières | 77 912 |
-| Total des emplois Augmentation du fonds de roulement | 319 722 | Total des ressources | 231 747 |
-|  |  | Diminution du fonds de roulement | 87 975 |
+| Total des emplois | 319 722 | Total des ressources | 231 747 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 87 975 |
 <!-- /tableau -->
 
 <!-- tableau id=p534-t341 pages=534 -->
@@ -22301,8 +22348,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières | 371 | Augmentation des dettes financières |  |
-| Total des emplois | 51 066 | Total des ressources Diminution du fonds de roulement | 81 014 |
-| Augmentation du fonds de roulement | 29 948 |  |  |
+| Total des emplois | 51 066 | Total des ressources | 81 014 |
+| Augmentation du fonds de roulement | 29 948 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 ### SGP - SOCIÉTÉ DU GRAND PARIS
@@ -22346,8 +22393,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières | 50 000 | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 4 208 226 | Total des ressources | 1 228 |
-|  |  | Diminution du fonds de roulement | 4 206 998 |
+| Total des emplois | 4 208 226 | Total des ressources | 1 228 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 4 206 998 |
 <!-- /tableau -->
 
 <!-- tableau id=p537-t341 pages=537 -->
@@ -22448,8 +22495,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 1 626 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 12 360 | Total des ressources | 7 382 |
-|  |  | Diminution du fonds de roulement | 4 978 |
+| Total des emplois | 12 360 | Total des ressources | 7 382 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 4 978 |
 <!-- /tableau -->
 
 <!-- p. 540 -->
@@ -22547,8 +22594,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 100 | Total des ressources Diminution du fonds de roulement | 39 089 |
-| Augmentation du fonds de roulement | 38 989 |  |  |
+| Total des emplois | 100 | Total des ressources | 39 089 |
+| Augmentation du fonds de roulement | 38 989 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 ### DÉPENSES PAR DESTINATION
@@ -22603,11 +22650,12 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 | Emplois | Budget Initial 2021 | Ressources | Budget Initial 2021 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
-| ›› |  | Financement de l'actif par des tiers autres que l'État |  |
-| ›› |  | Autres ressources : |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
+|  |  | Financement de l'actif par des tiers autres que l'État |  |
+|  |  | Autres ressources : |  |
+| Remboursement des dettes financières |  | Augmentation des dettes financières |  |
+| Total des emplois |  | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 544 -->
@@ -22672,11 +22720,12 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 | Emplois | Budget Initial 2021 | Ressources | Budget Initial 2021 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
-| ›› |  | Financement de l'actif par des tiers autres que l'État |  |
-| ›› |  | Autres ressources : |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
+|  |  | Financement de l'actif par des tiers autres que l'État |  |
+|  |  | Autres ressources : |  |
+| Remboursement des dettes financières |  | Augmentation des dettes financières |  |
+| Total des emplois |  | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 546 -->
@@ -22741,11 +22790,12 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 | Emplois | Budget Initial 2021 | Ressources | Budget Initial 2021 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
-| ›› |  | Financement de l'actif par des tiers autres que l'État |  |
-| ›› |  | Autres ressources : |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
+|  |  | Financement de l'actif par des tiers autres que l'État |  |
+|  |  | Autres ressources : |  |
+| Remboursement des dettes financières |  | Augmentation des dettes financières |  |
+| Total des emplois |  | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 548 -->
@@ -22814,8 +22864,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 522 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 21 302 | Total des ressources | 13 446 |
-|  |  | Diminution du fonds de roulement | 7 856 |
+| Total des emplois | 21 302 | Total des ressources | 13 446 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 7 856 |
 <!-- /tableau -->
 
 <!-- p. 550 -->
@@ -22910,8 +22960,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 395 904 |
 |  |  | Autres ressources : | 162 699 |
 | Remboursement des dettes financières | 38 890 | Augmentation des dettes financières | 128 503 |
-| Total des emplois Augmentation du fonds de roulement | 1 633 156 | Total des ressources | 1 386 316 |
-|  |  | Diminution du fonds de roulement | 246 840 |
+| Total des emplois | 1 633 156 | Total des ressources | 1 386 316 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 246 840 |
 <!-- /tableau -->
 
 <!-- p. 552 -->
@@ -23023,8 +23073,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 67 405 |
 |  |  | Autres ressources : | 4 600 |
 | Remboursement des dettes financières | 600 | Augmentation des dettes financières | 300 |
-| Total des emplois Augmentation du fonds de roulement | 301 405 | Total des ressources | 285 507 |
-|  |  | Diminution du fonds de roulement | 15 897 |
+| Total des emplois | 301 405 | Total des ressources | 285 507 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 15 897 |
 <!-- /tableau -->
 
 <!-- p. 555 -->
@@ -23120,8 +23170,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 |  |  | Financement de l'actif par des tiers autres que l'État | 16 327 |
 |  |  | Autres ressources : | 7 912 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation du fonds de roulement | 56 772 | Total des ressources | 49 286 |
-|  |  | Diminution du fonds de roulement | 7 486 |
+| Total des emplois | 56 772 | Total des ressources | 49 286 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 7 486 |
 <!-- /tableau -->
 
 <!-- p. 557 -->

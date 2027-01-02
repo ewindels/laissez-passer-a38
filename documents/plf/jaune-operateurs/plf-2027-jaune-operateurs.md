@@ -8453,14 +8453,15 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 436 | Capacité d'autofinancement |  |
 | Investissement | 727 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 163 | Total des ressources Diminution du fonds de roulement | 1 163 |
+| Total | 1 163 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 163 |
 <!-- /tableau -->
 
 <!-- tableau id=p222-t402 pages=222 -->
@@ -8540,15 +8541,15 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 43 180 | Capacité d'autofinancement |  |
 | Investissement | 26 740 | Financement de l'actif par l'Etat | 51 030 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 69 920 | Total des ressources | 51 030 |
-|  |  | Diminution du fonds de roulement | 18 890 |
+| Total | 69 920 | Total des ressources | 51 030 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 18 890 |
 <!-- /tableau -->
 
 <!-- p. 225 -->
@@ -8636,15 +8637,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 81 594 |
 | Investissement | 48 786 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 660 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 48 786 | Total des ressources Diminution du fonds de roulement | 82 254 |
-| Augmentation du fonds de roulement | 33 468 |  |  |
+| Total | 48 786 | Total des ressources | 82 254 |
+| Augmentation du fonds de roulement | 33 468 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p227-t402 pages=227 -->
@@ -8752,15 +8753,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 3 369 | Capacité d'autofinancement |  |
 | Investissement | 62 245 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 6 423 | Augmentation des dettes financières | 10 000 |
-| Total Augmentation du fonds de roulement | 72 037 | Total des ressources | 10 000 |
-|  |  | Diminution du fonds de roulement | 62 037 |
+| Total | 72 037 | Total des ressources | 10 000 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 62 037 |
 <!-- /tableau -->
 
 <!-- tableau id=p230-t416 pages=230 -->
@@ -8838,14 +8839,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 256 |
 | Investissement |  | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 256 | Total des ressources Diminution du fonds de roulement | 256 |
+| Total |  | Total des ressources | 256 |
+| Augmentation du fonds de roulement | 256 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 233 -->
@@ -8929,15 +8931,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 116 877 | Capacité d'autofinancement |  |
 | Investissement | 39 940 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 9 518 | Augmentation des dettes financières | 3 156 |
-| Total Augmentation du fonds de roulement | 166 335 | Total des ressources | 3 156 |
-|  |  | Diminution du fonds de roulement | 163 179 |
+| Total | 166 335 | Total des ressources | 3 156 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 163 179 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -8982,15 +8984,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 245 | Capacité d'autofinancement |  |
 | Investissement | 2 412 | Financement de l'actif par l'Etat | 1 274 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 1 000 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 657 | Total des ressources | 2 274 |
-|  |  | Diminution du fonds de roulement | 382 |
+| Total | 2 657 | Total des ressources | 2 274 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 382 |
 <!-- /tableau -->
 
 <!-- p. 237 -->
@@ -9073,15 +9075,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 86 557 | Capacité d'autofinancement |  |
 | Investissement | 125 473 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 187 389 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 212 030 | Total des ressources | 187 389 |
-|  |  | Diminution du fonds de roulement | 24 641 |
+| Total | 212 030 | Total des ressources | 187 389 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 24 641 |
 <!-- /tableau -->
 
 <!-- tableau id=p239-t402 pages=239 -->
@@ -9173,15 +9175,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 956 | Capacité d'autofinancement |  |
 | Investissement | 680 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 402 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 636 | Total des ressources | 402 |
-|  |  | Diminution du fonds de roulement | 2 234 |
+| Total | 2 636 | Total des ressources | 402 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 234 |
 <!-- /tableau -->
 
 <!-- tableau id=p242-t402 pages=242 -->
@@ -9262,14 +9264,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 5 032 | Capacité d'autofinancement |  |
 | Investissement | 645 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 5 676 | Total des ressources Diminution du fonds de roulement | 5 676 |
+| Total | 5 676 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 5 676 |
 <!-- /tableau -->
 
 <!-- p. 245 -->
@@ -9361,14 +9364,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 208 852 | Capacité d'autofinancement |  |
 | Investissement | 33 880 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 242 732 | Total des ressources Diminution du fonds de roulement | 242 732 |
+| Total | 242 732 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 242 732 |
 <!-- /tableau -->
 
 <!-- tableau id=p247-t402 pages=247 -->
@@ -9448,15 +9452,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 914 | Capacité d'autofinancement |  |
 | Investissement | 313 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 44 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 228 | Total des ressources | 44 |
-|  |  | Diminution du fonds de roulement | 2 184 |
+| Total | 2 228 | Total des ressources | 44 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 184 |
 <!-- /tableau -->
 
 <!-- p. 250 -->
@@ -9540,15 +9544,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 2 307 |
 | Investissement | 18 248 | Financement de l'actif par l'Etat | 2 835 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 8 622 |
 |  |  | Autres ressources | 6 910 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 18 248 | Total des ressources Diminution du fonds de roulement | 20 674 |
-| Augmentation du fonds de roulement | 2 426 |  |  |
+| Total | 18 248 | Total des ressources | 20 674 |
+| Augmentation du fonds de roulement | 2 426 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p252-t402 pages=252 -->
@@ -9635,15 +9639,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 15 375 |
 | Investissement | 38 132 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 26 862 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 38 132 | Total des ressources Diminution du fonds de roulement | 42 237 |
-| Augmentation du fonds de roulement | 4 105 |  |  |
+| Total | 38 132 | Total des ressources | 42 237 |
+| Augmentation du fonds de roulement | 4 105 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -9695,15 +9699,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 3 038 | Capacité d'autofinancement |  |
 | Investissement | 3 625 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 50 |
 | Remboursement des dettes financières | 2 568 | Augmentation des dettes financières | 6 210 |
-| Total Augmentation du fonds de roulement | 9 231 | Total des ressources | 6 260 |
-|  |  | Diminution du fonds de roulement | 2 971 |
+| Total | 9 231 | Total des ressources | 6 260 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 971 |
 <!-- /tableau -->
 
 <!-- tableau id=p256-t402 pages=256 -->
@@ -9789,15 +9793,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 2 765 | Capacité d'autofinancement |  |
 | Investissement | 4 573 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 9 147 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 7 338 | Total des ressources Diminution du fonds de roulement | 9 147 |
-| Augmentation du fonds de roulement | 1 809 |  |  |
+| Total | 7 338 | Total des ressources | 9 147 |
+| Augmentation du fonds de roulement | 1 809 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 259 -->
@@ -9888,14 +9892,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 75 698 | Capacité d'autofinancement |  |
 | Investissement | 3 408 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 79 106 | Total des ressources Diminution du fonds de roulement | 79 106 |
+| Total | 79 106 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 79 106 |
 <!-- /tableau -->
 
 <!-- tableau id=p261-t402 pages=261 -->
@@ -9977,14 +9982,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 75 669 | Capacité d'autofinancement |  |
 | Investissement |  | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 75 669 | Total des ressources Diminution du fonds de roulement | 75 669 |
+| Total | 75 669 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 75 669 |
 <!-- /tableau -->
 
 <!-- p. 264 -->
@@ -10067,15 +10073,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 3 715 |
 | Investissement | 9 514 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 5 783 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 9 514 | Total des ressources | 9 498 |
-|  |  | Diminution du fonds de roulement | 16 |
+| Total | 9 514 | Total des ressources | 9 498 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 16 |
 <!-- /tableau -->
 
 <!-- tableau id=p266-t402 pages=266 -->
@@ -10157,15 +10163,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 6 186 | Capacité d'autofinancement |  |
 | Investissement | 8 567 | Financement de l'actif par l'Etat | 284 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 1 104 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 1 130 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 15 882 | Total des ressources | 1 388 |
-|  |  | Diminution du fonds de roulement | 14 494 |
+| Total | 15 882 | Total des ressources | 1 388 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 14 494 |
 <!-- /tableau -->
 
 <!-- p. 269 -->
@@ -10251,15 +10257,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 32 223 |
 | Investissement | 48 203 | Financement de l'actif par l'Etat | 16 000 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 48 203 | Total des ressources Diminution du fonds de roulement | 48 223 |
-| Augmentation du fonds de roulement | 20 |  |  |
+| Total | 48 203 | Total des ressources | 48 223 |
+| Augmentation du fonds de roulement | 20 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p271-t402 pages=271 -->
@@ -10344,15 +10350,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 51 327 |
 | Investissement | 51 308 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 51 308 | Total des ressources Diminution du fonds de roulement | 51 327 |
-| Augmentation du fonds de roulement | 19 |  |  |
+| Total | 51 308 | Total des ressources | 51 327 |
+| Augmentation du fonds de roulement | 19 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 274 -->
@@ -10445,15 +10451,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 578 | Capacité d'autofinancement |  |
 | Investissement | 444 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 444 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 022 | Total des ressources | 444 |
-|  |  | Diminution du fonds de roulement | 1 578 |
+| Total | 2 022 | Total des ressources | 444 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 578 |
 <!-- /tableau -->
 
 <!-- tableau id=p276-t416 pages=276 -->
@@ -10538,15 +10544,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 2 439 |
 | Investissement | 6 352 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 60 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 6 352 | Total des ressources | 2 499 |
-|  |  | Diminution du fonds de roulement | 3 853 |
+| Total | 6 352 | Total des ressources | 2 499 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 853 |
 <!-- /tableau -->
 
 <!-- p. 279 -->
@@ -10638,14 +10644,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 12 471 | Capacité d'autofinancement |  |
 | Investissement | 5 351 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 17 822 | Total des ressources Diminution du fonds de roulement | 17 822 |
+| Total | 17 822 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 17 822 |
 <!-- /tableau -->
 
 <!-- tableau id=p281-t402 pages=281 -->
@@ -10736,15 +10743,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 21 025 | Capacité d'autofinancement |  |
 | Investissement | 77 911 | Financement de l'actif par l'Etat | 58 853 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 1 830 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 98 936 | Total des ressources | 60 683 |
-|  |  | Diminution du fonds de roulement | 38 253 |
+| Total | 98 936 | Total des ressources | 60 683 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 38 253 |
 <!-- /tableau -->
 
 <!-- p. 284 -->
@@ -10836,15 +10843,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 49 |
 | Investissement | 30 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 30 | Total des ressources Diminution du fonds de roulement | 49 |
-| Augmentation du fonds de roulement | 19 |  |  |
+| Total | 30 | Total des ressources | 49 |
+| Augmentation du fonds de roulement | 19 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -10888,14 +10895,15 @@ Personnel Fonctionnement Intervention Investissement Total
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 310 | Capacité d'autofinancement |  |
 | Investissement | 9 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 319 | Total des ressources Diminution du fonds de roulement | 319 |
+| Total | 319 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 319 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -10946,15 +10954,15 @@ Personnel Fonctionnement Intervention Investissement Total
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 5 505 |
 | Investissement | 188 159 | Financement de l'actif par l'Etat | 53 608 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 32 197 |
 |  |  | Autres ressources | 1 713 |
 | Remboursement des dettes financières | 12 149 | Augmentation des dettes financières | 295 |
-| Total Augmentation du fonds de roulement | 200 308 | Total des ressources | 93 317 |
-|  |  | Diminution du fonds de roulement | 106 990 |
+| Total | 200 308 | Total des ressources | 93 317 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 106 990 |
 <!-- /tableau -->
 
 <!-- p. 290 -->
@@ -11058,15 +11066,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 3 080 | Capacité d'autofinancement |  |
 | Investissement | 64 667 | Financement de l'actif par l'Etat | 51 824 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 13 721 |
 |  |  | Autres ressources | 6 357 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 67 747 | Total des ressources Diminution du fonds de roulement | 71 902 |
-| Augmentation du fonds de roulement | 4 156 |  |  |
+| Total | 67 747 | Total des ressources | 71 902 |
+| Augmentation du fonds de roulement | 4 156 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 293 -->
@@ -11157,15 +11165,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 111 | Capacité d'autofinancement |  |
 | Investissement | 785 | Financement de l'actif par l'Etat | 767 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 896 | Total des ressources | 767 |
-|  |  | Diminution du fonds de roulement | 1 129 |
+| Total | 1 896 | Total des ressources | 767 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 129 |
 <!-- /tableau -->
 
 <!-- tableau id=p295-t402 pages=295 -->
@@ -11250,15 +11258,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 7 843 |
 | Investissement | 21 900 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 3 400 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 21 900 | Total des ressources | 11 243 |
-|  |  | Diminution du fonds de roulement | 10 657 |
+| Total | 21 900 | Total des ressources | 11 243 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 10 657 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -11310,15 +11318,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 5 737 |
 | Investissement | 11 084 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 74 930 | Augmentation des dettes financières | 71 480 |
-| Total Augmentation du fonds de roulement | 86 014 | Total des ressources | 77 217 |
-|  |  | Diminution du fonds de roulement | 8 797 |
+| Total | 86 014 | Total des ressources | 77 217 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 8 797 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -11365,14 +11373,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 571 | Capacité d'autofinancement |  |
 | Investissement | 1 482 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 3 053 | Total des ressources Diminution du fonds de roulement | 3 053 |
+| Total | 3 053 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 053 |
 <!-- /tableau -->
 
 <!-- p. 301 -->
@@ -11460,15 +11469,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 402 | Capacité d'autofinancement |  |
 | Investissement | 2 489 | Financement de l'actif par l'Etat | 925 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 891 | Total des ressources | 925 |
-|  |  | Diminution du fonds de roulement | 1 966 |
+| Total | 2 891 | Total des ressources | 925 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 966 |
 <!-- /tableau -->
 
 <!-- tableau id=p303-t402 pages=303 -->
@@ -11550,15 +11559,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 256 446 | Capacité d'autofinancement |  |
 | Investissement | 1 530 674 | Financement de l'actif par l'Etat | 1 364 633 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 166 042 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 787 120 | Total des ressources | 1 530 674 |
-|  |  | Diminution du fonds de roulement | 256 446 |
+| Total | 1 787 120 | Total des ressources | 1 530 674 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 256 446 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -11619,15 +11628,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 18 347 |
 | Investissement | 42 625 | Financement de l'actif par l'Etat | 2 116 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 13 076 |
 |  |  | Autres ressources | 286 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 42 625 | Total des ressources | 33 825 |
-|  |  | Diminution du fonds de roulement | 8 800 |
+| Total | 42 625 | Total des ressources | 33 825 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 8 800 |
 <!-- /tableau -->
 
 <!-- p. 308 -->
@@ -11717,14 +11726,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 18 814 | Capacité d'autofinancement |  |
 | Investissement | 11 580 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 30 394 | Total des ressources Diminution du fonds de roulement | 30 394 |
+| Total | 30 394 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 30 394 |
 <!-- /tableau -->
 
 <!-- tableau id=p310-t402 pages=310 -->
@@ -11810,14 +11820,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 891 | Capacité d'autofinancement |  |
 | Investissement | 418 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 309 | Total des ressources Diminution du fonds de roulement | 1 309 |
+| Total | 1 309 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 309 |
 <!-- /tableau -->
 
 <!-- p. 313 -->
@@ -11901,15 +11912,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 10 350 |
 | Investissement | 471 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 3 021 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 471 | Total des ressources Diminution du fonds de roulement | 13 371 |
-| Augmentation du fonds de roulement | 12 900 |  |  |
+| Total | 471 | Total des ressources | 13 371 |
+| Augmentation du fonds de roulement | 12 900 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p315-t402 pages=315 -->
@@ -11993,15 +12004,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 692 | Capacité d'autofinancement |  |
 | Investissement | 23 264 | Financement de l'actif par l'Etat | 6 651 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 150 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 23 955 | Total des ressources | 6 801 |
-|  |  | Diminution du fonds de roulement | 17 154 |
+| Total | 23 955 | Total des ressources | 6 801 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 17 154 |
 <!-- /tableau -->
 
 <!-- p. 318 -->
@@ -12084,14 +12095,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 485 |
 | Investissement |  | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 485 | Total des ressources Diminution du fonds de roulement | 485 |
+| Total |  | Total des ressources | 485 |
+| Augmentation du fonds de roulement | 485 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -12136,15 +12148,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 510 | Capacité d'autofinancement |  |
 | Investissement | 10 944 | Financement de l'actif par l'Etat | 900 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 2 612 |
 |  |  | Autres ressources | 1 400 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 12 454 | Total des ressources | 4 912 |
-|  |  | Diminution du fonds de roulement | 7 542 |
+| Total | 12 454 | Total des ressources | 4 912 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 7 542 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -12196,15 +12208,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 2 475 |
 | Investissement | 54 552 | Financement de l'actif par l'Etat | 27 613 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 1 493 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 3 085 | Augmentation des dettes financières | 8 |
-| Total Augmentation du fonds de roulement | 57 637 | Total des ressources | 31 589 |
-|  |  | Diminution du fonds de roulement | 26 049 |
+| Total | 57 637 | Total des ressources | 31 589 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 26 049 |
 <!-- /tableau -->
 
 <!-- tableau id=p323-t402 pages=323 -->
@@ -12289,15 +12301,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 181 | Capacité d'autofinancement |  |
 | Investissement | 1 657 | Financement de l'actif par l'Etat | 1 086 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 11 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 838 | Total des ressources | 1 097 |
-|  |  | Diminution du fonds de roulement | 741 |
+| Total | 1 838 | Total des ressources | 1 097 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 741 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -12342,15 +12354,15 @@ Personnel Fonctionnement Intervention Investissement Total
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 8 147 | Capacité d'autofinancement |  |
 | Investissement | 101 822 | Financement de l'actif par l'Etat | 33 859 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 5 500 |
 |  |  | Autres ressources | 15 318 |
 | Remboursement des dettes financières | 557 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 110 527 | Total des ressources | 54 678 |
-|  |  | Diminution du fonds de roulement | 55 849 |
+| Total | 110 527 | Total des ressources | 54 678 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 55 849 |
 <!-- /tableau -->
 
 <!-- tableau id=p327-t402 pages=327 -->
@@ -12436,15 +12448,15 @@ Personnel Fonctionnement Intervention Investissement Total
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 2 488 | Capacité d'autofinancement |  |
 | Investissement | 2 953 | Financement de l'actif par l'Etat | 2 221 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 2 | Augmentation des dettes financières | 40 |
-| Total Augmentation du fonds de roulement | 5 442 | Total des ressources | 2 261 |
-|  |  | Diminution du fonds de roulement | 3 182 |
+| Total | 5 442 | Total des ressources | 2 261 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 182 |
 <!-- /tableau -->
 
 <!-- p. 330 -->
@@ -12532,15 +12544,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 537 | Capacité d'autofinancement |  |
 | Investissement | 1 881 | Financement de l'actif par l'Etat | 284 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 3 418 | Total des ressources | 284 |
-|  |  | Diminution du fonds de roulement | 3 134 |
+| Total | 3 418 | Total des ressources | 284 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 134 |
 <!-- /tableau -->
 
 <!-- tableau id=p332-t402 pages=332 -->
@@ -12624,15 +12636,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 41 329 |
 | Investissement | 83 756 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 58 360 |
 | Remboursement des dettes financières | 1 490 | Augmentation des dettes financières |  |
-| Total | 85 246 | Total des ressources Diminution du fonds de roulement | 99 689 |
-| Augmentation du fonds de roulement | 14 443 |  |  |
+| Total | 85 246 | Total des ressources | 99 689 |
+| Augmentation du fonds de roulement | 14 443 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 335 -->
@@ -12723,15 +12735,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 387 | Capacité d'autofinancement |  |
 | Investissement | 965 | Financement de l'actif par l'Etat | 500 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 352 | Total des ressources | 500 |
-|  |  | Diminution du fonds de roulement | 852 |
+| Total | 1 352 | Total des ressources | 500 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 852 |
 <!-- /tableau -->
 
 <!-- tableau id=p337-t402 pages=337 -->
@@ -12817,15 +12829,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 2 286 |
 | Investissement | 11 349 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 619 |
 |  |  | Autres ressources | 20 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 11 349 | Total des ressources | 2 925 |
-|  |  | Diminution du fonds de roulement | 8 424 |
+| Total | 11 349 | Total des ressources | 2 925 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 8 424 |
 <!-- /tableau -->
 
 <!-- p. 340 -->
@@ -12912,15 +12924,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 249 888 |
 | Investissement | 226 472 | Financement de l'actif par l'Etat | 89 649 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 33 595 |
 |  |  | Autres ressources | 0 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 226 472 | Total des ressources Diminution du fonds de roulement | 373 132 |
-| Augmentation du fonds de roulement | 146 660 |  |  |
+| Total | 226 472 | Total des ressources | 373 132 |
+| Augmentation du fonds de roulement | 146 660 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p342-t402 pages=342 -->
@@ -13006,15 +13018,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 5 532 | Capacité d'autofinancement |  |
 | Investissement | 78 | Financement de l'actif par l'Etat | 78 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 1 700 |
 | Remboursement des dettes financières | 1 900 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 7 509 | Total des ressources | 1 778 |
-|  |  | Diminution du fonds de roulement | 5 732 |
+| Total | 7 509 | Total des ressources | 1 778 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 5 732 |
 <!-- /tableau -->
 
 <!-- p. 345 -->
@@ -13102,15 +13114,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 5 721 | Capacité d'autofinancement |  |
 | Investissement | 825 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | -8 000 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 6 546 | Total des ressources | -8 000 |
-|  |  | Diminution du fonds de roulement | 14 546 |
+| Total | 6 546 | Total des ressources | -8 000 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 14 546 |
 <!-- /tableau -->
 
 <!-- tableau id=p347-t402 pages=347 -->
@@ -13198,15 +13210,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 659 | Capacité d'autofinancement |  |
 | Investissement | 1 970 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 177 |
 | Remboursement des dettes financières | 22 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 650 | Total des ressources | 177 |
-|  |  | Diminution du fonds de roulement | 2 473 |
+| Total | 2 650 | Total des ressources | 177 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 473 |
 <!-- /tableau -->
 
 <!-- p. 350 -->
@@ -13295,15 +13307,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 13 324 | Capacité d'autofinancement |  |
 | Investissement | 301 675 | Financement de l'actif par l'Etat | 41 684 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 34 223 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 314 999 | Total des ressources | 75 908 |
-|  |  | Diminution du fonds de roulement | 239 091 |
+| Total | 314 999 | Total des ressources | 75 908 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 239 091 |
 <!-- /tableau -->
 
 <!-- tableau id=p352-t402 pages=352 -->
@@ -13390,15 +13402,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 988 | Capacité d'autofinancement |  |
 | Investissement | 3 083 | Financement de l'actif par l'Etat | 149 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 4 071 | Total des ressources | 149 |
-|  |  | Diminution du fonds de roulement | 3 922 |
+| Total | 4 071 | Total des ressources | 149 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 922 |
 <!-- /tableau -->
 
 <!-- p. 355 -->
@@ -13486,15 +13498,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 320 | Capacité d'autofinancement |  |
 | Investissement | 4 271 | Financement de l'actif par l'Etat | 806 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 10 |
 | Remboursement des dettes financières | 12 | Augmentation des dettes financières | 20 |
-| Total Augmentation du fonds de roulement | 4 603 | Total des ressources | 836 |
-|  |  | Diminution du fonds de roulement | 3 767 |
+| Total | 4 603 | Total des ressources | 836 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 767 |
 <!-- /tableau -->
 
 <!-- tableau id=p357-t402 pages=357 -->
@@ -13579,15 +13591,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 2 408 | Capacité d'autofinancement |  |
 | Investissement | 4 371 | Financement de l'actif par l'Etat | 2 797 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 6 779 | Total des ressources | 2 797 |
-|  |  | Diminution du fonds de roulement | 3 981 |
+| Total | 6 779 | Total des ressources | 2 797 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 981 |
 <!-- /tableau -->
 
 <!-- p. 360 -->
@@ -13675,15 +13687,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 496 | Capacité d'autofinancement |  |
 | Investissement | 19 302 | Financement de l'actif par l'Etat | 7 367 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 1 496 |
 |  |  | Autres ressources | 60 |
 | Remboursement des dettes financières | 86 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 19 884 | Total des ressources | 8 923 |
-|  |  | Diminution du fonds de roulement | 10 961 |
+| Total | 19 884 | Total des ressources | 8 923 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 10 961 |
 <!-- /tableau -->
 
 <!-- tableau id=p362-t402 pages=362 -->
@@ -13769,15 +13781,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 4 060 | Capacité d'autofinancement |  |
 | Investissement | 23 170 | Financement de l'actif par l'Etat | 13 106 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 3 439 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 11 949 | Augmentation des dettes financières | 10 |
-| Total Augmentation du fonds de roulement | 39 179 | Total des ressources | 16 555 |
-|  |  | Diminution du fonds de roulement | 22 624 |
+| Total | 39 179 | Total des ressources | 16 555 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 22 624 |
 <!-- /tableau -->
 
 <!-- p. 365 -->
@@ -13874,15 +13886,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 141 | Capacité d'autofinancement |  |
 | Investissement | 2 500 | Financement de l'actif par l'Etat | 2 347 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 500 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 2 641 | Total des ressources Diminution du fonds de roulement | 2 847 |
-| Augmentation du fonds de roulement | 205 |  |  |
+| Total | 2 641 | Total des ressources | 2 847 |
+| Augmentation du fonds de roulement | 205 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 368 -->
@@ -13971,15 +13983,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 30 | Capacité d'autofinancement |  |
 | Investissement | 1 447 | Financement de l'actif par l'Etat | 232 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 475 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 477 | Total des ressources | 707 |
-|  |  | Diminution du fonds de roulement | 770 |
+| Total | 1 477 | Total des ressources | 707 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 770 |
 <!-- /tableau -->
 
 <!-- tableau id=p370-t402 pages=370 -->
@@ -14067,15 +14079,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 258 |
 | Investissement | 9 104 | Financement de l'actif par l'Etat | 4 579 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 280 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 9 104 | Total des ressources | 5 117 |
-|  |  | Diminution du fonds de roulement | 3 986 |
+| Total | 9 104 | Total des ressources | 5 117 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 986 |
 <!-- /tableau -->
 
 <!-- p. 373 -->
@@ -14163,15 +14175,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 629 | Capacité d'autofinancement |  |
 | Investissement | 26 023 | Financement de l'actif par l'Etat | 4 549 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 1 570 |
 |  |  | Autres ressources | 52 |
 | Remboursement des dettes financières | 1 | Augmentation des dettes financières | 2 |
-| Total Augmentation du fonds de roulement | 27 652 | Total des ressources | 6 173 |
-|  |  | Diminution du fonds de roulement | 21 479 |
+| Total | 27 652 | Total des ressources | 6 173 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 21 479 |
 <!-- /tableau -->
 
 <!-- tableau id=p375-t402 pages=375 -->
@@ -14256,15 +14268,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 2 113 | Capacité d'autofinancement |  |
 | Investissement | 4 141 | Financement de l'actif par l'Etat | 3 615 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 26 | Augmentation des dettes financières | 26 |
-| Total Augmentation du fonds de roulement | 6 280 | Total des ressources | 3 641 |
-|  |  | Diminution du fonds de roulement | 2 640 |
+| Total | 6 280 | Total des ressources | 3 641 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 640 |
 <!-- /tableau -->
 
 <!-- p. 378 -->
@@ -14355,15 +14367,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 13 341 |
 | Investissement | 61 548 | Financement de l'actif par l'Etat | 24 457 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 4 330 |
 |  |  | Autres ressources | 26 |
 | Remboursement des dettes financières | 2 019 | Augmentation des dettes financières | 422 |
-| Total Augmentation du fonds de roulement | 63 567 | Total des ressources | 42 576 |
-|  |  | Diminution du fonds de roulement | 20 991 |
+| Total | 63 567 | Total des ressources | 42 576 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 20 991 |
 <!-- /tableau -->
 
 <!-- tableau id=p380-t402 pages=380 -->
@@ -14451,15 +14463,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 6 231 | Capacité d'autofinancement |  |
 | Investissement | 192 143 | Financement de l'actif par l'Etat | 34 732 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 56 661 |
 |  |  | Autres ressources | 7 697 |
 | Remboursement des dettes financières | 5 236 | Augmentation des dettes financières | 240 |
-| Total Augmentation du fonds de roulement | 203 610 | Total des ressources | 99 330 |
-|  |  | Diminution du fonds de roulement | 104 280 |
+| Total | 203 610 | Total des ressources | 99 330 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 104 280 |
 <!-- /tableau -->
 
 <!-- p. 383 -->
@@ -14564,15 +14576,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 860 |
 | Investissement | 5 388 | Financement de l'actif par l'Etat | 773 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 455 |
 |  |  | Autres ressources | 25 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 5 388 | Total des ressources | 2 113 |
-|  |  | Diminution du fonds de roulement | 3 275 |
+| Total | 5 388 | Total des ressources | 2 113 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 275 |
 <!-- /tableau -->
 
 <!-- p. 386 -->
@@ -14657,15 +14669,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 830 |
 | Investissement | 3 951 | Financement de l'actif par l'Etat | 3 345 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 3 951 | Total des ressources Diminution du fonds de roulement | 4 175 |
-| Augmentation du fonds de roulement | 224 |  |  |
+| Total | 3 951 | Total des ressources | 4 175 |
+| Augmentation du fonds de roulement | 224 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p388-t402 pages=388 -->
@@ -14752,15 +14764,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 3 619 |
 | Investissement | 14 552 | Financement de l'actif par l'Etat | 11 061 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 372 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 14 552 | Total des ressources Diminution du fonds de roulement | 15 052 |
-| Augmentation du fonds de roulement | 500 |  |  |
+| Total | 14 552 | Total des ressources | 15 052 |
+| Augmentation du fonds de roulement | 500 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 391 -->
@@ -14851,15 +14863,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 101 | Capacité d'autofinancement |  |
 | Investissement | 1 610 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 7 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 711 | Total des ressources | 7 |
-|  |  | Diminution du fonds de roulement | 2 704 |
+| Total | 2 711 | Total des ressources | 7 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 704 |
 <!-- /tableau -->
 
 <!-- tableau id=p393-t402 pages=393 -->
@@ -14943,15 +14955,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 527 | Capacité d'autofinancement |  |
 | Investissement | 2 886 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 5 | Augmentation des dettes financières | 5 |
-| Total Augmentation du fonds de roulement | 4 417 | Total des ressources | 5 |
-|  |  | Diminution du fonds de roulement | 4 412 |
+| Total | 4 417 | Total des ressources | 5 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 4 412 |
 <!-- /tableau -->
 
 <!-- p. 396 -->
@@ -15040,15 +15052,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 295 | Capacité d'autofinancement |  |
 | Investissement | 1 403 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 20 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 698 | Total des ressources | 20 |
-|  |  | Diminution du fonds de roulement | 1 678 |
+| Total | 1 698 | Total des ressources | 20 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 678 |
 <!-- /tableau -->
 
 <!-- tableau id=p398-t402 pages=398 -->
@@ -15133,15 +15145,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 762 | Capacité d'autofinancement |  |
 | Investissement | 2 555 | Financement de l'actif par l'Etat | 1 671 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 75 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 3 392 | Total des ressources | 1 671 |
-|  |  | Diminution du fonds de roulement | 1 721 |
+| Total | 3 392 | Total des ressources | 1 671 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 721 |
 <!-- /tableau -->
 
 <!-- p. 401 -->
@@ -15232,15 +15244,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 733 |
 | Investissement | 3 407 | Financement de l'actif par l'Etat | 490 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 44 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 3 407 | Total des ressources | 1 267 |
-|  |  | Diminution du fonds de roulement | 2 139 |
+| Total | 3 407 | Total des ressources | 1 267 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 139 |
 <!-- /tableau -->
 
 <!-- tableau id=p403-t402 pages=403 -->
@@ -15325,15 +15337,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 932 | Capacité d'autofinancement |  |
 | Investissement | 5 377 | Financement de l'actif par l'Etat | 2 273 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 600 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 6 309 | Total des ressources | 2 873 |
-|  |  | Diminution du fonds de roulement | 3 436 |
+| Total | 6 309 | Total des ressources | 2 873 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 436 |
 <!-- /tableau -->
 
 <!-- p. 406 -->
@@ -15421,15 +15433,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 312 | Capacité d'autofinancement |  |
 | Investissement | 427 | Financement de l'actif par l'Etat | 280 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 738 | Total des ressources | 280 |
-|  |  | Diminution du fonds de roulement | 458 |
+| Total | 738 | Total des ressources | 280 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 458 |
 <!-- /tableau -->
 
 <!-- tableau id=p408-t402 pages=408 -->
@@ -15506,16 +15518,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget | Ressources | Budget |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
-|  | Initial |  | Initial |
-|  | 2026 |  | 2026 |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
 | Investissement |  | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Total |  | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -15560,14 +15571,15 @@ Personnel Fonctionnement Intervention Investissement Total
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 2 177 | Capacité d'autofinancement |  |
 | Investissement | 4 590 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 6 767 | Total des ressources Diminution du fonds de roulement | 6 767 |
+| Total | 6 767 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 6 767 |
 <!-- /tableau -->
 
 <!-- tableau id=p412-t402 pages=412 -->
@@ -15654,15 +15666,15 @@ Personnel Fonctionnement Intervention Investissement Total
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 454 | Capacité d'autofinancement |  |
 | Investissement | 1 459 | Financement de l'actif par l'Etat | 550 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 913 | Total des ressources | 550 |
-|  |  | Diminution du fonds de roulement | 1 363 |
+| Total | 1 913 | Total des ressources | 550 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 363 |
 <!-- /tableau -->
 
 <!-- p. 415 -->
@@ -15748,15 +15760,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 1 822 |
 | Investissement | 5 214 | Financement de l'actif par l'Etat | 2 835 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 5 214 | Total des ressources | 4 657 |
-|  |  | Diminution du fonds de roulement | 557 |
+| Total | 5 214 | Total des ressources | 4 657 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 557 |
 <!-- /tableau -->
 
 <!-- tableau id=p417-t402 pages=417 -->
@@ -15842,15 +15854,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 1 573 |
 | Investissement | 13 935 | Financement de l'actif par l'Etat | 8 767 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 2 953 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 550 | Augmentation des dettes financières | 550 |
-| Total Augmentation du fonds de roulement | 14 485 | Total des ressources | 13 843 |
-|  |  | Diminution du fonds de roulement | 642 |
+| Total | 14 485 | Total des ressources | 13 843 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 642 |
 <!-- /tableau -->
 
 <!-- p. 420 -->
@@ -15942,15 +15954,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 2 526 |
 | Investissement | 7 985 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 2 295 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 83 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 8 068 | Total des ressources | 4 821 |
-|  |  | Diminution du fonds de roulement | 3 247 |
+| Total | 8 068 | Total des ressources | 4 821 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 247 |
 <!-- /tableau -->
 
 <!-- tableau id=p422-t402 pages=422 -->
@@ -16039,15 +16051,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 917 | Capacité d'autofinancement |  |
 | Investissement | 6 880 | Financement de l'actif par l'Etat | 3 370 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 13 262 |
 |  |  | Autres ressources | 9 133 |
 | Remboursement des dettes financières | 17 217 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 26 014 | Total des ressources | 25 765 |
-|  |  | Diminution du fonds de roulement | 249 |
+| Total | 26 014 | Total des ressources | 25 765 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 249 |
 <!-- /tableau -->
 
 <!-- p. 425 -->
@@ -16136,15 +16148,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 4 304 |
 | Investissement | 16 838 | Financement de l'actif par l'Etat | 5 395 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 16 838 | Total des ressources | 9 699 |
-|  |  | Diminution du fonds de roulement | 7 139 |
+| Total | 16 838 | Total des ressources | 9 699 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 7 139 |
 <!-- /tableau -->
 
 <!-- tableau id=p427-t402 pages=427 -->
@@ -16229,15 +16241,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 1 821 |
 | Investissement | 6 902 | Financement de l'actif par l'Etat | 1 017 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 948 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 6 902 | Total des ressources | 3 786 |
-|  |  | Diminution du fonds de roulement | 3 115 |
+| Total | 6 902 | Total des ressources | 3 786 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 115 |
 <!-- /tableau -->
 
 <!-- p. 430 -->
@@ -16328,15 +16340,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 280 | Capacité d'autofinancement |  |
 | Investissement | 1 941 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 50 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 691 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 3 912 | Total des ressources | 50 |
-|  |  | Diminution du fonds de roulement | 3 862 |
+| Total | 3 912 | Total des ressources | 50 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 862 |
 <!-- /tableau -->
 
 <!-- tableau id=p432-t402 pages=432 -->
@@ -16421,15 +16433,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 021 | Capacité d'autofinancement |  |
 | Investissement | 3 452 | Financement de l'actif par l'Etat | 3 614 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 4 473 | Total des ressources | 3 614 |
-|  |  | Diminution du fonds de roulement | 860 |
+| Total | 4 473 | Total des ressources | 3 614 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 860 |
 <!-- /tableau -->
 
 <!-- p. 435 -->
@@ -16519,15 +16531,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 491 | Capacité d'autofinancement |  |
 | Investissement | 9 142 | Financement de l'actif par l'Etat | 6 550 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 143 |
 |  |  | Autres ressources | 400 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 9 633 | Total des ressources | 7 093 |
-|  |  | Diminution du fonds de roulement | 2 540 |
+| Total | 9 633 | Total des ressources | 7 093 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 540 |
 <!-- /tableau -->
 
 <!-- tableau id=p437-t402 pages=437 -->
@@ -16612,15 +16624,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 388 | Capacité d'autofinancement |  |
 | Investissement | 63 309 | Financement de l'actif par l'Etat | 31 719 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 19 032 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 63 697 | Total des ressources | 50 751 |
-|  |  | Diminution du fonds de roulement | 12 946 |
+| Total | 63 697 | Total des ressources | 50 751 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 12 946 |
 <!-- /tableau -->
 
 <!-- p. 440 -->
@@ -16705,14 +16717,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 73 | Capacité d'autofinancement |  |
 | Investissement | 846 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 918 | Total des ressources Diminution du fonds de roulement | 918 |
+| Total | 918 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 918 |
 <!-- /tableau -->
 
 <!-- tableau id=p442-t402 pages=442 -->
@@ -16797,15 +16810,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 20 123 |
 | Investissement | 74 344 | Financement de l'actif par l'Etat | 8 197 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 1 700 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 74 344 | Total des ressources | 30 020 |
-|  |  | Diminution du fonds de roulement | 44 324 |
+| Total | 74 344 | Total des ressources | 30 020 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 44 324 |
 <!-- /tableau -->
 
 <!-- p. 445 -->
@@ -16895,15 +16908,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 131 | Capacité d'autofinancement |  |
 | Investissement | 11 127 | Financement de l'actif par l'Etat | 7 616 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 650 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 11 258 | Total des ressources | 8 266 |
-|  |  | Diminution du fonds de roulement | 2 992 |
+| Total | 11 258 | Total des ressources | 8 266 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 992 |
 <!-- /tableau -->
 
 <!-- tableau id=p447-t402 pages=447 -->
@@ -16992,14 +17005,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 387 | Capacité d'autofinancement |  |
 | Investissement | 118 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 505 | Total des ressources Diminution du fonds de roulement | 505 |
+| Total | 505 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 505 |
 <!-- /tableau -->
 
 <!-- p. 450 -->
@@ -17086,15 +17100,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 3 907 |
 | Investissement | 6 350 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 6 350 | Total des ressources | 3 907 |
-|  |  | Diminution du fonds de roulement | 2 443 |
+| Total | 6 350 | Total des ressources | 3 907 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 443 |
 <!-- /tableau -->
 
 <!-- tableau id=p452-t402 pages=452 -->
@@ -17174,14 +17188,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 77 567 | Capacité d'autofinancement |  |
 | Investissement |  | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 77 567 | Total des ressources Diminution du fonds de roulement | 77 567 |
+| Total | 77 567 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 77 567 |
 <!-- /tableau -->
 
 <!-- p. 455 -->
@@ -17267,15 +17282,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 644 424 |
 | Investissement | 2 630 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 2 630 | Total des ressources Diminution du fonds de roulement | 644 424 |
-| Augmentation du fonds de roulement | 641 794 |  |  |
+| Total | 2 630 | Total des ressources | 644 424 |
+| Augmentation du fonds de roulement | 641 794 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -17317,15 +17332,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 170 000 |
 | Investissement | 308 956 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 308 956 | Total des ressources | 170 000 |
-|  |  | Diminution du fonds de roulement | 138 956 |
+| Total | 308 956 | Total des ressources | 170 000 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 138 956 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -17369,15 +17384,15 @@ Personnel Fonctionnement Intervention Investissement Total
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 76 602 | Capacité d'autofinancement |  |
 | Investissement | 13 304 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 8 100 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 89 906 | Total des ressources | 8 100 |
-|  |  | Diminution du fonds de roulement | 81 806 |
+| Total | 89 906 | Total des ressources | 8 100 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 81 806 |
 <!-- /tableau -->
 
 <!-- tableau id=p460-t402 pages=460 -->
@@ -17481,14 +17496,15 @@ Personnel Fonctionnement Intervention Investissement Total
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 5 750 | Capacité d'autofinancement |  |
 | Investissement | 2 255 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 8 005 | Total des ressources Diminution du fonds de roulement | 8 005 |
+| Total | 8 005 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 8 005 |
 <!-- /tableau -->
 
 <!-- tableau id=p463-t402 pages=463 -->
@@ -17571,15 +17587,15 @@ Personnel Fonctionnement Intervention Investissement Total
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 303 | Capacité d'autofinancement |  |
 | Investissement | 2 689 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 2 542 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 992 | Total des ressources | 2 542 |
-|  |  | Diminution du fonds de roulement | 450 |
+| Total | 2 992 | Total des ressources | 2 542 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 450 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -17631,15 +17647,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 52 |
 | Investissement | 66 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 66 | Total des ressources | 52 |
-|  |  | Diminution du fonds de roulement | 14 |
+| Total | 66 | Total des ressources | 52 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 14 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -17684,14 +17700,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 6 454 | Capacité d'autofinancement |  |
 | Investissement | 465 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 6 919 | Total des ressources Diminution du fonds de roulement | 6 919 |
+| Total | 6 919 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 6 919 |
 <!-- /tableau -->
 
 <!-- p. 469 -->
@@ -17777,14 +17794,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 12 |
 | Investissement |  | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 12 | Total des ressources Diminution du fonds de roulement | 12 |
+| Total |  | Total des ressources | 12 |
+| Augmentation du fonds de roulement | 12 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -17828,15 +17846,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 1 875 |
 | Investissement | 3 467 | Financement de l'actif par l'Etat | 2 349 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 3 467 | Total des ressources Diminution du fonds de roulement | 4 224 |
-| Augmentation du fonds de roulement | 757 |  |  |
+| Total | 3 467 | Total des ressources | 4 224 |
+| Augmentation du fonds de roulement | 757 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -17885,15 +17903,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 85 | Capacité d'autofinancement |  |
 | Investissement | 7 684 | Financement de l'actif par l'Etat | 2 569 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 90 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 7 769 | Total des ressources | 2 659 |
-|  |  | Diminution du fonds de roulement | 5 110 |
+| Total | 7 769 | Total des ressources | 2 659 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 5 110 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -17941,14 +17959,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 2 540 | Capacité d'autofinancement |  |
 | Investissement | 1 427 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 3 967 | Total des ressources Diminution du fonds de roulement | 3 967 |
+| Total | 3 967 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 967 |
 <!-- /tableau -->
 
 <!-- p. 476 -->
@@ -18037,15 +18056,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 13 908 |
 | Investissement | 47 708 | Financement de l'actif par l'Etat | 4 909 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 3 692 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 270 | Augmentation des dettes financières | 50 |
-| Total Augmentation du fonds de roulement | 47 978 | Total des ressources | 22 558 |
-|  |  | Diminution du fonds de roulement | 25 419 |
+| Total | 47 978 | Total des ressources | 22 558 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 25 419 |
 <!-- /tableau -->
 
 <!-- tableau id=p478-t402 pages=478 -->
@@ -18130,15 +18149,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 78 |
 | Investissement | 9 666 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 115 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 9 666 | Total des ressources | 193 |
-|  |  | Diminution du fonds de roulement | 9 474 |
+| Total | 9 666 | Total des ressources | 193 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 9 474 |
 <!-- /tableau -->
 
 <!-- p. 481 -->
@@ -18241,15 +18260,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 8 000 |
 | Investissement | 24 805 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 3 190 |
 |  |  | Autres ressources | 12 397 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 24 805 | Total des ressources | 23 587 |
-|  |  | Diminution du fonds de roulement | 1 218 |
+| Total | 24 805 | Total des ressources | 23 587 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 218 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -18304,15 +18323,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 7 711 |
 | Investissement | 53 475 | Financement de l'actif par l'Etat | 1 422 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 14 546 |
 |  |  | Autres ressources | 526 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 53 475 | Total des ressources | 24 204 |
-|  |  | Diminution du fonds de roulement | 29 272 |
+| Total | 53 475 | Total des ressources | 24 204 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 29 272 |
 <!-- /tableau -->
 
 <!-- tableau id=p485-t402 pages=485 -->
@@ -18397,15 +18416,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 7 086 |
 | Investissement | 23 729 | Financement de l'actif par l'Etat | 3 565 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 5 327 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 23 729 | Total des ressources | 15 978 |
-|  |  | Diminution du fonds de roulement | 7 751 |
+| Total | 23 729 | Total des ressources | 15 978 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 7 751 |
 <!-- /tableau -->
 
 <!-- p. 488 -->
@@ -18494,15 +18513,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 458 |
 | Investissement | 391 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 391 | Total des ressources Diminution du fonds de roulement | 458 |
-| Augmentation du fonds de roulement | 67 |  |  |
+| Total | 391 | Total des ressources | 458 |
+| Augmentation du fonds de roulement | 67 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p490-t402 pages=490 -->
@@ -18584,14 +18603,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 728 | Capacité d'autofinancement |  |
 | Investissement | 600 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 328 | Total des ressources Diminution du fonds de roulement | 2 328 |
+| Total | 2 328 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 328 |
 <!-- /tableau -->
 
 <!-- p. 493 -->
@@ -18684,14 +18704,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 12 031 | Capacité d'autofinancement |  |
 | Investissement | 638 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 12 669 | Total des ressources Diminution du fonds de roulement | 12 669 |
+| Total | 12 669 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 12 669 |
 <!-- /tableau -->
 
 <!-- tableau id=p495-t402 pages=495 -->
@@ -18778,15 +18799,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 143 | Capacité d'autofinancement |  |
 | Investissement | 2 209 | Financement de l'actif par l'Etat | 1 400 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 352 | Total des ressources | 1 400 |
-|  |  | Diminution du fonds de roulement | 952 |
+| Total | 2 352 | Total des ressources | 1 400 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 952 |
 <!-- /tableau -->
 
 <!-- p. 498 -->
@@ -18871,15 +18892,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 447 |
 | Investissement | 13 301 | Financement de l'actif par l'Etat | 600 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 13 301 | Total des ressources | 1 047 |
-|  |  | Diminution du fonds de roulement | 12 254 |
+| Total | 13 301 | Total des ressources | 1 047 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 12 254 |
 <!-- /tableau -->
 
 <!-- tableau id=p500-t402 pages=500 -->
@@ -18965,15 +18986,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 323 | Capacité d'autofinancement |  |
 | Investissement | 329 | Financement de l'actif par l'Etat | 5 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 652 | Total des ressources | 5 |
-|  |  | Diminution du fonds de roulement | 647 |
+| Total | 652 | Total des ressources | 5 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 647 |
 <!-- /tableau -->
 
 <!-- p. 503 -->
@@ -19061,15 +19082,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 73 | Capacité d'autofinancement |  |
 | Investissement | 11 726 | Financement de l'actif par l'Etat | 8 396 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 1 000 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 11 799 | Total des ressources | 9 396 |
-|  |  | Diminution du fonds de roulement | 2 403 |
+| Total | 11 799 | Total des ressources | 9 396 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 403 |
 <!-- /tableau -->
 
 <!-- tableau id=p505-t402 pages=505 -->
@@ -19154,15 +19175,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 494 | Capacité d'autofinancement |  |
 | Investissement | 364 | Financement de l'actif par l'Etat | 93 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 858 | Total des ressources | 93 |
-|  |  | Diminution du fonds de roulement | 765 |
+| Total | 858 | Total des ressources | 93 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 765 |
 <!-- /tableau -->
 
 <!-- p. 508 -->
@@ -19247,14 +19268,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 13 600 | Capacité d'autofinancement |  |
 | Investissement | 7 930 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 21 530 | Total des ressources Diminution du fonds de roulement | 21 530 |
+| Total | 21 530 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 21 530 |
 <!-- /tableau -->
 
 <!-- tableau id=p510-t402 pages=510 -->
@@ -19336,15 +19358,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 2 923 |
 | Investissement | 70 000 | Financement de l'actif par l'Etat | 19 000 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 18 000 |
 |  |  | Autres ressources | 1 000 |
 | Remboursement des dettes financières | 25 | Augmentation des dettes financières | 100 |
-| Total Augmentation du fonds de roulement | 70 025 | Total des ressources | 41 023 |
-|  |  | Diminution du fonds de roulement | 29 002 |
+| Total | 70 025 | Total des ressources | 41 023 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 29 002 |
 <!-- /tableau -->
 
 <!-- p. 513 -->
@@ -19433,15 +19455,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 16 999 | Capacité d'autofinancement |  |
 | Investissement | 4 541 | Financement de l'actif par l'Etat | 1 378 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 21 540 | Total des ressources | 1 378 |
-|  |  | Diminution du fonds de roulement | 20 162 |
+| Total | 21 540 | Total des ressources | 1 378 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 20 162 |
 <!-- /tableau -->
 
 <!-- tableau id=p515-t402 pages=515 -->
@@ -19523,15 +19545,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 27 537 | Capacité d'autofinancement |  |
 | Investissement | 11 955 | Financement de l'actif par l'Etat | 194 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 1 231 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 39 493 | Total des ressources | 1 425 |
-|  |  | Diminution du fonds de roulement | 38 067 |
+| Total | 39 493 | Total des ressources | 1 425 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 38 067 |
 <!-- /tableau -->
 
 <!-- p. 518 -->
@@ -19621,15 +19643,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 810 |
 | Investissement | 600 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 600 | Total des ressources Diminution du fonds de roulement | 810 |
-| Augmentation du fonds de roulement | 210 |  |  |
+| Total | 600 | Total des ressources | 810 |
+| Augmentation du fonds de roulement | 210 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p520-t402 pages=520 -->
@@ -19720,15 +19742,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 718 | Capacité d'autofinancement |  |
 | Investissement | 42 000 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 9 700 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 42 718 | Total des ressources | 9 700 |
-|  |  | Diminution du fonds de roulement | 33 018 |
+| Total | 42 718 | Total des ressources | 9 700 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 33 018 |
 <!-- /tableau -->
 
 <!-- p. 523 -->
@@ -19816,14 +19838,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 169 | Capacité d'autofinancement |  |
 | Investissement | 1 500 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 669 | Total des ressources Diminution du fonds de roulement | 2 669 |
+| Total | 2 669 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 669 |
 <!-- /tableau -->
 
 <!-- tableau id=p525-t402 pages=525 -->
@@ -19911,15 +19934,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 1 228 |
 | Investissement | 257 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 257 | Total des ressources Diminution du fonds de roulement | 1 228 |
-| Augmentation du fonds de roulement | 971 |  |  |
+| Total | 257 | Total des ressources | 1 228 |
+| Augmentation du fonds de roulement | 971 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 528 -->
@@ -20005,15 +20028,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 395 |
 | Investissement | 859 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 859 | Total des ressources | 395 |
-|  |  | Diminution du fonds de roulement | 464 |
+| Total | 859 | Total des ressources | 395 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 464 |
 <!-- /tableau -->
 
 <!-- tableau id=p530-t402 pages=530 -->
@@ -20092,14 +20115,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 152 | Capacité d'autofinancement |  |
 | Investissement | 4 510 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 4 661 | Total des ressources Diminution du fonds de roulement | 4 661 |
+| Total | 4 661 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 4 661 |
 <!-- /tableau -->
 
 <!-- p. 533 -->
@@ -20186,15 +20210,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 254 |
 | Investissement | 4 258 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 4 258 | Total des ressources | 254 |
-|  |  | Diminution du fonds de roulement | 4 004 |
+| Total | 4 258 | Total des ressources | 254 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 4 004 |
 <!-- /tableau -->
 
 <!-- tableau id=p535-t402 pages=535 -->
@@ -20275,13 +20299,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois › Insuffisance d'autofinancement | Budget › Initial › 2026 | Ressources › Capacité d'autofinancement | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
+| Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
 | Investissement | 24 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 24 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 24 | Total des ressources Diminution du fonds de roulement | 24 |
+| Total | 24 | Total des ressources | 24 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -20334,15 +20360,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 1 418 |
 | Investissement | 19 899 | Financement de l'actif par l'Etat | 430 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 338 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 19 899 | Total des ressources | 2 186 |
-|  |  | Diminution du fonds de roulement | 17 713 |
+| Total | 19 899 | Total des ressources | 2 186 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 17 713 |
 <!-- /tableau -->
 
 <!-- tableau id=p539-t402 pages=539 -->
@@ -20431,15 +20457,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 3 369 |
 | Investissement | 10 968 | Financement de l'actif par l'Etat | 4 848 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 2 600 |
 | Remboursement des dettes financières | 807 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 11 776 | Total des ressources | 10 817 |
-|  |  | Diminution du fonds de roulement | 959 |
+| Total | 11 776 | Total des ressources | 10 817 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 959 |
 <!-- /tableau -->
 
 <!-- p. 542 -->
@@ -20527,15 +20553,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 813 |
 | Investissement | 807 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 807 | Total des ressources Diminution du fonds de roulement | 813 |
-| Augmentation du fonds de roulement | 6 |  |  |
+| Total | 807 | Total des ressources | 813 |
+| Augmentation du fonds de roulement | 6 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p544-t402 pages=544 -->
@@ -20618,15 +20644,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 13 168 | Capacité d'autofinancement |  |
 | Investissement | 7 467 | Financement de l'actif par l'Etat | 1 900 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 20 635 | Total des ressources | 1 900 |
-|  |  | Diminution du fonds de roulement | 18 735 |
+| Total | 20 635 | Total des ressources | 1 900 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 18 735 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -20676,15 +20702,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 3 356 | Capacité d'autofinancement |  |
 | Investissement | 5 765 | Financement de l'actif par l'Etat | 4 042 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 9 121 | Total des ressources | 4 042 |
-|  |  | Diminution du fonds de roulement | 5 079 |
+| Total | 9 121 | Total des ressources | 4 042 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 5 079 |
 <!-- /tableau -->
 
 <!-- tableau id=p548-t402 pages=548 -->
@@ -20770,15 +20796,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 18 583 |
 | Investissement | 47 546 | Financement de l'actif par l'Etat | 27 714 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 50 |
 |  |  | Autres ressources | 336 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 47 546 | Total des ressources | 46 683 |
-|  |  | Diminution du fonds de roulement | 863 |
+| Total | 47 546 | Total des ressources | 46 683 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 863 |
 <!-- /tableau -->
 
 <!-- p. 551 -->
@@ -20870,15 +20896,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 85 |
 | Investissement | 597 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 597 | Total des ressources | 85 |
-|  |  | Diminution du fonds de roulement | 512 |
+| Total | 597 | Total des ressources | 85 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 512 |
 <!-- /tableau -->
 
 <!-- tableau id=p553-t402 pages=553 -->
@@ -20960,15 +20986,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 577 | Capacité d'autofinancement |  |
 | Investissement | 3 131 | Financement de l'actif par l'Etat | 373 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 3 708 | Total des ressources | 373 |
-|  |  | Diminution du fonds de roulement | 3 335 |
+| Total | 3 708 | Total des ressources | 373 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 335 |
 <!-- /tableau -->
 
 <!-- p. 556 -->
@@ -21057,15 +21083,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 5 047 |
 | Investissement | 40 372 | Financement de l'actif par l'Etat | 1 416 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 5 670 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 40 372 | Total des ressources | 12 133 |
-|  |  | Diminution du fonds de roulement | 28 239 |
+| Total | 40 372 | Total des ressources | 12 133 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 28 239 |
 <!-- /tableau -->
 
 <!-- tableau id=p558-t402 pages=558 -->
@@ -21150,15 +21176,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 472 | Capacité d'autofinancement |  |
 | Investissement | 5 897 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 50 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 6 369 | Total des ressources | 50 |
-|  |  | Diminution du fonds de roulement | 6 319 |
+| Total | 6 369 | Total des ressources | 50 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 6 319 |
 <!-- /tableau -->
 
 <!-- p. 561 -->
@@ -21246,15 +21272,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 616 | Capacité d'autofinancement |  |
 | Investissement | 9 844 | Financement de l'actif par l'Etat | 6 714 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 1 100 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 11 460 | Total des ressources | 7 814 |
-|  |  | Diminution du fonds de roulement | 3 647 |
+| Total | 11 460 | Total des ressources | 7 814 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 3 647 |
 <!-- /tableau -->
 
 <!-- tableau id=p563-t402 pages=563 -->
@@ -21359,15 +21385,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 687 | Capacité d'autofinancement |  |
 | Investissement | 2 519 | Financement de l'actif par l'Etat | 1 130 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 927 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 4 205 | Total des ressources | 2 057 |
-|  |  | Diminution du fonds de roulement | 2 149 |
+| Total | 4 205 | Total des ressources | 2 057 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 149 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -21412,15 +21438,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 45 265 |
 | Investissement | 90 751 | Financement de l'actif par l'Etat | 9 450 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 55 401 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 90 751 | Total des ressources Diminution du fonds de roulement | 110 116 |
-| Augmentation du fonds de roulement | 19 365 |  |  |
+| Total | 90 751 | Total des ressources | 110 116 |
+| Augmentation du fonds de roulement | 19 365 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 568 -->
@@ -21510,15 +21536,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 973 | Capacité d'autofinancement |  |
 | Investissement | 7 406 | Financement de l'actif par l'Etat | 3 913 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 8 379 | Total des ressources | 3 913 |
-|  |  | Diminution du fonds de roulement | 4 466 |
+| Total | 8 379 | Total des ressources | 3 913 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 4 466 |
 <!-- /tableau -->
 
 <!-- tableau id=p570-t402 pages=570 -->
@@ -21603,15 +21629,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 31 | Capacité d'autofinancement |  |
 | Investissement | 419 | Financement de l'actif par l'Etat | 49 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 35 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 450 | Total des ressources | 84 |
-|  |  | Diminution du fonds de roulement | 366 |
+| Total | 450 | Total des ressources | 84 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 366 |
 <!-- /tableau -->
 
 <!-- p. 573 -->
@@ -21699,15 +21725,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 2 811 | Capacité d'autofinancement |  |
 | Investissement | 10 076 | Financement de l'actif par l'Etat | 6 707 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 120 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 12 886 | Total des ressources | 6 827 |
-|  |  | Diminution du fonds de roulement | 6 060 |
+| Total | 12 886 | Total des ressources | 6 827 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 6 060 |
 <!-- /tableau -->
 
 <!-- tableau id=p575-t402 pages=575 -->
@@ -21793,15 +21819,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 827 |
 | Investissement | 2 319 | Financement de l'actif par l'Etat | 365 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 319 | Total des ressources | 1 192 |
-|  |  | Diminution du fonds de roulement | 1 127 |
+| Total | 2 319 | Total des ressources | 1 192 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 127 |
 <!-- /tableau -->
 
 <!-- p. 578 -->
@@ -21886,15 +21912,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 543 | Capacité d'autofinancement |  |
 | Investissement | 1 349 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 668 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 1 892 | Total des ressources | 668 |
-|  |  | Diminution du fonds de roulement | 1 224 |
+| Total | 1 892 | Total des ressources | 668 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 224 |
 <!-- /tableau -->
 
 <!-- tableau id=p580-t402 pages=580 -->
@@ -21978,15 +22004,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 14 319 |
 | Investissement | 23 940 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 846 |
 |  |  | Autres ressources | 400 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 23 940 | Total des ressources | 15 565 |
-|  |  | Diminution du fonds de roulement | 8 375 |
+| Total | 23 940 | Total des ressources | 15 565 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 8 375 |
 <!-- /tableau -->
 
 <!-- p. 583 -->
@@ -22080,14 +22106,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 181 | Capacité d'autofinancement |  |
 | Investissement | 484 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 665 | Total des ressources Diminution du fonds de roulement | 665 |
+| Total | 665 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 665 |
 <!-- /tableau -->
 
 <!-- p. 586 -->
@@ -22168,15 +22195,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 13 353 | Capacité d'autofinancement |  |
 | Investissement | 6 802 | Financement de l'actif par l'Etat | 8 978 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 20 155 | Total des ressources | 8 978 |
-|  |  | Diminution du fonds de roulement | 11 178 |
+| Total | 20 155 | Total des ressources | 8 978 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 11 178 |
 <!-- /tableau -->
 
 <!-- tableau id=p588-t402 pages=588 -->
@@ -22259,15 +22286,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 368 | Capacité d'autofinancement |  |
 | Investissement | 940 | Financement de l'actif par l'Etat | 1 772 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 308 | Total des ressources | 1 772 |
-|  |  | Diminution du fonds de roulement | 536 |
+| Total | 2 308 | Total des ressources | 1 772 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 536 |
 <!-- /tableau -->
 
 <!-- p. 591 -->
@@ -22353,15 +22380,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 2 438 | Capacité d'autofinancement |  |
 | Investissement | 1 333 | Financement de l'actif par l'Etat | 1 370 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 10 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 3 771 | Total des ressources | 1 380 |
-|  |  | Diminution du fonds de roulement | 2 391 |
+| Total | 3 771 | Total des ressources | 1 380 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 391 |
 <!-- /tableau -->
 
 <!-- tableau id=p593-t402 pages=593 -->
@@ -22450,15 +22477,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 16 544 |
 | Investissement | 95 257 | Financement de l'actif par l'Etat | 61 699 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 6 463 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 10 | Augmentation des dettes financières | 10 |
-| Total Augmentation du fonds de roulement | 95 267 | Total des ressources | 84 715 |
-|  |  | Diminution du fonds de roulement | 10 552 |
+| Total | 95 267 | Total des ressources | 84 715 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 10 552 |
 <!-- /tableau -->
 
 <!-- p. 596 -->
@@ -22544,15 +22571,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 23 717 |
 | Investissement | 60 745 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 19 539 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 60 745 | Total des ressources | 43 256 |
-|  |  | Diminution du fonds de roulement | 17 489 |
+| Total | 60 745 | Total des ressources | 43 256 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 17 489 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -22604,15 +22631,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 2 430 | Capacité d'autofinancement |  |
 | Investissement | 2 606 | Financement de l'actif par l'Etat | 1 599 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 840 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 5 036 | Total des ressources | 2 439 |
-|  |  | Diminution du fonds de roulement | 2 597 |
+| Total | 5 036 | Total des ressources | 2 439 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 597 |
 <!-- /tableau -->
 
 <!-- p. 600 -->
@@ -22701,15 +22728,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 342 | Capacité d'autofinancement |  |
 | Investissement | 4 435 | Financement de l'actif par l'Etat | 2 873 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 300 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 4 777 | Total des ressources | 3 173 |
-|  |  | Diminution du fonds de roulement | 1 605 |
+| Total | 4 777 | Total des ressources | 3 173 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 1 605 |
 <!-- /tableau -->
 
 <!-- tableau id=p602-t402 pages=602 -->
@@ -22795,15 +22822,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 7 406 |
 | Investissement | 37 531 | Financement de l'actif par l'Etat | 4 725 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 18 600 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 37 531 | Total des ressources | 30 731 |
-|  |  | Diminution du fonds de roulement | 6 800 |
+| Total | 37 531 | Total des ressources | 30 731 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 6 800 |
 <!-- /tableau -->
 
 <!-- p. 605 -->
@@ -22891,15 +22918,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 27 122 |
 | Investissement | 23 199 | Financement de l'actif par l'Etat | 5 730 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 1 021 |
 |  |  | Autres ressources | 20 |
 | Remboursement des dettes financières | 3 808 | Augmentation des dettes financières |  |
-| Total | 27 007 | Total des ressources Diminution du fonds de roulement | 33 893 |
-| Augmentation du fonds de roulement | 6 886 |  |  |
+| Total | 27 007 | Total des ressources | 33 893 |
+| Augmentation du fonds de roulement | 6 886 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p607-t402 pages=607 -->
@@ -22984,14 +23011,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 1 147 | Capacité d'autofinancement |  |
 | Investissement | 6 743 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 7 889 | Total des ressources Diminution du fonds de roulement | 7 889 |
+| Total | 7 889 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 7 889 |
 <!-- /tableau -->
 
 <!-- p. 610 -->
@@ -23079,13 +23107,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois › Insuffisance d'autofinancement | Budget › Initial › 2026 | Ressources › Capacité d'autofinancement | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
+| Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
 | Investissement | 819 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 819 | Total des ressources Diminution du fonds de roulement | 819 |
+| Total | 819 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 819 |
 <!-- /tableau -->
 
 <!-- tableau id=p612-t402 pages=612 -->
@@ -23165,15 +23195,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 2 245 |
 | Investissement | 8 712 | Financement de l'actif par l'Etat | 3 503 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 1 900 |
 |  |  | Autres ressources | 256 |
 | Remboursement des dettes financières | 10 | Augmentation des dettes financières | 4 |
-| Total Augmentation du fonds de roulement | 8 722 | Total des ressources | 7 908 |
-|  |  | Diminution du fonds de roulement | 814 |
+| Total | 8 722 | Total des ressources | 7 908 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 814 |
 <!-- /tableau -->
 
 <!-- p. 615 -->
@@ -23267,7 +23297,7 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 52 405 | Capacité d'autofinancement |  |
 | Investissement |  | Financement de l'actif par l'Etat |  |
@@ -23319,15 +23349,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 2 634 | Capacité d'autofinancement |  |
 | Investissement | 3 000 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 64 |
 |  |  | Autres ressources | 8 |
 | Remboursement des dettes financières | 34 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 5 668 | Total des ressources | 72 |
-|  |  | Diminution du fonds de roulement | 5 596 |
+| Total | 5 668 | Total des ressources | 72 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 5 596 |
 <!-- /tableau -->
 
 <!-- p. 619 -->
@@ -23415,15 +23445,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 3 473 | Capacité d'autofinancement |  |
 | Investissement | 385 832 | Financement de l'actif par l'Etat | 198 919 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 37 626 |
 |  |  | Autres ressources | 897 |
 | Remboursement des dettes financières | 44 147 | Augmentation des dettes financières | 101 113 |
-| Total Augmentation du fonds de roulement | 433 452 | Total des ressources | 338 554 |
-|  |  | Diminution du fonds de roulement | 94 898 |
+| Total | 433 452 | Total des ressources | 338 554 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 94 898 |
 <!-- /tableau -->
 
 <!-- tableau id=p621-t402 pages=621 -->
@@ -23512,15 +23542,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 12 802 |
 | Investissement | 16 346 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 5 914 | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 22 259 | Total des ressources | 12 802 |
-|  |  | Diminution du fonds de roulement | 9 457 |
+| Total | 22 259 | Total des ressources | 12 802 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 9 457 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -23562,15 +23592,15 @@ Personnel Fonctionnement Intervention Investissement Total
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 156 917 | Capacité d'autofinancement |  |
 | Investissement | 3 552 490 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières | 6 000 000 |
-| Total | 3 709 407 | Total des ressources Diminution du fonds de roulement | 6 000 000 |
-| Augmentation du fonds de roulement | 2 290 593 |  |  |
+| Total | 3 709 407 | Total des ressources | 6 000 000 |
+| Augmentation du fonds de roulement | 2 290 593 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p625-t402 pages=625 -->
@@ -23657,15 +23687,15 @@ Personnel Fonctionnement Intervention Investissement Total
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 3 676 |
 | Investissement | 23 786 | Financement de l'actif par l'Etat | 12 477 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 645 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 23 786 | Total des ressources | 16 797 |
-|  |  | Diminution du fonds de roulement | 6 988 |
+| Total | 23 786 | Total des ressources | 16 797 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 6 988 |
 <!-- /tableau -->
 
 <!-- p. 628 -->
@@ -23752,15 +23782,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 637 |
 | Investissement | 347 | Financement de l'actif par l'Etat |  |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total | 347 | Total des ressources Diminution du fonds de roulement | 637 |
-| Augmentation du fonds de roulement | 290 |  |  |
+| Total | 347 | Total des ressources | 637 |
+| Augmentation du fonds de roulement | 290 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
@@ -23805,15 +23835,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 516 | Capacité d'autofinancement |  |
 | Investissement | 5 045 | Financement de l'actif par l'Etat | 529 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 900 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 5 561 | Total des ressources | 1 429 |
-|  |  | Diminution du fonds de roulement | 4 132 |
+| Total | 5 561 | Total des ressources | 1 429 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 4 132 |
 <!-- /tableau -->
 
 <!-- p. 632 -->
@@ -23900,15 +23930,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 452 | Capacité d'autofinancement |  |
 | Investissement | 2 088 | Financement de l'actif par l'Etat | 515 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 540 | Total des ressources | 515 |
-|  |  | Diminution du fonds de roulement | 2 025 |
+| Total | 2 540 | Total des ressources | 515 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 025 |
 <!-- /tableau -->
 
 <!-- tableau id=p634-t402 pages=634 -->
@@ -23993,15 +24023,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 601 | Capacité d'autofinancement |  |
 | Investissement | 2 072 | Financement de l'actif par l'Etat | 488 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 2 673 | Total des ressources | 488 |
-|  |  | Diminution du fonds de roulement | 2 185 |
+| Total | 2 673 | Total des ressources | 488 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 2 185 |
 <!-- /tableau -->
 
 <!-- p. 637 -->
@@ -24090,15 +24120,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 2 964 | Capacité d'autofinancement |  |
 | Investissement | 43 919 | Financement de l'actif par l'Etat | 8 834 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources | 20 616 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 46 883 | Total des ressources | 29 450 |
-|  |  | Diminution du fonds de roulement | 17 433 |
+| Total | 46 883 | Total des ressources | 29 450 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 17 433 |
 <!-- /tableau -->
 
 <!-- tableau id=p639-t402 pages=639 -->
@@ -24183,15 +24213,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement | 108 770 | Capacité d'autofinancement |  |
 | Investissement | 1 537 591 | Financement de l'actif par l'Etat | 354 411 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 433 974 |
 |  |  | Autres ressources | 145 142 |
 | Remboursement des dettes financières | 49 575 | Augmentation des dettes financières | 53 037 |
-| Total Augmentation du fonds de roulement | 1 695 935 | Total des ressources | 986 563 |
-|  |  | Diminution du fonds de roulement | 709 372 |
+| Total | 1 695 935 | Total des ressources | 986 563 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 709 372 |
 <!-- /tableau -->
 
 <!-- p. 642 -->
@@ -24296,15 +24326,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 45 508 |
 | Investissement | 285 856 | Financement de l'actif par l'Etat | 153 562 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 60 644 |
 |  |  | Autres ressources | 433 |
 | Remboursement des dettes financières | 14 352 | Augmentation des dettes financières | 14 147 |
-| Total Augmentation du fonds de roulement | 300 208 | Total des ressources | 274 294 |
-|  |  | Diminution du fonds de roulement | 25 913 |
+| Total | 300 208 | Total des ressources | 274 294 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 25 913 |
 <!-- /tableau -->
 
 <!-- p. 645 -->
@@ -24390,15 +24420,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
 - **Unité** : (en milliers d'euros)
 
-| Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
+| Emplois | Budget Initial 2026 | Ressources | Budget Initial 2026 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement | 12 104 |
 | Investissement | 60 761 | Financement de l'actif par l'Etat | 24 176 |
 |  |  | Financement de l'actif par les tiers autres que l'Etat | 5 720 |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières | 350 | Augmentation des dettes financières | 350 |
-| Total Augmentation du fonds de roulement | 61 111 | Total des ressources | 42 349 |
-|  |  | Diminution du fonds de roulement | 18 762 |
+| Total | 61 111 | Total des ressources | 42 349 |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 18 762 |
 <!-- /tableau -->
 
 <!-- tableau id=p647-t402 pages=647 -->
