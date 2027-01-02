@@ -775,7 +775,7 @@ En matière de contribution à l’audiovisuel public, près de 425 000 décisi
 | + | Consommation |  | 761 717 445 | 761 717 445 |  | 757 185 128 | 757 185 128 |
 | › 13.09 – Prélèvement à la source (PAS) : dégrèvements et restitutions | Prévision LFI |  | 100 000 000 | 100 000 000 |  | 100 000 000 | 100 000 000 |
 | + | Consommation |  | 258 544 089 | 258 544 089 |  | 258 547 137 | 258 547 137 |
-| Total des crédits prévus en LFI * |  |  | 116 024 665 000 | 116 024 665 00 0 |  | 116 024 665 000 | 116 024 665 000 |
+| Total des crédits prévus en LFI * |  |  | 116 024 665 000 | 116 024 665 000 |  | 116 024 665 000 | 116 024 665 000 |
 | Ouvertures / annulations y.c. FdC et AdP |  |  | \+7 743 654 889 | \+7 743 654 889 |  | \+7 743 654 889 | \+7 743 654 889 |
 | Total des crédits ouverts |  |  | 123 768 319 889 | 123 768 319 889 |  | 123 768 319 889 | 123 768 319 889 |
 | Total des crédits consommés |  |  | 121 181 996 456 | 121 181 996 456 |  | 121 176 570 942 | 121 176 570 942 |
