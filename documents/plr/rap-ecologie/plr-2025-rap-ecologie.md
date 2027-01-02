@@ -4140,8 +4140,8 @@ La trésorerie s’élève à 6,4 Md€ à fin 2025, en baisse de 3,9 Md€ par 
 | + | Compte financier * | 0 | 0 | 0 | 121 081 | 187 087 | 0 | 0 | 121 081 | 187 087 |
 | Dépenses non répartissables | Budget initial | 143 066 | 517 112 | 335 317 | 0 | 0 | 17 606 | 19 627 | 677 784 | 498 009 |
 | + | Compte financier * | 136 122 | 467 971 | 463 669 | 0 | 0 | 8 249 | 9 303 | 612 341 | 609 094 |
-| Le Bourget / Le Mesnil- |  | 0 | 8 800 | 8 459 | 0 | 0 | 179 637 | 347 244 | 188 437 | 355 703 |
-| Amelot (Ligne 17 Nord) |  | 0 | 5 698 | 5 200 | 0 | 0 | 91 437 | 364 110 | 97 135 | 369 311 |
+| Le Bourget / Le Mesnil-Amelot (Ligne 17 Nord) | Budget initial | 0 | 8 800 | 8 459 | 0 | 0 | 179 637 | 347 244 | 188 437 | 355 703 |
+| + | Compte financier * | 0 | 5 698 | 5 200 | 0 | 0 | 91 437 | 364 110 | 97 135 | 369 311 |
 | Maitrise foncière | Budget initial | 0 | 21 898 | 25 033 | 0 | 0 | 69 965 | 68 111 | 91 862 | 93 145 |
 | + | Compte financier * | 0 | 19 087 | 21 611 | 0 | 13 | 45 974 | 48 958 | 65 061 | 70 582 |
 | Matériel roulant et véhicule de maintenance industrielle | Budget initial | 0 | 108 022 | 332 320 | 0 | 0 | 11 909 | 53 875 | 119 931 | 386 195 |
@@ -4150,9 +4150,10 @@ La trésorerie s’élève à 6,4 Md€ à fin 2025, en baisse de 3,9 Md€ par 
 | + | Compte financier * | 0 | 28 355 | 50 902 | 0 | 234 | 351 727 | 577 755 | 380 082 | 628 890 |
 | Olympiades / Orly (Ligne 14 sud) | Budget initial | 0 | 746 | 54 647 | 0 | 0 | 6 162 | 60 520 | 6 908 | 115 167 |
 | + | Compte financier * | 0 | 326 | 48 027 | 0 | 0 | 31 654 | 115 279 | 31 980 | 163 307 |
-| Orly / Versailles (Ligne |  | 0 | 25 419 | 18 919 | 0 | 0 | 373 956 | 539 140 | 399 376 | 558 059 |
-| 18) |  | 0 | 36 916 | 21 727 | 18 | 36 | 405 496 | 591 004 | 442 430 | 612 767 |
-| Pont de Sèvres / Noisy-Champs (Ligne 15 sud) & Pont de Sèvres / Saint-Denis Pleyel (Ligne 15 ouest) & Saint-Denis Pleyel / Champigny (Ligne 15 est) |  | 0 0 | 68 925 103 832 54 303 77 536 |  | 0 0 0 0 |  | 658 144 1 919 988 676 168 1 875 360 |  | 727 069 2 023 820 730 471 1 952 896 |  |
+| Orly / Versailles (Ligne 18) | Budget initial | 0 | 25 419 | 18 919 | 0 | 0 | 373 956 | 539 140 | 399 376 | 558 059 |
+| + | Compte financier * | 0 | 36 916 | 21 727 | 18 | 36 | 405 496 | 591 004 | 442 430 | 612 767 |
+| Pont de Sèvres / Noisy-Champs (Ligne 15 sud) & Pont de Sèvres / Saint-Denis Pleyel (Ligne 15 ouest) & Saint-Denis Pleyel / Champigny (Ligne 15 est) | Budget initial | 0 | 68 925 | 103 832 | 0 | 0 | 658 144 | 1 919 988 | 727 069 | 2 023 820 |
+| + | Compte financier * | 0 | 54 303 | 77 536 | 0 | 0 | 676 168 | 1 875 360 | 730 471 | 1 952 896 |
 | Versailles/Nanterre (Ligne 18 nord) | Budget initial | 0 | 5 300 | 1 978 | 0 | 0 | 0 | 0 | 5 300 | 1 978 |
 | + | Compte financier * | 0 | 3 372 | 662 | 0 | 0 | 0 | 0 | 3 372 | 662 |
 | Total | Budget initial | 143 066 | 782 067 | 924 342 | 182 727 | 244 232 | 1 671 387 | 3 628 360 | 2 779 247 | 4 940 000 |

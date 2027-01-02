@@ -3149,8 +3149,8 @@ En fin d’année 2023, la trésorerie finale s’élève à 8 006 497,52 € so
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1111&1111N°1 : |  | 2 499 | 650 | 750 | 30 | 30 | 0 | 0 | 3 179 | 3 279 |
-| Assurer le recrutement élèves magistrats |  | 2 208 | 653 | 701 | 25 | 25 | 0 | 0 | 2 886 | 2 934 |
+| 1111&1111N°1 : Assurer le recrutement élèves magistrats | Budget initial | 2 499 | 650 | 750 | 30 | 30 | 0 | 0 | 3 179 | 3 279 |
+| + | Compte financier * | 2 208 | 653 | 701 | 25 | 25 | 0 | 0 | 2 886 | 2 934 |
 | 1111N°2 : Assurer la formation initiale des élèves magistrats | Budget initial | 8 004 | 4 806 | 5 166 | 0 | 0 | 0 | 0 | 12 810 | 13 170 |
 | + | Compte financier * | 7 431 | 5 211 | 5 296 | 0 | 0 | 0 | 0 | 12 642 | 12 728 |
 | N°3 : Assurer la formation continue des magistrats français | Budget initial | 4 068 | 1 655 | 1 775 | 0 | 0 | 0 | 0 | 5 723 | 5 843 |

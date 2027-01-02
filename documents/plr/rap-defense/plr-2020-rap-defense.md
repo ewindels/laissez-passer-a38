@@ -20856,7 +20856,7 @@ Concernant l’activité MURIN, l’écart en engagement résulte de moindres en
 
 ### ACTION
 
-<!-- tableau id=p481-t501 pages=481 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
+<!-- tableau id=p481-t501 pages=481-482 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : 08 – Projection - mobilité - soutien
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
@@ -20883,19 +20883,13 @@ Concernant l’activité MURIN, l’écart en engagement résulte de moindres en
 | + | Réalisation |  | -327 187 | -327 187 |  |  | 0 |
 | › 08.53 – Maintenir le potentiel ami et autre - Autres opérations | Prévision LFI y.c. FdC et AdP |  | 44 510 000 | 44 510 000 |  | 112 249 456 | 112 249 456 |
 | + | Réalisation |  | 43 391 692 | 43 391 692 |  | 132 545 959 | 132 545 959 |
-| › 08.55 – Maintenir le potentiel ami et |  |  | 922 203 711 | 922 203 711 |  | 517 697 174 | 517 697 174 |
+| › 08.55 – Maintenir le potentiel ami et autre - MRTT | Prévision LFI y.c. FdC et AdP |  | 922 203 711 | 922 203 711 |  | 517 697 174 | 517 697 174 |
+| + | Réalisation |  | 297 586 978 | 297 586 978 |  | 656 788 345 | 656 788 345 |
+| › 08.56 – Maintenir le potentiel ami et autre - Flotte logistique | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 87 895 984 | 87 895 984 |
+| + | Réalisation |  | 12 663 010 | 12 663 010 |  | 121 927 978 | 121 927 978 |
 <!-- /tableau -->
 
 <!-- p. 482 -->
-
-<!-- tableau id=p482-t114 pages=482 -->
-| Action / Sous-action | Autorisations d'engagement › Titre 2 | Autres titres | Total | Crédits de paiement › Titre 2 | Autres titres 656 788 345 87 895 984 121 927 978 | Total 656 788 345 87 895 984 121 927 978 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI y.c. FdC et AdP Réalisation |  |  |  |  |  |  |
-| autre - MRTT |  | 297 586 978 | 297 586 978 |  |  |  |
-| 08.56 – Maintenir le potentiel ami et |  |  | 0 |  |  |  |
-| autre - Flotte logistique |  | 12 663 010 | 12 663 010 |  |  |  |
-<!-- /tableau -->
 
 <!-- tableau id=p482-t255 pages=482 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE

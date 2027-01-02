@@ -14221,8 +14221,8 @@ La trésorerie fin 2023 se décompose en :
 | + | Compte financier * | 0 | 840 | 862 | 3 244 | 3 095 | 0 | 50 | 4 084 | 4 007 |
 | 13. Hydrogène | Budget initial | 0 | 335 | 224 | 49 665 | 38 628 | 0 | 0 | 50 000 | 38 852 |
 | + | Compte financier * | 0 | 312 | 115 | 32 230 | 5 681 | 50 | 0 | 32 592 | 5 796 |
-| 14. Décharges |  | 0 | 0 | 0 | 10 000 | 1 836 | 0 | 0 | 10 000 | 1 836 |
-| Littorales |  | 0 | 4 717 | 593 | 18 391 | 1 081 | 0 | 0 | 23 107 | 1 674 |
+| 14. Décharges Littorales | Budget initial | 0 | 0 | 0 | 10 000 | 1 836 | 0 | 0 | 10 000 | 1 836 |
+| + | Compte financier * | 0 | 4 717 | 593 | 18 391 | 1 081 | 0 | 0 | 23 107 | 1 674 |
 | Budget de moyens | Budget initial | 88 459 | 23 932 | 23 558 | 0 | 0 | 8 454 | 9 393 | 120 845 | 121 410 |
 | + | Compte financier * | 87 324 | 21 328 | 20 677 | 0 | 0 | 7 269 | 5 866 | 115 921 | 113 867 |
 | Filières REP | Budget initial | 2 919 | 3 014 | 3 014 | 0 | 0 | 4 955 | 4 955 | 10 888 | 10 888 |
@@ -16591,12 +16591,12 @@ La trésorerie finale est de 12 M€ contre 11,9 M€ au 31/12/2022 soit une sit
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres dépenses | Budget initial | 0 | 0 | 0 | 1 930 | 1 930 | 0 | 0 | 1 930 | 1 930 |
 | + | Compte financier * | 0 | 0 | 0 | 3 569 | 3 569 | 0 | 0 | 3 569 | 3 569 |
-| Dispositif d'aides |  | 0 | 0 | 0 | 300 | 300 | 0 | 0 | 300 | 300 |
-| FNASS |  | 0 | 0 | 0 | 255 | 255 | 0 | 0 | 255 | 255 |
+| Dispositif d'aides FNASS | Budget initial | 0 | 0 | 0 | 300 | 300 | 0 | 0 | 300 | 300 |
+| + | Compte financier * | 0 | 0 | 0 | 255 | 255 | 0 | 0 | 255 | 255 |
 | Gestion des actifs | Budget initial | 0 | 0 | 0 | 4 092 | 4 092 | 0 | 0 | 4 092 | 4 092 |
 | + | Compte financier * | 0 | 0 | 0 | 3 686 | 3 675 | 0 | 0 | 3 686 | 3 675 |
-| Mineurs licenciés 1948- |  | 0 | 0 | 0 | 200 | 200 | 0 | 0 | 200 | 200 |
-| 1952 |  | 0 | 0 | 0 | 50 | 50 | 0 | 0 | 50 | 50 |
+| Mineurs licenciés 1948-1952 | Budget initial | 0 | 0 | 0 | 200 | 200 | 0 | 0 | 200 | 200 |
+| + | Compte financier * | 0 | 0 | 0 | 50 | 50 | 0 | 0 | 50 | 50 |
 | Pilotage des activités | Budget initial | 9 584 | 2 900 | 3 288 | 0 | 0 | 710 | 785 | 13 194 | 13 657 |
 | + | Compte financier * | 9 334 | 2 248 | 2 559 | 0 | 0 | 548 | 358 | 12 130 | 12 251 |
 | Prestations chauffage espèces | Budget initial | 0 | 0 | 0 | 52 934 | 52 934 | 0 | 0 | 52 934 | 52 934 |

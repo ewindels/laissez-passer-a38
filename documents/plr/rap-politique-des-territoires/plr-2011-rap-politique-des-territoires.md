@@ -2528,8 +2528,8 @@ On peut souligner le poids très important de l’Agence pour le financement des
 | + | Consommation |  | 11 125 149 |  | 7 365 220 |
 | 04 Programme exceptionnel d’investissements en faveur de la Corse | Prévision LFI |  | 28 558 321 |  | 18 759 064 |
 | + | Consommation |  | 72 185 660 |  | 48 118 933 |
-| 06 Plan gouvernemental sur le Marais |  |  | 4 776 143 |  | 5 126 789 |
-| Poitevin - Poitou Charentes |  |  | 4 583 284 |  | 4 822 509 |
+| 06 Plan gouvernemental sur le Marais Poitevin - Poitou Charentes | Prévision LFI |  | 4 776 143 |  | 5 126 789 |
+| + | Consommation |  | 4 583 284 |  | 4 822 509 |
 | 08 Plan chlordécone en Martinique et en Guadeloupe | Prévision LFI |  | 2 916 042 |  | 2 915 827 |
 | + | Consommation |  | 2 677 495 |  | 3 135 256 |
 | Total des crédits prévus en LFI |  |  | 47 642 972 |  | 34 870 557 |

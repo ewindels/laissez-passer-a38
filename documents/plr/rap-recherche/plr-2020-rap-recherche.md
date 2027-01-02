@@ -16495,7 +16495,8 @@ Ce résultat s’inscrit dans la continuité des exercices précédents marquant
 | + | Consommation 2020 |  |  | 22 034 000 | 22 034 000 |  |
 | › 14.05 – Moteurs | Prévision LFI 2020 |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  | 0 |  |
-| › 14.06 – Hélicoptères |  |  |  |  | 0 0 | 0 |
+| › 14.06 – Hélicoptères | Prévision LFI 2020 |  |  |  | 0 | 0 |
+| + | Consommation 2020 |  |  |  | 0 |  |
 | › 15 – Charges nucléaires de long terme des installations du CEA | Prévision LFI 2020 | 740 000 000 |  |  | 740 000 000 | 740 000 000 |
 | + | Consommation 2020 | 740 000 000 |  |  | 740 000 000 |  |
 | › 16 – Recherche dans le domaine de l'énergie nucléaire | Prévision LFI 2020 | 456 925 242 |  |  | 456 925 242 | 456 925 242 |
@@ -16642,7 +16643,8 @@ Ce résultat s’inscrit dans la continuité des exercices précédents marquant
 | + | Consommation 2019 |  |  |  |  | 0 |
 | › 14.05 – Moteurs | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| › 14.06 – Hélicoptères |  |  |  |  | 0 | 0 0 |
+| › 14.06 – Hélicoptères | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| + | Consommation 2019 |  |  |  |  | 0 |
 | 15 – Charges nucléaires de long terme des installations du CEA | Prévision LFI 2019 | 740 000 000 |  |  | 740 000 000 | 740 000 000 |
 | + | Consommation 2019 | 740 000 000 |  |  |  | 740 000 000 |
 | 16 – Recherche dans le domaine de l'énergie nucléaire | Prévision LFI 2019 | 430 933 705 |  |  | 430 933 705 | 430 933 705 |

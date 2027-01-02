@@ -3759,8 +3759,8 @@ L’établissement génère une trésorerie de 627 M€ très supérieure aux p
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Adaptation des filières |  | 0 | 0 | 0 | 25 098 | 37 636 | 0 | 0 | 25 098 | 37 636 |
-| 149-21 |  | 0 | 54 | 42 | 22 298 | 31 343 | 0 | 0 | 22 352 | 31 385 |
+| Adaptation des filières 149-21 | Budget initial | 0 | 0 | 0 | 25 098 | 37 636 | 0 | 0 | 25 098 | 37 636 |
+| + | Compte financier * | 0 | 54 | 42 | 22 298 | 31 343 | 0 | 0 | 22 352 | 31 385 |
 | AT-FEAD | Budget initial | 0 | 400 | 492 | 0 | 0 | 0 | 0 | 400 | 492 |
 | + | Compte financier * | 0 | 398 | 350 | 0 | 0 | 0 | 0 | 398 | 350 |
 | Certiveto | Budget initial | 0 | 660 | 660 | 0 | 0 | 0 | 0 | 660 | 660 |
@@ -3775,8 +3775,8 @@ L’établissement génère une trésorerie de 627 M€ très supérieure aux p
 | + | Compte financier * | 0 | 1 272 | 1 013 | 0 | 0 | 2 099 | 1 806 | 3 371 | 2 818 |
 | FSE+ | Budget initial | 0 | 0 | 0 | 141 688 | 57 950 | 0 | 0 | 141 688 | 57 950 |
 | + | Compte financier * | 0 | 0 | 0 | 123 854 | 21 736 | 0 | 0 | 123 854 | 21 736 |
-| GesGestion de crise |  | 0 | 0 | 0 | 5 800 | 5 800 | 0 | 0 | 5 800 | 5 800 |
-| 149-22 |  | 0 | 536 | 334 | 2 581 | 2 581 | 16 | 15 | 3 133 | 2 930 |
+| GesGestion de crise 149-22 | Budget initial | 0 | 0 | 0 | 5 800 | 5 800 | 0 | 0 | 5 800 | 5 800 |
+| + | Compte financier * | 0 | 536 | 334 | 2 581 | 2 581 | 16 | 15 | 3 133 | 2 930 |
 | Gestion durable des pêches et aquaculture | Budget initial | 0 | 0 | 0 | 3 577 | 5 986 | 0 | 0 | 3 577 | 5 986 |
 | + | Compte financier * | 0 | 0 | 0 | 1 176 | 3 979 | 327 | 153 | 1 503 | 4 133 |
 | gestion FEAD | Budget initial | 0 | 600 | 600 | 0 | 0 | 0 | 0 | 600 | 600 |

@@ -3224,8 +3224,8 @@ En fin d’année 2024, la trésorerie finale s’élève à 10 932 266 €, soi
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1111&1111N°1 : |  | 3 046 | 650 | 700 | 25 | 25 | 0 | 0 | 3 721 | 3 771 |
-| Assurer le recrutement élèves magistrats |  | 2 474 | 669 | 663 | 25 | 25 | 0 | 0 | 3 168 | 3 163 |
+| 1111&1111N°1 : Assurer le recrutement élèves magistrats | Budget initial | 3 046 | 650 | 700 | 25 | 25 | 0 | 0 | 3 721 | 3 771 |
+| + | Compte financier * | 2 474 | 669 | 663 | 25 | 25 | 0 | 0 | 3 168 | 3 163 |
 | 1111N°2 : Assurer la formation initiale des élèves magistrats | Budget initial | 9 758 | 5 812 | 5 862 | 0 | 0 | 0 | 0 | 15 570 | 15 620 |
 | + | Compte financier * | 10 044 | 5 908 | 5 896 | 0 | 0 | 0 | 0 | 15 952 | 15 940 |
 | N°3 : Assurer la formation continue des magistrats français | Budget initial | 4 959 | 1 496 | 1 446 | 0 | 0 | 0 | 0 | 6 455 | 6 405 |

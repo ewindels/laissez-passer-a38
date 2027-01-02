@@ -2650,19 +2650,19 @@ Avertissement
 | 102 - Formation initiale et continue de niveau master | Budget initial 2017 | 28 808 | 3 577 | 3 577 |  |  | 155 | 287 | 32 540 | 32 672 |
 | + | Compte de résultat 2017 (1) | 31 924 | 4 143 | 3 826 |  |  |  |  | 36 067 | 35 750 |
 | 103 - Formation initiale et continue de niveau doctorat |  |  |  |  |  |  |  |  |  |  |
-| 105 - Bibliothèque et documentation |  | 4 | 283 | 291 | 0 |  | 60 | 59 | 347 | 354 |
-| 106 - Recherche sciences de la vie, biotechnologie et santé |  | 3 | 324 | 279 |  |  | 73 | 97 | 400 | 379 |
-| 111 - Recherche science de l'homme |  | 25 | 137 | 106 |  |  |  |  | 162 | 131 |
+| 105 - Bibliothèque et documentation | Compte de résultat 2017 (1) | 4 | 283 | 291 | 0 |  | 60 | 59 | 347 | 354 |
+| 106 - Recherche sciences de la vie, biotechnologie et santé | Compte de résultat 2017 (1) | 3 | 324 | 279 |  |  | 73 | 97 | 400 | 379 |
+| 111 - Recherche science de l'homme | Compte de résultat 2017 (1) | 25 | 137 | 106 |  |  |  |  | 162 | 131 |
 | 112 - Recherche transversale | Budget initial 2017 | 7 623 | 2 968 | 2 968 |  |  | 289 | 289 | 10 880 | 10 880 |
 | + | Compte de résultat 2017 (1) | 4 758 | 1 171 | 985 |  |  | 8 | 9 | 5 937 | 5 752 |
-| 113 - Diffusion des savoirs et musées : |  | 1 539 |  |  |  |  |  |  | 1 539 | 1 539 |
-| Expertise et valorisation |  | 717 | 993 | 780 |  |  | 271 | 267 | 1 981 | 1 764 |
+| 113 - Diffusion des savoirs et musées : Expertise et valorisation | Budget initial 2017 | 1 539 |  |  |  |  |  |  | 1 539 | 1 539 |
+| + | Compte de résultat 2017 (1) | 717 | 993 | 780 |  |  | 271 | 267 | 1 981 | 1 764 |
 | 114 - Immobilier dont activité hôtellerie et restauration | Budget initial 2017 | 1 230 | 2 496 | 2 496 |  |  | 1 296 | 519 | 5 022 | 4 245 |
 | + | Compte de résultat 2017 (1) | 1 166 | 1 415 | 1 345 |  |  | 424 | 339 | 3 005 | 2 850 |
 | 115 - Pilotage et support yc programmes à l'international et partenariats | Budget initial 2017 | 6 938 | 3 776 | 3 776 |  |  | 873 | 904 | 11 587 | 11 618 |
 | + | Compte de résultat 2017 (1) | 7 007 | 4 311 | 3 944 |  |  | 161 | 150 | 11 479 | 11 101 |
-| 201 - Aides directes aux étudiants |  |  | 176 | 176 |  |  |  |  | 176 | 176 |
-| 202 - Aides indirectes aux étudiants |  | 10 | 56 | 36 |  |  |  |  | 66 | 46 |
+| 201 - Aides directes aux étudiants | Compte de résultat 2017 (1) |  | 176 | 176 |  |  |  |  | 176 | 176 |
+| 202 - Aides indirectes aux étudiants | Compte de résultat 2017 (1) | 10 | 56 | 36 |  |  |  |  | 66 | 46 |
 | 203 - Santé des étudiants, associations sportives et culturelles |  |  |  |  |  |  |  |  |  |  |
 | Budget initial 2017 |  | 46 138 | 12 817 | 12 817 |  |  | 2 613 | 1 999 | 61 568 | 60 954 |
 | Compte financier 2017 (1) |  | 45 614 | 13 009 | 11 768 | 0 |  | 997 | 921 | 59 620 | 58 303 |

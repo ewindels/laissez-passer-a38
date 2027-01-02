@@ -4801,8 +4801,8 @@ Avertissement
 | + | Compte de résultat 2018 (1) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 105 Bibliothèques et documentation | Budget initial 2018 | 3 575 | 22 691 | 56 390 | 0 | 0 | 818 | 1 038 | 27 084 | 61 003 |
 | + | Compte de résultat 2018 (1) | 3 497 | 25 826 | 58 907 | 0 | 0 | 4 562 | 5 442 | 33 885 | 67 846 |
-| 106 Recherche universitaire en sciences de la vie, biotechnologies et santé |  | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 112 Recherche universitaire interdisciplinaire et transversale |  | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 106 Recherche universitaire en sciences de la vie, biotechnologies et santé | Budget initial 2018 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 112 Recherche universitaire interdisciplinaire et transversale | Budget initial 2018 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 113 Diffusion des savoirs et musées | Budget initial 2018 | 118 | 72 | 72 | 0 | 0 | 10 | 10 | 200 | 200 |
 | + | Compte de résultat 2018 (1) | 104 | 82 | 82 | 0 | 0 | 11 | 11 | 197 | 197 |
 | 114 Immobilier | Budget initial 2018 | 980 | 51 917 | 103 864 | 0 | 0 | 10 675 | 13 722 | 63 572 | 118 566 |

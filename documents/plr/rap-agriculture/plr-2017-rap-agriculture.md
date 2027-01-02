@@ -3639,16 +3639,16 @@ Avertissement
 | + | Compte de résultat 2017 (1) | 0 | 427 | 419 | 0 | 0 | 0 | 0 | 427 | 419 |
 | 02 - FORMATION | Budget initial 2017 | 0 | 853 | 1 027 | 0 | 0 | 0 | 0 | 853 | 1 027 |
 | + | Compte de résultat 2017 (1) | 0 | 870 | 823 | 0 | 0 | 21 | 21 | 891 | 844 |
-| 03 - RECHERCHE DEVELOPPEMENT |  | 0 | 2 166 | 1 575 | 0 | 0 | 0 | 0 | 2 166 | 1 575 |
-| › TRANSFERT DE CONNAISSANCES |  | 0 | 2 066 | 1 414 | 0 | 0 | 0 | 0 | 2 066 | 1 414 |
+| 03 - RECHERCHE DEVELOPPEMENT TRANSFERT DE CONNAISSANCES | Budget initial 2017 | 0 | 2 166 | 1 575 | 0 | 0 | 0 | 0 | 2 166 | 1 575 |
+| + | Compte de résultat 2017 (1) | 0 | 2 066 | 1 414 | 0 | 0 | 0 | 0 | 2 066 | 1 414 |
 | 04 - SPORT ET HAUT NIVEAU | Budget initial 2017 | 0 | 636 | 648 | 0 | 0 | 0 | 0 | 636 | 648 |
 | + | Compte de résultat 2017 (1) | 0 | 584 | 581 | 0 | 0 | 0 | 0 | 584 | 581 |
 | 05 - TRACABILITE ET IDENTIFICATION | Budget initial 2017 | 0 | 3 893 | 4 191 | 0 | 0 | 0 | 0 | 3 893 | 4 191 |
 | + | Compte de résultat 2017 (1) | 0 | 3 755 | 3 825 | 0 | 0 | 0 | 0 | 3 755 | 3 825 |
-| 06 - VALORISATION DU PATRIMOINE |  | 0 | 930 | 977 | 0 | 0 | 0 | 0 | 930 | 977 |
-| MATERIEL ET IMMATERIEL |  | 0 | 1 337 | 977 | 0 | 0 | 203 | 170 | 1 540 | 1 147 |
-| 07 - ACHAT ET ENTRETIEN DES |  | 0 | 972 | 1 034 | 0 | 0 | 350 | 350 | 1 322 | 1 384 |
-| CHEVAUX |  | 0 | 1 022 | 991 | 0 | 0 | 343 | 334 | 1 365 | 1 325 |
+| 06 - VALORISATION DU PATRIMOINE MATERIEL ET IMMATERIEL | Budget initial 2017 | 0 | 930 | 977 | 0 | 0 | 0 | 0 | 930 | 977 |
+| + | Compte de résultat 2017 (1) | 0 | 1 337 | 977 | 0 | 0 | 203 | 170 | 1 540 | 1 147 |
+| 07 - ACHAT ET ENTRETIEN DES CHEVAUX | Budget initial 2017 | 0 | 972 | 1 034 | 0 | 0 | 350 | 350 | 1 322 | 1 384 |
+| + | Compte de résultat 2017 (1) | 0 | 1 022 | 991 | 0 | 0 | 343 | 334 | 1 365 | 1 325 |
 | 08 - IMMOBILIER | Budget initial 2017 | 0 | 1 977 | 2 063 | 0 | 0 | 2 732 | 2 046 | 4 709 | 4 109 |
 | + | Compte de résultat 2017 (1) | 0 | 2 117 | 2 079 | 0 | 0 | 644 | 578 | 2 761 | 2 657 |
 | 09 - RESSOURCES HUMAINES | Budget initial 2017 | 47 499 | 2 923 | 2 838 | 0 | 0 | 0 | 0 | 50 422 | 50 337 |

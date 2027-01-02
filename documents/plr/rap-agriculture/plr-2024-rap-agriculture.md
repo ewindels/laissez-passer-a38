@@ -3576,17 +3576,16 @@ Elle est alimentée à hauteur de 254,8 M€ par des crédits gérés en compte 
 | + | Compte financier * | 0 | 0 | 0 | 0 | 0 | 333 | 313 | 333 | 313 |
 | 12- Adaptation des filières 149-21 | Budget initial | 0 | 0 | 0 | 29 207 | 20 631 | 0 | 0 | 29 207 | 20 631 |
 | + | Compte financier * | 0 | 0 | 0 | 24 120 | 21 357 | 0 | 0 | 24 120 | 21 357 |
-| 13- Gestion de crise |  | 0 | 0 | 0 | 3 000 | 43 000 | 0 | 0 | 3 000 | 43 000 |
-| 149-22 |  | 0 | 0 | 0 | 3 087 | 41 639 | 0 | 0 | 3 087 | 41 639 |
+| 13- Gestion de crise 149-22 | Budget initial | 0 | 0 | 0 | 3 000 | 43 000 | 0 | 0 | 3 000 | 43 000 |
+| + | Compte financier * | 0 | 0 | 0 | 3 087 | 41 639 | 0 | 0 | 3 087 | 41 639 |
 | 14- Appui au renouvellement et à la modernisation 149-23 | Budget initial | 0 | 33 | 33 | 0 | 0 | 0 | 0 | 33 | 33 |
 | + | Compte financier * | 0 | 32 | 28 | 0 | 0 | 0 | 0 | 32 | 28 |
 | 15- Gestion durable des pêches et aquaculture 205-07 | Budget initial | 0 | 100 | 150 | 15 453 | 15 186 | 0 | 0 | 15 553 | 15 336 |
 | + | Compte financier * | 0 | 320 | 162 | 25 328 | 24 752 | 0 | 0 | 25 649 | 24 914 |
 | 16- FEAMPA | Budget initial | 0 | 653 | 680 | 222 550 | 40 000 | 0 | 0 | 223 203 | 40 680 |
 | + | Compte financier * | 0 | 136 | 108 | 29 622 | 9 577 | 0 | 0 | 29 758 | 9 685 |
-| 17- Développement et transfert en agriculture - | Budget initial | 0 | 0 | 0 | 0 | 419 | 0 | 0 | 0 | 419 |
+| 17- Développement et transfert en agriculture - 775 | Budget initial | 0 | 0 | 0 | 0 | 419 | 0 | 0 | 0 | 419 |
 | + | Compte financier * | 0 | 0 | 0 | 0 | 241 | 0 | 0 | 0 | 241 |
-| 775 |  |  |  |  |  |  |  |  |  |  |
 | › 18- Recherche appliquée et innovation en agriculture - 776 | Budget initial | 0 | 0 | 0 | 22 500 | 26 875 | 0 | 0 | 22 500 | 26 875 |
 | + | Compte financier * | 0 | 0 | 0 | 35 141 | 14 459 | 0 | 0 | 35 141 | 14 459 |
 | › 20- FSE+ (inclusion sociale et protection des personnes - 304) | Budget initial | 0 | 0 | 0 | 106 664 | 118 563 | 0 | 0 | 106 664 | 118 563 |

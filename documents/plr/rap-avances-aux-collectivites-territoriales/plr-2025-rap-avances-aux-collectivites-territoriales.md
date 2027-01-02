@@ -144,8 +144,8 @@ Le compte de concours financiers « Avances aux collectivités territoriales »,
 | --- | --- | --- | --- | --- | --- |
 | Section : Avances aux collectivités et établissements publics, et aux collectivités régies par l’article 74 de la Constitution | Prévision LFI |  | 206 000 000 | 206 000 000 | -206 000 000 |
 | + | Exécution | 154 000 000 | 0 | 0 | \+154 000 000 |
-| 832 - Avances aux collectivités et établissements publics, à la |  |  | 206 000 000 | 206 000 000 |  |
-| Nouvelle-Calédonie et aux collectivités régies par l’article 74 de la Constitution |  |  | 0 | 0 |  |
+| 832 - Avances aux collectivités et établissements publics, à la Nouvelle-Calédonie et aux collectivités régies par l’article 74 de la Constitution | Prévision LFI |  | 206 000 000 | 206 000 000 |  |
+| + | Exécution |  | 0 | 0 |  |
 | Section : Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | Prévision LFI | 133 724 525 070 | 134 087 586 081 | 134 087 586 081 | -363 061 011 |
 | + | Exécution | 130 042 719 986 | 129 938 149 244 | 129 938 149 244 | \+104 570 742 |
 | 833 - Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | Prévision LFI |  | 134 087 586 081 | 134 087 586 081 |  |

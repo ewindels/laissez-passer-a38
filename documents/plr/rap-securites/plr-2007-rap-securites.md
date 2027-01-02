@@ -349,7 +349,8 @@ Aux premiers rangs des priorités gouvernementales, l’amélioration de la séc
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | Prévision LFI 2007 | 874 305 268 | 90 945 392 | 14 000 000 |  | 979 250 660 | 988 650 660 |
 | + |  | Consommation 2007 | 991 547 583 | 73 226 454 | 12 080 831 |  | 1 076 854 868 |  |
-| 02 | Sécurité et paix publiques |  | 2 448 443 504 2437 939 571 | 131 281 993 112 481 172 | 15 120 400 |  | 2 579 725 497 2 565 541 143 | 2 579 725 497 |
+| 02 | Sécurité et paix publiques | Prévision LFI 2007 | 2 448 443 504 | 131 281 993 |  |  | 2 579 725 497 | 2 579 725 497 |
+| + |  | Consommation 2007 | 2437 939 571 | 112 481 172 | 15 120 400 |  | 2 565 541 143 |  |
 | 03 | Sécurité routière | Prévision LFI 2007 | 522 965 463 | 32 520 540 |  | 4 000 | 555 490 003 | 555 490 003 |
 | + |  | Consommation 2007 | 471 814 456 | 25 003 897 | 2 978 369 |  | 499 796 722 |  |
 | 04 | Police des étrangers et sûreté des transports internationaux | Prévision LFI 2007 | 508 600 510 | 140 618 110 | 24 621 000 |  | 673 839 620 | 673 839 620 |

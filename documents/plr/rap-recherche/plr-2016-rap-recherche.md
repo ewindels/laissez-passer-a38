@@ -5175,7 +5175,7 @@ Avertissement
 | + | Compte de résultat 2016 (1) | 12 029 | 3 435 | 3 601 |  |  | 742 | 858 | 16 206 | 16 488 |
 | 108 Recherche universitaire en physique, chimie et sciences de l'ingénieur | Budget initial 2016 | 24 935 | 7 175 | 7 106 |  |  | 5 293 | 5 357 | 37 403 | 37 398 |
 | + | Compte de résultat 2016 (1) | 23 661 | 6 146 | 6 303 |  |  | 5 676 | 6 602 | 35 483 | 36 566 |
-| 109 Recherche universitaire en physique nuclaire et des hautes énergies |  | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 109 Recherche universitaire en physique nuclaire et des hautes énergies | Budget initial 2016 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 110 Recherche universitaire en sciences de la terre, de l'univers et de l'environnement | Budget initial 2016 | 24 321 | 18 282 | 16 774 |  |  | 8 268 | 8 199 | 50 871 | 49 294 |
 | + | Compte de résultat 2016 (1) | 23 078 | 15 661 | 14 878 |  |  | 8 866 | 10 104 | 47 605 | 48 060 |
 | 111 Recherche universitaire en sciences de l'homme et de la société | Budget initial 2016 | 108 562 | 29 978 | 27 024 |  |  | 1 942 | 1 906 | 140 482 | 137 492 |
@@ -5194,7 +5194,7 @@ Avertissement
 | + | Compte de résultat 2016 (1) | 286 | 435 | 451 |  |  | 16 | 18 | 737 | 755 |
 | 203 Santé des étudiants | Budget initial 2016 | 1 719 | 1 107 | 1 227 |  |  | 1 435 | 1 394 | 4 261 | 4 340 |
 | + | Compte de résultat 2016 (1) | 1 631 | 948 | 1 088 |  |  | 1 539 | 1 717 | 4 118 | 4 436 |
-| Destinations autres programmes |  | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Destinations autres programmes | Budget initial 2016 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Budget initial 2016 |  | 770 407 | 388 588 | 336 658 | 0 | 0 | 301 722 | 140 535 | 1 460 717 | 1 247 600 |
 | Compte financier 2016 (1) |  | 731 045 | 332 886 | 298 606 |  |  | 323 544 | 173 196 | 1 387 475 | 1 202 847 |
 <!-- /tableau -->

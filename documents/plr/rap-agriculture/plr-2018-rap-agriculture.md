@@ -3787,16 +3787,16 @@ Avertissement
 | + | Compte de résultat 2018 (1) | 0 | 388 | 354 | 0 | 0 | 0 | 0 | 388 | 354 |
 | 02 - FORMATION | Budget initial 2018 | 0 | 999 | 999 | 0 | 0 | 0 | 0 | 999 | 999 |
 | + | Compte de résultat 2018 (1) | 0 | 1 008 | 972 | 0 | 0 | 9 | 8 | 1 017 | 980 |
-| 03 - RECHERCHE DEVELOPPEMENT |  | 0 | 1 693 | 1 711 | 0 | 0 | 0 | 0 | 1 693 | 1 711 |
-| TRANSFERT DE CONNAISSANCES |  | 0 | 1 456 | 1 380 | 0 | 0 | 11 | 11 | 1 467 | 1 391 |
+| 03 - RECHERCHE DEVELOPPEMENT TRANSFERT DE CONNAISSANCES | Budget initial 2018 | 0 | 1 693 | 1 711 | 0 | 0 | 0 | 0 | 1 693 | 1 711 |
+| + | Compte de résultat 2018 (1) | 0 | 1 456 | 1 380 | 0 | 0 | 11 | 11 | 1 467 | 1 391 |
 | 04 - SPORT ET HAUT NIVEAU | Budget initial 2018 | 0 | 480 | 480 | 0 | 0 | 0 | 0 | 480 | 480 |
 | + | Compte de résultat 2018 (1) | 0 | 345 | 322 | 0 | 0 | 4 | 0 | 349 | 322 |
 | 05 - TRACABILITE ET IDENTIFICATION | Budget initial 2018 | 0 | 4 098 | 4 098 | 0 | 0 | 0 | 0 | 4 098 | 4 098 |
 | + | Compte de résultat 2018 (1) | 0 | 3 939 | 3 847 | 0 | 0 | 0 | 0 | 3 939 | 3 847 |
-| 06 - VALORISATION DU PATRIMOINE |  | 0 | 1 105 | 1 105 | 0 | 0 | 478 | 478 | 1 583 | 1 583 |
-| MATERIEL ET IMMATERIEL |  | 0 | 1 100 | 1 166 | 0 | 0 | 259 | 156 | 1 359 | 1 322 |
-| 07 - ACHAT ET ENTRETIEN DES |  | 0 | 907 | 908 | 0 | 0 | 350 | 350 | 1 257 | 1 258 |
-| CHEVAUX |  | 0 | 948 | 948 | 0 | 0 | 356 | 355 | 1 304 | 1 303 |
+| 06 - VALORISATION DU PATRIMOINE MATERIEL ET IMMATERIEL | Budget initial 2018 | 0 | 1 105 | 1 105 | 0 | 0 | 478 | 478 | 1 583 | 1 583 |
+| + | Compte de résultat 2018 (1) | 0 | 1 100 | 1 166 | 0 | 0 | 259 | 156 | 1 359 | 1 322 |
+| 07 - ACHAT ET ENTRETIEN DES CHEVAUX | Budget initial 2018 | 0 | 907 | 908 | 0 | 0 | 350 | 350 | 1 257 | 1 258 |
+| + | Compte de résultat 2018 (1) | 0 | 948 | 948 | 0 | 0 | 356 | 355 | 1 304 | 1 303 |
 | 08 - IMMOBILIER | Budget initial 2018 | 0 | 1 873 | 1 907 | 0 | 0 | 2 488 | 2 300 | 4 361 | 4 207 |
 | + | Compte de résultat 2018 (1) | 0 | 2 284 | 2 209 | 0 | 0 | 1 268 | 772 | 3 552 | 2 981 |
 | 09 - RESSOURCES HUMAINES | Budget initial 2018 | 45 751 | 2 351 | 2 351 | 0 | 0 | 0 | 0 | 48 102 | 48 102 |

@@ -5113,7 +5113,7 @@ Avertissement
 | + | Compte de résultat 2017 (1) | 13 396 | 3 627 | 3 177 |  |  | 347 | 312 | 17 370 | 16 885 |
 | 108 Recherche universitaire en physique, chimie et sciences de l'ingénieur | Budget initial 2017 | 25 715 | 5 618 | 5 486 |  |  | 4 252 | 4 252 | 35 585 | 35 453 |
 | + | Compte de résultat 2017 (1) | 24 822 | 5 417 | 4 721 |  |  | 2 666 | 2 399 | 32 905 | 31 942 |
-| 09 Recherche universitaire en physique nuclaire et des hautes énergies |  | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 109 Recherche universitaire en physique nuclaire et des hautes énergies | Budget initial 2017 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 110 Recherche universitaire en sciences de la terre, de l'univers et de l'environnement | Budget initial 2017 | 14 346 | 10 795 | 10 767 |  |  | 5 206 | 5 179 | 30 347 | 30 292 |
 | + | Compte de résultat 2017 (1) | 13 848 | 10 407 | 9 266 |  |  | 3 264 | 2 922 | 27 519 | 26 036 |
 | 111 Recherche universitaire en sciences de l'homme et de la société | Budget initial 2017 | 108 798 | 25 884 | 27 457 |  |  | 1 569 | 1 283 | 136 251 | 137 538 |
@@ -5132,7 +5132,7 @@ Avertissement
 | + | Compte de résultat 2017 (1) | 13 613 | 4 439 | 3 963 |  |  | 4 891 | 1 665 | 22 943 | 19 241 |
 | 203 Santé des étudiants | Budget initial 2017 | 1 453 | 1 190 | 1 181 |  |  | 231 | 247 | 2 874 | 2 881 |
 | + | Compte de résultat 2017 (1) | 1 402 | 1 147 | 1 017 |  |  | 145 | 139 | 2 694 | 2 558 |
-| Destinations autres programmes |  | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Destinations autres programmes | Budget initial 2017 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Budget initial 2017 |  | 776 662 | 360 247 | 335 144 | 0 | 0 | 128 588 | 172 166 | 1 265 497 | 1 283 972 |
 | Compte financier 2017 (1) |  | 749 707 | 347 303 | 288 424 |  |  | 80 610 | 97 143 | 1 177 620 | 1 135 274 |
 <!-- /tableau -->
@@ -5352,8 +5352,8 @@ Avertissement
 | + | Compte de résultat 2017 (1) | 452 |  |  |  |  |  |  | 452 | 452 |
 | 105 Bibliothèques et documentation | Budget initial 2017 | 3 608 | 23 594 | 54 903 |  |  | 13 254 | 16 102 | 40 456 | 74 613 |
 | + | Compte de résultat 2017 (1) | 3 254 | 24 115 | 49 661 |  |  | 11 632 | 10 829 | 39 001 | 63 744 |
-| 106 Recherche universitaire en sciences de la vie, biotechnologies et santé |  | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 112 Recherche universitaire interdisciplinaire et transversale |  | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 106 Recherche universitaire en sciences de la vie, biotechnologies et santé | Budget initial 2017 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 112 Recherche universitaire interdisciplinaire et transversale | Budget initial 2017 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 113 Diffusion des savoirs et musées | Budget initial 2017 | 113 | 74 | 74 |  |  | 10 | 10 | 197 | 197 |
 | + | Compte de résultat 2017 (1) | 102 | 76 | 67 |  |  | 9 | 7 | 187 | 176 |
 | 114 Immobilier | Budget initial 2017 | 1 024 | 59 189 | 96 031 |  |  | 22 443 | 19 079 | 82 656 | 116 134 |
@@ -5743,7 +5743,7 @@ Avertissement
 | + | Compte de résultat 2017 (1) | 795 | 0 | 348 |  |  |  |  | 795 | 1 143 |
 | 108 Recherche universitaire en physique, chimie et sciences pour l'ingénieur | Budget initial 2017 | 2 148 | 1 566 | 1 566 |  |  | 1 194 | 1 194 | 4 908 | 4 908 |
 | + | Compte de résultat 2017 (1) | 1 981 | 1 112 | 814 |  |  | 779 | 944 | 3 872 | 3 739 |
-| 109 Recherche universitaire en physique nucléaire et des hautes énergies |  | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 109 Recherche universitaire en physique nucléaire et des hautes énergies | Budget initial 2017 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 110 Recherche universitaire en sciences de la terre, de l'univers et de l'environnement | Budget initial 2017 | 1 026 | 2 299 | 1 449 |  |  | 20 | 20 | 3 345 | 2 495 |
 | + | Compte de résultat 2017 (1) | 946 | 1 632 | 753 |  |  | 13 | 16 | 2 591 | 1 715 |
 | 111 Recherche universitaire en sciences de l'homme et de la société | Budget initial 2017 | 4 205 | 1 150 | 1 112 |  |  | 8 | 8 | 5 363 | 5 325 |

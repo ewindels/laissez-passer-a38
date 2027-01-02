@@ -16618,7 +16618,8 @@ Certaines dépenses telles celles relevant du budget du Médiateur national de l
 | + | Consommation 2019 |  | 62 613 832 |  | 62 613 832 |
 | 06 – Médiateur de l'énergie | Prévision LFI 2019 |  | 5 000 000 | 5 000 000 | 5 000 000 |
 | + | Consommation 2019 |  | 4 850 000 |  | 4 850 000 |
-| 07 – Fermeture de la centrale de Fessenheim 91 000 000 |  |  |  | 91 000 000 | 91 000 000 0 |
+| 07 – Fermeture de la centrale de Fessenheim | Prévision LFI 2019 | 91 000 000 |  | 91 000 000 | 91 000 000 |
+| + | Consommation 2019 |  |  |  | 0 |
 | 08 – Contentieux | Prévision LFI 2019 |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  | 0 |
 | Total des CP prévus en LFI |  | 105 381 597 | 3 213 978 941 | 3 319 360 538 | 3 319 360 538 |

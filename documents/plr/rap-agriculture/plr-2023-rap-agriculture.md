@@ -2965,8 +2965,8 @@ L’établissement génère une trésorerie de 886,8 M€ très supérieure aux 
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Adaptation des filières - |  | 0 | 0 | 0 | 24 657 | 27 516 | 0 | 0 | 24 657 | 27 516 |
-| 149-21 |  | 0 | 0 | 0 | 16 265 | 18 194 | 0 | 0 | 16 265 | 18 194 |
+| Adaptation des filières - 149-21 | Budget initial | 0 | 0 | 0 | 24 657 | 27 516 | 0 | 0 | 24 657 | 27 516 |
+| + | Compte financier * | 0 | 0 | 0 | 16 265 | 18 194 | 0 | 0 | 16 265 | 18 194 |
 | Appui au renouvellement et à la modernisation 149-23 | Budget initial | 0 | 146 | 170 | 0 | 0 | 0 | 0 | 146 | 170 |
 | + | Compte financier * | 0 | 113 | 108 | 0 | 0 | 0 | 0 | 113 | 108 |
 | AT-FEAD | Budget initial | 0 | 400 | 400 | 0 | 0 | 0 | 0 | 400 | 400 |
@@ -2975,9 +2975,8 @@ L’établissement génère une trésorerie de 886,8 M€ très supérieure aux 
 | + | Compte financier * | 0 | 934 | 934 | 0 | 0 | 0 | 0 | 934 | 934 |
 | Coopération ex Adecia | Budget initial | 300 | 0 | 0 | 1 600 | 1 600 | 0 | 0 | 1 900 | 1 900 |
 | + | Compte financier * | 102 | 0 | 0 | 597 | 597 | 0 | 0 | 699 | 699 |
-| Développement et transfert en agriculture - | Budget initial | 0 | 0 | 0 | 0 | 1 470 | 0 | 0 | 0 | 1 470 |
+| Développement et transfert en agriculture - 775 | Budget initial | 0 | 0 | 0 | 0 | 1 470 | 0 | 0 | 0 | 1 470 |
 | + | Compte financier * | 0 | 0 | 0 | 0 | 464 | 0 | 0 | 0 | 464 |
-| 775 |  |  |  |  |  |  |  |  |  |  |
 | › equarissage | Budget initial | 0 | 4 000 | 4 000 | 0 | 0 | 0 | 0 | 4 000 | 4 000 |
 | + | Compte financier * | 0 | 4 487 | 4 762 | 0 | 0 | 0 | 0 | 4 487 | 4 762 |
 | › expadon | Budget initial | 0 | 1 350 | 1 350 | 0 | 0 | 2 100 | 2 100 | 3 450 | 3 450 |

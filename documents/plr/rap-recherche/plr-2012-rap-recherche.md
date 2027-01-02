@@ -7410,7 +7410,10 @@ Subventions Etat
 | + | Consommation | 1 432 | 1 265 |  | 28 | 2 725 |
 | 114 - Immobilier | Prévision | 2 022 | 3 257 |  | 16 149 | 21 428 |
 | + | Consommation | 2 496 | 3 372 |  | 10 487 | 16 355 |
-| 115 - Pilotage et animation du programme de l’établissement Total des crédits prévus Total des crédits consommés |  | 2 168 3 051 21 540 23 028 | 1 426 1 629 8 467 8 666 |  | 128 294 17 034 11 264 | 3 722 4 974 47 041 42 958 |
+| 115 - Pilotage et animation du programme de l’établissement | Prévision | 2 168 | 1 426 |  | 128 | 3 722 |
+| + | Consommation | 3 051 | 1 629 |  | 294 | 4 974 |
+| Total des crédits prévus |  | 21 540 | 8 467 |  | 17 034 | 47 041 |
+| Total des crédits consommés |  | 23 028 | 8 666 |  | 11 264 | 42 958 |
 <!-- /tableau -->
 
 <!-- p. 162 -->
