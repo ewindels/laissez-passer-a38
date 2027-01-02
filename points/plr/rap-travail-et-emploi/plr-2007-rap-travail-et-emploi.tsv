@@ -380,6 +380,7 @@ p020-t255	*:4			titre:t6
 p020-t255	*:5			etape:lfi
 p020-t255	0:*			action:p133-01
 p020-t255	1:*			action:p133-01 etape:execution
+p020-t255	2:*			action:p133-01 etape:execution programme:p133 sous-action:p133-01-01
 p020-t255	3:*			sous-action:p133-01-02
 p020-t255	4:*			etape:execution sous-action:p133-01-02
 p020-t255	5:*			action:p133-02
@@ -393,6 +394,8 @@ p020-t255	0:6	546090000		etape:lfi fonds-de-concours:inclus
 p020-t255	1:3	10280927		
 p020-t255	1:4	581506498		
 p020-t255	1:6	591787425		
+p020-t255	2:4	0		
+p020-t255	2:6	0		
 p020-t255	3:3	7842000		etape:lfi
 p020-t255	3:4	538248000		etape:lfi
 p020-t255	3:5	546090000		

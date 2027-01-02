@@ -17479,7 +17479,7 @@ La production de biométhane injecté dans un réseau de gaz naturel a fortement
 | + | Consommation 2020 |  | 0 |
 | › 15.03 – Compléments de prix liés à l'accès régulé à l'électricité nucléaire historique | Prévision LFI 2020 | 0 | 0 |
 | + | Consommation 2020 |  | 0 |
-| Total des AE prévues en LFI |  |  | 0 0 |
+| Total des AE prévues en LFI |  | 0 | 0 |
 | Total des AE consommées |  |  | 0 |
 <!-- /tableau -->
 

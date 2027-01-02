@@ -1472,27 +1472,31 @@ p214-t361	7:4	0
 p214-t361	7:5	0		
 p214-t638	*			budget:budget-general exercice:2019 grandeur:cp maquette:2020 mission:cohesion-des-territoires unite:euro
 p214-t638	*:2			titre:t3
-p214-t638	*:3			etape:execution titre:t5
+p214-t638	*:3			titre:t5
 p214-t638	*:4			titre:t6
 p214-t638	*:5			etape:lfi
 p214-t638	0:*			action:p162-02
-p214-t638	1:*			action:p162-02
+p214-t638	1:*			action:p162-02 etape:execution
 p214-t638	2:*			action:p162-04
 p214-t638	3:*			action:p162-04 etape:execution
 p214-t638	4:*			action:p162-06
 p214-t638	5:*			action:p162-06 etape:execution
 p214-t638	6:*			action:p162-08
-p214-t638	7:*			action:p162-08
+p214-t638	7:*			action:p162-08 etape:execution
 p214-t638	8:*			action:p162-09
 p214-t638	9:*			action:p162-09 etape:execution
+p214-t638	10:*			action:p162-10 programme:p162
+p214-t638	12:*			action:p162-11 programme:p162
+p214-t638	14:*			programme:p162
+p214-t638	15:*			etape:execution programme:p162
 p214-t638	0:2	1264000		etape:lfi
 p214-t638	0:4	519340		etape:lfi
 p214-t638	0:5	1783340		
 p214-t638	0:6	1783340		etape:lfi fonds-de-concours:inclus
-p214-t638	1:2	1088310		etape:execution
+p214-t638	1:2	1088310		
 p214-t638	1:3	-62		
-p214-t638	1:4	6367026		etape:execution
-p214-t638	1:6	7455275		etape:execution
+p214-t638	1:4	6367026		
+p214-t638	1:6	7455275		
 p214-t638	2:4	17833407		etape:lfi
 p214-t638	2:5	17833407		
 p214-t638	2:6	37833407		etape:lfi fonds-de-concours:inclus
@@ -1509,16 +1513,31 @@ p214-t638	6:2	996097		etape:lfi
 p214-t638	6:4	985393		etape:lfi
 p214-t638	6:5	1981490		
 p214-t638	6:6	1981490		etape:lfi fonds-de-concours:inclus
-p214-t638	7:2	1330842		etape:execution
+p214-t638	7:2	1330842		
 p214-t638	7:3	15376		
-p214-t638	7:4	957293		etape:execution
-p214-t638	7:6	2303511		etape:execution
+p214-t638	7:4	957293		
+p214-t638	7:6	2303511		
 p214-t638	8:4	2476863		etape:lfi
 p214-t638	8:5	2476863		
 p214-t638	8:6	2476863		etape:lfi fonds-de-concours:inclus
 p214-t638	9:2	134950		
 p214-t638	9:4	2129586		
 p214-t638	9:6	2264535		
+p214-t638	10:5	0		
+p214-t638	10:6	0		etape:lfi fonds-de-concours:inclus
+p214-t638	11:6	0		action:p162-10 etape:execution programme:p162
+p214-t638	12:5	0		
+p214-t638	12:6	0		etape:lfi fonds-de-concours:inclus
+p214-t638	13:6	0		action:p162-11 etape:execution programme:p162
+p214-t638	14:2	2260097		etape:lfi
+p214-t638	14:3	0		etape:lfi
+p214-t638	14:4	23409348		etape:lfi
+p214-t638	14:5	25669445		
+p214-t638	14:6	45669445		etape:lfi fonds-de-concours:inclus
+p214-t638	15:2	4062615		
+p214-t638	15:3	15315		
+p214-t638	15:4	43339286		
+p214-t638	15:6	47417215		
 p218-t272	*			budget:budget-general exercice:2020 mission:cohesion-des-territoires unite:euro
 p218-t272	*:2			grandeur:ae programme:p162 titre:t2
 p218-t272	*:3			grandeur:ae titre:hors-t2

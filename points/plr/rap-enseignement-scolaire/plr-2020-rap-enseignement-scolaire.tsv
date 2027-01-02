@@ -932,8 +932,11 @@ p047-t638	6:*			action:p140-04
 p047-t638	7:*			action:p140-04 etape:execution
 p047-t638	8:*			action:p140-05
 p047-t638	9:*			action:p140-05 etape:execution
+p047-t638	10:*			action:p140-06
+p047-t638	11:*			action:p140-06 etape:execution
 p047-t638	12:*			action:p140-07
 p047-t638	13:*			action:p140-07 etape:execution
+p047-t638	15:*			etape:execution
 p047-t638	0:2	5385324164		etape:lfi
 p047-t638	0:3	726202		etape:lfi
 p047-t638	0:5	5386050366		
@@ -972,11 +975,28 @@ p047-t638	8:5	1898186061
 p047-t638	8:6	1898186061		etape:lfi fonds-de-concours:inclus
 p047-t638	9:2	1807620176		
 p047-t638	9:6	1807620176		
+p047-t638	10:2	1310799215		etape:lfi
+p047-t638	10:3	7734536		etape:lfi
+p047-t638	10:5	1318533751		
+p047-t638	10:6	1318703751		etape:lfi fonds-de-concours:inclus
+p047-t638	11:2	1241296427		
+p047-t638	11:3	6976928		
+p047-t638	11:4	17909		
+p047-t638	11:6	1248291264		
 p047-t638	12:2	98124311		etape:lfi
 p047-t638	12:5	98124311		
 p047-t638	12:6	98124311		etape:lfi fonds-de-concours:inclus
 p047-t638	13:2	95506618		
 p047-t638	13:6	95506618		
+p047-t638	14:2	22501332725		etape:lfi
+p047-t638	14:3	33876767		etape:lfi
+p047-t638	14:4	7433160		etape:lfi
+p047-t638	14:5	22542642652		
+p047-t638	14:6	22542812652		etape:lfi fonds-de-concours:inclus
+p047-t638	15:2	22499002024		
+p047-t638	15:3	30023875		
+p047-t638	15:4	20325931		
+p047-t638	15:6	22549351830		
 p051-t272	*			budget:budget-general exercice:2020 programme:p140 unite:euro
 p051-t272	*:2			grandeur:ae titre:t2
 p051-t272	*:3			grandeur:ae titre:hors-t2

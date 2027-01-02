@@ -1283,6 +1283,7 @@ p166-t467	2:*			action:p111-02
 p166-t467	3:*			action:p111-02 etape:execution
 p166-t467	4:*			action:p111-03
 p166-t467	5:*			action:p111-03
+p166-t467	6:*			action:p111-05 etape:execution programme:p111
 p166-t467	7:*			programme:p111
 p166-t467	8:*			programme:p111
 p166-t467	0:2	19629400		etape:lfi
@@ -1307,6 +1308,8 @@ p166-t467	5:2	2105856		etape:execution
 p166-t467	5:3	334124		
 p166-t467	5:4	35714652		etape:execution
 p166-t467	5:6	38154632		etape:execution
+p166-t467	6:4	0		
+p166-t467	6:6	0		
 p166-t467	7:2	29496591		etape:lfi
 p166-t467	7:4	52141500		etape:lfi
 p166-t467	7:5	81638091		

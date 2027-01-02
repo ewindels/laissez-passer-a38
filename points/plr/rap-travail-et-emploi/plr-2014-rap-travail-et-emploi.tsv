@@ -1180,6 +1180,7 @@ p161-t255	2:*			action:p111-02
 p161-t255	3:*			action:p111-02 etape:execution
 p161-t255	4:*			action:p111-03
 p161-t255	5:*			action:p111-03
+p161-t255	6:*			action:p111-05 etape:execution programme:p111
 p161-t255	7:*			programme:p111
 p161-t255	8:*			programme:p111
 p161-t255	0:2	20030000		etape:lfi
@@ -1204,6 +1205,8 @@ p161-t255	5:2	278059		etape:execution
 p161-t255	5:3	179894		
 p161-t255	5:4	2818961		etape:execution
 p161-t255	5:6	3276914		etape:execution
+p161-t255	6:4	0		
+p161-t255	6:6	0		
 p161-t255	7:2	61135757		etape:lfi
 p161-t255	7:4	17433900		etape:lfi
 p161-t255	7:5	78569657		
