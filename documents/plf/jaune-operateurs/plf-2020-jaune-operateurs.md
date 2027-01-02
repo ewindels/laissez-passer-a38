@@ -1232,8 +1232,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 135 000 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières | 173 000 | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 1 785 700 | Total des ressources | 982 000 |
-|  |  | Diminution du fonds de roulement | 803 700 |
+| Total des emplois | 1 785 700 | Total des ressources | 982 000 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 803 700 |
 <!-- /tableau -->
 
 ### DÉPENSES PAR DESTINATION
@@ -1294,8 +1294,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 487 | Total des ressources | 207 |
-|  |  | Diminution du fonds de roulement | 280 |
+| Total des emplois | 487 | Total des ressources | 207 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 280 |
 <!-- /tableau -->
 
 <!-- p. 51 -->
@@ -1384,8 +1384,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières | 500 | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 17 445 | Total des ressources | 7 500 |
-|  |  | Diminution du fonds de roulement | 9 945 |
+| Total des emplois | 17 445 | Total des ressources | 7 500 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 9 945 |
 <!-- /tableau -->
 
 <!-- p. 53 -->
@@ -1483,8 +1483,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 2 377 |
 |  |  | Autres ressources : | 2 290 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 19 800 | Total des ressources | 10 712 |
-|  |  | Diminution du fonds de roulement | 9 088 |
+| Total des emplois | 19 800 | Total des ressources | 10 712 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 9 088 |
 <!-- /tableau -->
 
 <!-- p. 55 -->
@@ -1576,8 +1576,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 5 450 |
 |  |  | Autres ressources : | 10 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 40 406 | Total des ressources | 26 437 |
-|  |  | Diminution du fonds de roulement | 13 969 |
+| Total des emplois | 40 406 | Total des ressources | 26 437 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 13 969 |
 <!-- /tableau -->
 
 <!-- p. 57 -->
@@ -1666,8 +1666,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières | 328 | Augmentation des dettes financières | 50 |
-| Total des emplois Augmentation au fonds de roulement | 5 528 | Total des ressources | 4 500 |
-|  |  | Diminution du fonds de roulement | 1 028 |
+| Total des emplois | 5 528 | Total des ressources | 4 500 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 1 028 |
 <!-- /tableau -->
 
 ### DÉPENSES PAR DESTINATION
@@ -1720,8 +1720,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 200 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières | 3 300 000 |
-| Total des emplois Augmentation au fonds de roulement | 3 407 514 | Total des ressources | 3 300 200 |
-|  |  | Diminution du fonds de roulement | 107 314 |
+| Total des emplois | 3 407 514 | Total des ressources | 3 300 200 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 107 314 |
 <!-- /tableau -->
 
 <!-- p. 60 -->
@@ -1819,8 +1819,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 3 164 |
 |  |  | Autres ressources : | 3 276 |
 | Remboursement des dettes financières | 1 300 | Augmentation des dettes financières | 140 |
-| Total des emplois Augmentation au fonds de roulement | 21 629 | Total des ressources | 15 731 |
-|  |  | Diminution du fonds de roulement | 5 898 |
+| Total des emplois | 21 629 | Total des ressources | 15 731 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 5 898 |
 <!-- /tableau -->
 
 <!-- p. 62 -->
@@ -1911,7 +1911,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 249 | Total des ressources Diminution du fonds de roulement | 249 |
+| Total des emplois | 249 | Total des ressources |  |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 249 |
 <!-- /tableau -->
 
 <!-- p. 64 -->
@@ -1997,8 +1998,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 3 190 | Total des ressources | 1 000 |
-|  |  | Diminution du fonds de roulement | 2 190 |
+| Total des emplois | 3 190 | Total des ressources | 1 000 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 2 190 |
 <!-- /tableau -->
 
 <!-- tableau id=p065-t629 pages=65 -->
@@ -2092,8 +2093,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 18 179 | Total des ressources Diminution du fonds de roulement | 19 763 |
-| Augmentation au fonds de roulement | 1 584 |  |  |
+| Total des emplois | 18 179 | Total des ressources | 19 763 |
+| Augmentation au fonds de roulement | 1 584 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p067-t629 pages=67 -->
@@ -2186,8 +2187,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 2 205 | Total des ressources | 729 |
-|  |  | Diminution du fonds de roulement | 1 476 |
+| Total des emplois | 2 205 | Total des ressources | 729 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 1 476 |
 <!-- /tableau -->
 
 <!-- tableau id=p069-t629 pages=69 -->
@@ -2277,8 +2278,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 13 999 | Total des ressources Diminution du fonds de roulement | 17 588 |
-| Augmentation au fonds de roulement | 3 589 |  |  |
+| Total des emplois | 13 999 | Total des ressources | 17 588 |
+| Augmentation au fonds de roulement | 3 589 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p071-t629 pages=71 -->
@@ -2368,8 +2369,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 20 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 13 099 | Total des ressources | 306 |
-|  |  | Diminution du fonds de roulement | 12 793 |
+| Total des emplois | 13 099 | Total des ressources | 306 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 12 793 |
 <!-- /tableau -->
 
 <!-- tableau id=p073-t629 pages=73 -->
@@ -2462,8 +2463,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 642 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières | 8 165 | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 36 265 | Total des ressources | 30 597 |
-|  |  | Diminution du fonds de roulement | 5 668 |
+| Total des emplois | 36 265 | Total des ressources | 30 597 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 5 668 |
 <!-- /tableau -->
 
 ### DÉPENSES PAR DESTINATION
@@ -2520,8 +2521,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 10 595 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 33 325 | Total des ressources Diminution du fonds de roulement | 41 896 |
-| Augmentation au fonds de roulement | 8 571 |  |  |
+| Total des emplois | 33 325 | Total des ressources | 41 896 |
+| Augmentation au fonds de roulement | 8 571 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 77 -->
@@ -2610,8 +2611,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 880 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 3 092 | Total des ressources | 2 479 |
-|  |  | Diminution du fonds de roulement | 613 |
+| Total des emplois | 3 092 | Total des ressources | 2 479 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 613 |
 <!-- /tableau -->
 
 <!-- p. 79 -->
@@ -2701,8 +2702,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 154 | Total des ressources Diminution du fonds de roulement | 167 |
-| Augmentation au fonds de roulement | 13 |  |  |
+| Total des emplois | 154 | Total des ressources | 167 |
+| Augmentation au fonds de roulement | 13 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 81 -->
@@ -2790,8 +2791,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 2 144 | Total des ressources | 919 |
-|  |  | Diminution du fonds de roulement | 1 225 |
+| Total des emplois | 2 144 | Total des ressources | 919 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 1 225 |
 <!-- /tableau -->
 
 <!-- tableau id=p082-t641 pages=82 -->
@@ -2883,8 +2884,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières | 347 | Augmentation des dettes financières |  |
-| Total des emplois | 20 959 | Total des ressources Diminution du fonds de roulement | 26 353 |
-| Augmentation au fonds de roulement | 5 394 |  |  |
+| Total des emplois | 20 959 | Total des ressources | 26 353 |
+| Augmentation au fonds de roulement | 5 394 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 ### INFOMA - INSTITUT NATIONAL DE FORMATION DES PERSONNELS DU MINISTÈRE DE L'AGRICULTURE
@@ -2923,8 +2924,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 311 | Total des ressources | 64 |
-|  |  | Diminution du fonds de roulement | 247 |
+| Total des emplois | 311 | Total des ressources | 64 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 247 |
 <!-- /tableau -->
 
 <!-- tableau id=p085-t629 pages=85 -->
@@ -3014,8 +3015,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 1 |
 |  |  | Autres ressources : | 11 050 |
 | Remboursement des dettes financières | 15 | Augmentation des dettes financières | 10 |
-| Total des emplois Augmentation au fonds de roulement | 49 587 | Total des ressources | 48 637 |
-|  |  | Diminution du fonds de roulement | 950 |
+| Total des emplois | 49 587 | Total des ressources | 48 637 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 950 |
 <!-- /tableau -->
 
 <!-- tableau id=p087-t629 pages=87 -->
@@ -3103,8 +3104,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 20 | Total des ressources Diminution du fonds de roulement | 7 309 |
-| Augmentation au fonds de roulement | 7 289 |  |  |
+| Total des emplois | 20 | Total des ressources | 7 309 |
+| Augmentation au fonds de roulement | 7 289 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p089-t629 pages=89 -->
@@ -3191,8 +3192,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 890 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières | 20 | Augmentation des dettes financières | 33 020 |
-| Total des emplois | 65 003 | Total des ressources Diminution du fonds de roulement | 68 003 |
-| Augmentation au fonds de roulement | 3 000 |  |  |
+| Total des emplois | 65 003 | Total des ressources | 68 003 |
+| Augmentation au fonds de roulement | 3 000 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p091-t629 pages=91 -->
@@ -3285,7 +3286,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 4 617 | Total des ressources Diminution du fonds de roulement | 4 617 |
+| Total des emplois | 4 617 | Total des ressources |  |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 4 617 |
 <!-- /tableau -->
 
 <!-- tableau id=p093-t629 pages=93 -->
@@ -3380,8 +3382,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 5 000 | Total des ressources | 3 466 |
-|  |  | Diminution du fonds de roulement | 1 534 |
+| Total des emplois | 5 000 | Total des ressources | 3 466 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 1 534 |
 <!-- /tableau -->
 
 <!-- tableau id=p095-t629 pages=95 -->
@@ -3473,8 +3475,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 22 310 | Total des ressources | 15 221 |
-|  |  | Diminution du fonds de roulement | 7 089 |
+| Total des emplois | 22 310 | Total des ressources | 15 221 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 7 089 |
 <!-- /tableau -->
 
 <!-- tableau id=p097-t629 pages=97 -->
@@ -3573,8 +3575,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 16 327 |
 |  |  | Autres ressources : | 134 |
 | Remboursement des dettes financières | 663 | Augmentation des dettes financières | 807 |
-| Total des emplois Augmentation au fonds de roulement | 69 594 | Total des ressources | 46 229 |
-|  |  | Diminution du fonds de roulement | 23 365 |
+| Total des emplois | 69 594 | Total des ressources | 46 229 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 23 365 |
 <!-- /tableau -->
 
 <!-- tableau id=p099-t629 pages=99 -->
@@ -3670,8 +3672,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 6 375 |
 |  |  | Autres ressources : | 2 390 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 15 494 | Total des ressources Diminution du fonds de roulement | 15 823 |
-| Augmentation au fonds de roulement | 329 |  |  |
+| Total des emplois | 15 494 | Total des ressources | 15 823 |
+| Augmentation au fonds de roulement | 329 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 ### DÉPENSES PAR DESTINATION
@@ -3726,8 +3728,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 38 230 |
 |  |  | Autres ressources : | 320 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 155 170 | Total des ressources | 144 876 |
-|  |  | Diminution du fonds de roulement | 10 294 |
+| Total des emplois | 155 170 | Total des ressources | 144 876 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 10 294 |
 <!-- /tableau -->
 
 <!-- tableau id=p102-t629 pages=102 -->
@@ -3822,7 +3824,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 1 829 | Total des ressources Diminution du fonds de roulement | 1 829 |
+| Total des emplois | 1 829 | Total des ressources |  |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 1 829 |
 <!-- /tableau -->
 
 <!-- tableau id=p104-t629 pages=104 -->
@@ -3914,8 +3917,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 100 | Total des ressources Diminution du fonds de roulement | 182 |
-| Augmentation au fonds de roulement | 82 |  |  |
+| Total des emplois | 100 | Total des ressources | 182 |
+| Augmentation au fonds de roulement | 82 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 ### DÉPENSES PAR DESTINATION
@@ -3966,8 +3969,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 2 575 |
 |  |  | Autres ressources : | 235 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 53 693 | Total des ressources | 31 264 |
-|  |  | Diminution du fonds de roulement | 22 429 |
+| Total des emplois | 53 693 | Total des ressources | 31 264 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 22 429 |
 <!-- /tableau -->
 
 <!-- tableau id=p107-t629 pages=107 -->
@@ -4064,8 +4067,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 300 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 11 000 | Total des ressources | 8 737 |
-|  |  | Diminution du fonds de roulement | 2 263 |
+| Total des emplois | 11 000 | Total des ressources | 8 737 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 2 263 |
 <!-- /tableau -->
 
 <!-- tableau id=p109-t629 pages=109 -->
@@ -4157,8 +4160,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 75 | Total des ressources | 40 |
-|  |  | Diminution du fonds de roulement | 35 |
+| Total des emplois | 75 | Total des ressources | 40 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 35 |
 <!-- /tableau -->
 
 ### DÉPENSES PAR DESTINATION
@@ -4209,8 +4212,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 45 863 |
 |  |  | Autres ressources : | 90 |
 | Remboursement des dettes financières | 17 363 | Augmentation des dettes financières | 163 640 |
-| Total des emplois | 256 290 | Total des ressources Diminution du fonds de roulement | 278 926 |
-| Augmentation au fonds de roulement | 22 636 |  |  |
+| Total des emplois | 256 290 | Total des ressources | 278 926 |
+| Augmentation au fonds de roulement | 22 636 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 113 -->
@@ -4316,7 +4319,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 2 764 | Total des ressources Diminution du fonds de roulement | 2 764 |
+| Total des emplois | 2 764 | Total des ressources |  |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 2 764 |
 <!-- /tableau -->
 
 <!-- tableau id=p115-t341 pages=115 -->
@@ -4411,8 +4415,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 124 770 |
 |  |  | Autres ressources : | 2 395 |
 | Remboursement des dettes financières | 9 019 | Augmentation des dettes financières | 128 472 |
-| Total des emplois Augmentation au fonds de roulement | 342 017 | Total des ressources | 308 684 |
-|  |  | Diminution du fonds de roulement | 33 333 |
+| Total des emplois | 342 017 | Total des ressources | 308 684 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 33 333 |
 <!-- /tableau -->
 
 <!-- tableau id=p117-t341 pages=117 -->
@@ -4518,8 +4522,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières | 6 | Augmentation des dettes financières |  |
-| Total des emplois | 8 403 | Total des ressources Diminution du fonds de roulement | 8 827 |
-| Augmentation au fonds de roulement | 424 |  |  |
+| Total des emplois | 8 403 | Total des ressources | 8 827 |
+| Augmentation au fonds de roulement | 424 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 120 -->
@@ -4609,8 +4613,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 495 |
 |  |  | Autres ressources : | 13 726 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 51 986 | Total des ressources | 41 318 |
-|  |  | Diminution du fonds de roulement | 10 668 |
+| Total des emplois | 51 986 | Total des ressources | 41 318 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 10 668 |
 <!-- /tableau -->
 
 <!-- p. 122 -->
@@ -4703,8 +4707,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières | 8 175 | Augmentation des dettes financières | 4 900 |
-| Total des emplois Augmentation au fonds de roulement | 56 906 | Total des ressources | 29 778 |
-|  |  | Diminution du fonds de roulement | 27 128 |
+| Total des emplois | 56 906 | Total des ressources | 29 778 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 27 128 |
 <!-- /tableau -->
 
 <!-- p. 124 -->
@@ -4790,8 +4794,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 1 914 | Total des ressources | 1 247 |
-|  |  | Diminution du fonds de roulement | 667 |
+| Total des emplois | 1 914 | Total des ressources | 1 247 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 667 |
 <!-- /tableau -->
 
 <!-- p. 126 -->
@@ -4880,8 +4884,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 66 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 251 | Total des ressources Diminution du fonds de roulement | 304 |
-| Augmentation au fonds de roulement | 53 |  |  |
+| Total des emplois | 251 | Total des ressources | 304 |
+| Augmentation au fonds de roulement | 53 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p127-t629 pages=127 -->
@@ -4973,8 +4977,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 94 | Total des ressources | 57 |
-|  |  | Diminution du fonds de roulement | 37 |
+| Total des emplois | 94 | Total des ressources | 57 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 37 |
 <!-- /tableau -->
 
 <!-- tableau id=p129-t629 pages=129 -->
@@ -5056,13 +5060,15 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 - **Titre** : TABLEAU DE FINANCEMENT ABRÉGÉ
 - **Unité** : (en milliers d'euros)
 
-| Emplois › Insuffisance d'autofinancement | Budget Initial 2019 | Ressources › Capacité d'autofinancement | Budget Initial 2019 |
+| Emplois | Budget Initial 2019 | Ressources | Budget Initial 2019 |
 | --- | --- | --- | --- |
+| Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
 | Investissements | 2 931 | Financement de l'actif par l'État (dotation en fonds propres) | 2 719 |
 |  |  | Financement de l'actif par des tiers autres que l'État | 212 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 2 931 | Total des ressources Diminution du fonds de roulement | 2 931 |
+| Total des emplois | 2 931 | Total des ressources | 2 931 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 ### DÉPENSES PAR DESTINATION
@@ -5113,8 +5119,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 2 724 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 5 767 | Total des ressources Diminution du fonds de roulement | 19 854 |
-| Augmentation au fonds de roulement | 14 087 |  |  |
+| Total des emplois | 5 767 | Total des ressources | 19 854 |
+| Augmentation au fonds de roulement | 14 087 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p132-t629 pages=132 -->
@@ -5206,8 +5212,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 4 628 | Total des ressources | 1 621 |
-|  |  | Diminution du fonds de roulement | 3 007 |
+| Total des emplois | 4 628 | Total des ressources | 1 621 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 3 007 |
 <!-- /tableau -->
 
 <!-- tableau id=p134-t629 pages=134 -->
@@ -5300,8 +5306,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 10 | Total des ressources Diminution du fonds de roulement | 20 |
-| Augmentation au fonds de roulement | 10 |  |  |
+| Total des emplois | 10 | Total des ressources | 20 |
+| Augmentation au fonds de roulement | 10 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p136-t629 pages=136 -->
@@ -5386,8 +5392,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 100 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 3 536 | Total des ressources | 1 090 |
-|  |  | Diminution du fonds de roulement | 2 446 |
+| Total des emplois | 3 536 | Total des ressources | 1 090 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 2 446 |
 <!-- /tableau -->
 
 <!-- tableau id=p138-t629 pages=138 -->
@@ -5498,8 +5504,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 50 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières | 25 | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 6 247 | Total des ressources | 1 863 |
-|  |  | Diminution du fonds de roulement | 4 384 |
+| Total des emplois | 6 247 | Total des ressources | 1 863 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 4 384 |
 <!-- /tableau -->
 
 <!-- p. 141 -->
@@ -5593,8 +5599,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 20 416 |
 | Remboursement des dettes financières | 1 250 | Augmentation des dettes financières |  |
-| Total des emplois | 40 332 | Total des ressources Diminution du fonds de roulement | 41 090 |
-| Augmentation au fonds de roulement | 758 |  |  |
+| Total des emplois | 40 332 | Total des ressources | 41 090 |
+| Augmentation au fonds de roulement | 758 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 ### DÉPENSES PAR DESTINATION
@@ -5649,8 +5655,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 12 000 |
 |  |  | Autres ressources : | 1 500 |
 | Remboursement des dettes financières | 25 | Augmentation des dettes financières | 150 |
-| Total des emplois | 64 027 | Total des ressources Diminution du fonds de roulement | 77 207 |
-| Augmentation au fonds de roulement | 13 180 |  |  |
+| Total des emplois | 64 027 | Total des ressources | 77 207 |
+| Augmentation au fonds de roulement | 13 180 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 144 -->
@@ -5742,7 +5748,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 5 423 | Total des ressources Diminution du fonds de roulement | 5 423 |
+| Total des emplois | 5 423 | Total des ressources |  |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 5 423 |
 <!-- /tableau -->
 
 <!-- p. 146 -->
@@ -5827,11 +5834,12 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 | Emplois | Budget Initial 2019 | Ressources | Budget Initial 2019 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
-| › |  | Financement de l'actif par des tiers autres que l'État |  |
-| › |  | Autres ressources : |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
+|  |  | Financement de l'actif par des tiers autres que l'État |  |
+|  |  | Autres ressources : |  |
+| Remboursement des dettes financières |  | Augmentation des dettes financières |  |
+| Total des emplois |  | Total des ressources |  |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 148 -->
@@ -5896,8 +5904,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 186 | Total des ressources Diminution du fonds de roulement | 272 |
-| Augmentation au fonds de roulement | 86 |  |  |
+| Total des emplois | 186 | Total des ressources | 272 |
+| Augmentation au fonds de roulement | 86 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 ### DÉPENSES PAR DESTINATION
@@ -5948,8 +5956,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 177 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 5 754 | Total des ressources | 3 299 |
-|  |  | Diminution du fonds de roulement | 2 455 |
+| Total des emplois | 5 754 | Total des ressources | 3 299 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 2 455 |
 <!-- /tableau -->
 
 <!-- p. 151 -->
@@ -6035,11 +6043,12 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 | Emplois | Budget Initial 2019 | Ressources | Budget Initial 2019 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
-| › |  | Financement de l'actif par des tiers autres que l'État |  |
-| › |  | Autres ressources : |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
+|  |  | Financement de l'actif par des tiers autres que l'État |  |
+|  |  | Autres ressources : |  |
+| Remboursement des dettes financières |  | Augmentation des dettes financières |  |
+| Total des emplois |  | Total des ressources |  |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 ### CIRAD - CENTRE DE COOPÉRATION INTERNATIONALE EN RECHERCHE AGRONOMIQUE POUR LE DÉVELOPPEMENT
@@ -6078,8 +6087,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 4 575 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 13 195 | Total des ressources | 6 075 |
-|  |  | Diminution du fonds de roulement | 7 120 |
+| Total des emplois | 13 195 | Total des ressources | 6 075 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 7 120 |
 <!-- /tableau -->
 
 ### DÉPENSES PAR DESTINATION
@@ -6134,8 +6143,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 180 | Total des ressources Diminution du fonds de roulement | 621 |
-| Augmentation au fonds de roulement | 441 |  |  |
+| Total des emplois | 180 | Total des ressources | 621 |
+| Augmentation au fonds de roulement | 441 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p154-t629 pages=154 -->
@@ -6206,8 +6215,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 3 686 | Total des ressources | 1 555 |
-|  |  | Diminution du fonds de roulement | 2 131 |
+| Total des emplois | 3 686 | Total des ressources | 1 555 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 2 131 |
 <!-- /tableau -->
 
 <!-- tableau id=p156-t341 pages=156 -->
@@ -6294,8 +6303,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 255 280 |
 | Remboursement des dettes financières | 10 000 | Augmentation des dettes financières | 10 000 |
-| Total des emplois Augmentation au fonds de roulement | 384 679 | Total des ressources | 265 280 |
-|  |  | Diminution du fonds de roulement | 119 399 |
+| Total des emplois | 384 679 | Total des ressources | 265 280 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 119 399 |
 <!-- /tableau -->
 
 <!-- p. 158 -->
@@ -6389,8 +6398,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 340 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières | 84 | Augmentation des dettes financières | 55 |
-| Total des emplois Augmentation au fonds de roulement | 2 025 | Total des ressources | 740 |
-|  |  | Diminution du fonds de roulement | 1 285 |
+| Total des emplois | 2 025 | Total des ressources | 740 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 1 285 |
 <!-- /tableau -->
 
 <!-- p. 160 -->
@@ -6480,8 +6489,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 683 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 23 778 | Total des ressources | 5 428 |
-|  |  | Diminution du fonds de roulement | 18 350 |
+| Total des emplois | 23 778 | Total des ressources | 5 428 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 18 350 |
 <!-- /tableau -->
 
 <!-- p. 162 -->
@@ -6573,8 +6582,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 1 750 |
 | Remboursement des dettes financières | 800 | Augmentation des dettes financières | 2 300 |
-| Total des emplois | 6 216 | Total des ressources Diminution du fonds de roulement | 9 798 |
-| Augmentation au fonds de roulement | 3 582 |  |  |
+| Total des emplois | 6 216 | Total des ressources | 9 798 |
+| Augmentation au fonds de roulement | 3 582 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 164 -->
@@ -6675,8 +6684,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 1 823 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 10 833 | Total des ressources | 9 751 |
-|  |  | Diminution du fonds de roulement | 1 082 |
+| Total des emplois | 10 833 | Total des ressources | 9 751 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 1 082 |
 <!-- /tableau -->
 
 <!-- tableau id=p166-t341 pages=166 -->
@@ -6769,8 +6778,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 1 116 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 3 876 | Total des ressources | 2 642 |
-|  |  | Diminution du fonds de roulement | 1 234 |
+| Total des emplois | 3 876 | Total des ressources | 2 642 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 1 234 |
 <!-- /tableau -->
 
 <!-- p. 168 -->
@@ -6860,11 +6869,12 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 | Emplois | Budget Initial 2019 | Ressources | Budget Initial 2019 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
-| › |  | Financement de l'actif par des tiers autres que l'État |  |
-| › |  | Autres ressources : |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
+|  |  | Financement de l'actif par des tiers autres que l'État |  |
+|  |  | Autres ressources : |  |
+| Remboursement des dettes financières |  | Augmentation des dettes financières |  |
+| Total des emplois |  | Total des ressources |  |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 170 -->
@@ -6925,11 +6935,12 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 | Emplois | Budget Initial 2019 | Ressources | Budget Initial 2019 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
-| › |  | Financement de l'actif par des tiers autres que l'État |  |
-| › |  | Autres ressources : |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
+|  |  | Financement de l'actif par des tiers autres que l'État |  |
+|  |  | Autres ressources : |  |
+| Remboursement des dettes financières |  | Augmentation des dettes financières |  |
+| Total des emplois |  | Total des ressources |  |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 172 -->
@@ -6994,8 +7005,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 275 | Total des ressources Diminution du fonds de roulement | 286 |
-| Augmentation au fonds de roulement | 11 |  |  |
+| Total des emplois | 275 | Total des ressources | 286 |
+| Augmentation au fonds de roulement | 11 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 174 -->
@@ -7092,8 +7103,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 114 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 9 134 | Total des ressources | 7 318 |
-|  |  | Diminution du fonds de roulement | 1 816 |
+| Total des emplois | 9 134 | Total des ressources | 7 318 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 1 816 |
 <!-- /tableau -->
 
 <!-- p. 176 -->
@@ -7182,8 +7193,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 172 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 27 909 | Total des ressources | 1 231 |
-|  |  | Diminution du fonds de roulement | 26 678 |
+| Total des emplois | 27 909 | Total des ressources | 1 231 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 26 678 |
 <!-- /tableau -->
 
 <!-- p. 178 -->
@@ -7276,8 +7287,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 2 280 |
 |  |  | Autres ressources : | 200 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 2 877 | Total des ressources Diminution du fonds de roulement | 3 724 |
-| Augmentation au fonds de roulement | 847 |  |  |
+| Total des emplois | 2 877 | Total des ressources | 3 724 |
+| Augmentation au fonds de roulement | 847 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 180 -->
@@ -7344,8 +7355,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 477 |
 |  |  | Autres ressources : | 2 701 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 21 252 | Total des ressources | 13 974 |
-|  |  | Diminution du fonds de roulement | 7 278 |
+| Total des emplois | 21 252 | Total des ressources | 13 974 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 7 278 |
 <!-- /tableau -->
 
 <!-- p. 182 -->
@@ -7440,8 +7451,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 31 583 |
 |  |  | Autres ressources : | 3 923 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 58 688 | Total des ressources Diminution du fonds de roulement | 58 719 |
-| Augmentation au fonds de roulement | 31 |  |  |
+| Total des emplois | 58 688 | Total des ressources | 58 719 |
+| Augmentation au fonds de roulement | 31 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 184 -->
@@ -7530,11 +7541,12 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 | Emplois | Budget Initial 2019 | Ressources | Budget Initial 2019 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
-| › |  | Financement de l'actif par des tiers autres que l'État |  |
-| › |  | Autres ressources : |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
+|  |  | Financement de l'actif par des tiers autres que l'État |  |
+|  |  | Autres ressources : |  |
+| Remboursement des dettes financières |  | Augmentation des dettes financières |  |
+| Total des emplois |  | Total des ressources |  |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 186 -->
@@ -7599,8 +7611,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 100 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 3 604 | Total des ressources | 779 |
-|  |  | Diminution du fonds de roulement | 2 825 |
+| Total des emplois | 3 604 | Total des ressources | 779 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 2 825 |
 <!-- /tableau -->
 
 <!-- tableau id=p187-t629 pages=187 -->
@@ -7694,8 +7706,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 30 738 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 68 655 | Total des ressources | 47 915 |
-|  |  | Diminution du fonds de roulement | 20 740 |
+| Total des emplois | 68 655 | Total des ressources | 47 915 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 20 740 |
 <!-- /tableau -->
 
 <!-- tableau id=p189-t629 pages=189 -->
@@ -7782,14 +7794,15 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 - **Titre** : TABLEAU DE FINANCEMENT ABRÉGÉ
 - **Unité** : (en milliers d'euros)
 
-| Emplois › Insuffisance d'autofinancement | Budget Initial 2019 | Ressources › Capacité d'autofinancement | Budget Initial 2019 |
+| Emplois | Budget Initial 2019 | Ressources | Budget Initial 2019 |
 | --- | --- | --- | --- |
+| Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
 | Investissements | 2 248 | Financement de l'actif par l'État (dotation en fonds propres) |  |
 |  |  | Financement de l'actif par des tiers autres que l'État | 20 510 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 2 248 | Total des ressources Diminution du fonds de roulement | 20 510 |
-| Augmentation au fonds de roulement | 18 262 |  |  |
+| Total des emplois | 2 248 | Total des ressources | 20 510 |
+| Augmentation au fonds de roulement | 18 262 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 ### DÉPENSES PAR DESTINATION
@@ -7840,8 +7853,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 4 528 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 20 945 | Total des ressources | 4 543 |
-|  |  | Diminution du fonds de roulement | 16 402 |
+| Total des emplois | 20 945 | Total des ressources | 4 543 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 16 402 |
 <!-- /tableau -->
 
 <!-- tableau id=p192-t629 pages=192 -->
@@ -7935,8 +7948,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 2 250 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 16 114 | Total des ressources Diminution du fonds de roulement | 19 238 |
-| Augmentation au fonds de roulement | 3 124 |  |  |
+| Total des emplois | 16 114 | Total des ressources | 19 238 |
+| Augmentation au fonds de roulement | 3 124 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p194-t629 pages=194 -->
@@ -8027,7 +8040,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 107 644 | Total des ressources Diminution du fonds de roulement | 107 644 |
+| Total des emplois | 107 644 | Total des ressources |  |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 107 644 |
 <!-- /tableau -->
 
 <!-- tableau id=p196-t629 pages=196 -->
@@ -8114,11 +8128,12 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 | Emplois | Budget Initial 2019 | Ressources | Budget Initial 2019 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
-| › |  | Financement de l'actif par des tiers autres que l'État |  |
-| › |  | Autres ressources : |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
+|  |  | Financement de l'actif par des tiers autres que l'État |  |
+|  |  | Autres ressources : |  |
+| Remboursement des dettes financières |  | Augmentation des dettes financières |  |
+| Total des emplois |  | Total des ressources |  |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p198-t629 pages=198 -->
@@ -8183,8 +8198,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 17 400 |
 |  |  | Autres ressources : | 37 610 |
 | Remboursement des dettes financières | 60 000 | Augmentation des dettes financières | 60 000 |
-| Total des emplois Augmentation au fonds de roulement | 154 420 | Total des ressources | 138 850 |
-|  |  | Diminution du fonds de roulement | 15 570 |
+| Total des emplois | 154 420 | Total des ressources | 138 850 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 15 570 |
 <!-- /tableau -->
 
 ### CAPA - CITÉ DE L'ARCHITECTURE ET DU PATRIMOINE
@@ -8223,8 +8238,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 75 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 1 739 | Total des ressources | 947 |
-|  |  | Diminution du fonds de roulement | 792 |
+| Total des emplois | 1 739 | Total des ressources | 947 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 792 |
 <!-- /tableau -->
 
 <!-- tableau id=p201-t341 pages=201 -->
@@ -8314,8 +8329,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 4 500 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 39 000 | Total des ressources | 27 975 |
-|  |  | Diminution du fonds de roulement | 11 025 |
+| Total des emplois | 39 000 | Total des ressources | 27 975 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 11 025 |
 <!-- /tableau -->
 
 <!-- p. 203 -->
@@ -8408,8 +8423,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 360 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 18 910 | Total des ressources | 13 921 |
-|  |  | Diminution du fonds de roulement | 4 989 |
+| Total des emplois | 18 910 | Total des ressources | 13 921 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 4 989 |
 <!-- /tableau -->
 
 <!-- p. 205 -->
@@ -8498,8 +8513,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 233 | Total des ressources | 1 |
-|  |  | Diminution du fonds de roulement | 232 |
+| Total des emplois | 233 | Total des ressources | 1 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 232 |
 <!-- /tableau -->
 
 <!-- p. 207 -->
@@ -8588,11 +8603,12 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 | Emplois | Budget Initial 2019 | Ressources | Budget Initial 2019 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
-| › |  | Financement de l'actif par des tiers autres que l'État |  |
-| › |  | Autres ressources : |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
+|  |  | Financement de l'actif par des tiers autres que l'État |  |
+|  |  | Autres ressources : |  |
+| Remboursement des dettes financières |  | Augmentation des dettes financières |  |
+| Total des emplois |  | Total des ressources |  |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 209 -->
@@ -8660,8 +8676,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 2 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 4 045 | Total des ressources | 2 |
-|  |  | Diminution du fonds de roulement | 4 043 |
+| Total des emplois | 4 045 | Total des ressources | 2 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 4 043 |
 <!-- /tableau -->
 
 <!-- tableau id=p210-t629 pages=210 -->
@@ -8754,8 +8770,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 657 | Total des ressources | 310 |
-|  |  | Diminution du fonds de roulement | 347 |
+| Total des emplois | 657 | Total des ressources | 310 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 347 |
 <!-- /tableau -->
 
 <!-- tableau id=p212-t629 pages=212 -->
@@ -8844,8 +8860,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 735 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 9 551 | Total des ressources | 4 514 |
-|  |  | Diminution du fonds de roulement | 5 037 |
+| Total des emplois | 9 551 | Total des ressources | 4 514 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 5 037 |
 <!-- /tableau -->
 
 <!-- tableau id=p214-t629 pages=214 -->
@@ -8936,7 +8952,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 809 | Total des ressources Diminution du fonds de roulement | 809 |
+| Total des emplois | 809 | Total des ressources |  |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 809 |
 <!-- /tableau -->
 
 <!-- tableau id=p216-t629 pages=216 -->
@@ -9023,8 +9040,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 410 | Total des ressources Diminution du fonds de roulement | 805 |
-| Augmentation au fonds de roulement | 395 |  |  |
+| Total des emplois | 410 | Total des ressources | 805 |
+| Augmentation au fonds de roulement | 395 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p218-t629 pages=218 -->
@@ -9117,8 +9134,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières | 49 261 | Augmentation des dettes financières | 54 528 |
-| Total des emplois | 58 928 | Total des ressources Diminution du fonds de roulement | 61 611 |
-| Augmentation au fonds de roulement | 2 683 |  |  |
+| Total des emplois | 58 928 | Total des ressources | 61 611 |
+| Augmentation au fonds de roulement | 2 683 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p220-t629 pages=220 -->
@@ -9209,8 +9226,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 600 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 2 160 | Total des ressources Diminution du fonds de roulement | 2 419 |
-| Augmentation au fonds de roulement | 259 |  |  |
+| Total des emplois | 2 160 | Total des ressources | 2 419 |
+| Augmentation au fonds de roulement | 259 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p222-t629 pages=222 -->
@@ -9303,8 +9320,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 9 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 700 | Total des ressources | 261 |
-|  |  | Diminution du fonds de roulement | 439 |
+| Total des emplois | 700 | Total des ressources | 261 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 439 |
 <!-- /tableau -->
 
 <!-- tableau id=p224-t629 pages=224 -->
@@ -9397,8 +9414,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 61 | Total des ressources Diminution du fonds de roulement | 421 |
-| Augmentation au fonds de roulement | 360 |  |  |
+| Total des emplois | 61 | Total des ressources | 421 |
+| Augmentation au fonds de roulement | 360 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p226-t629 pages=226 -->
@@ -9485,8 +9502,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 474 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 1 825 | Total des ressources Diminution du fonds de roulement | 2 049 |
-| Augmentation au fonds de roulement | 224 |  |  |
+| Total des emplois | 1 825 | Total des ressources | 2 049 |
+| Augmentation au fonds de roulement | 224 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p228-t629 pages=228 -->
@@ -9579,8 +9596,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 1 153 | Total des ressources | 177 |
-|  |  | Diminution du fonds de roulement | 976 |
+| Total des emplois | 1 153 | Total des ressources | 177 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 976 |
 <!-- /tableau -->
 
 <!-- tableau id=p230-t629 pages=230 -->
@@ -9666,11 +9683,12 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 | Emplois | Budget Initial 2019 | Ressources | Budget Initial 2019 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
-| › |  | Financement de l'actif par des tiers autres que l'État |  |
-| › |  | Autres ressources : |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
+|  |  | Financement de l'actif par des tiers autres que l'État |  |
+|  |  | Autres ressources : |  |
+| Remboursement des dettes financières |  | Augmentation des dettes financières |  |
+| Total des emplois |  | Total des ressources |  |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p232-t629 pages=232 -->
@@ -9735,8 +9753,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 265 | Total des ressources Diminution du fonds de roulement | 512 |
-| Augmentation au fonds de roulement | 247 |  |  |
+| Total des emplois | 265 | Total des ressources | 512 |
+| Augmentation au fonds de roulement | 247 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p234-t341 pages=234 -->
@@ -9825,8 +9843,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières | 105 | Augmentation des dettes financières | 105 |
-| Total des emplois Augmentation au fonds de roulement | 12 997 | Total des ressources | 105 |
-|  |  | Diminution du fonds de roulement | 12 892 |
+| Total des emplois | 12 997 | Total des ressources | 105 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 12 892 |
 <!-- /tableau -->
 
 <!-- p. 236 -->
@@ -9915,8 +9933,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 680 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 2 334 | Total des ressources | 935 |
-|  |  | Diminution du fonds de roulement | 1 399 |
+| Total des emplois | 2 334 | Total des ressources | 935 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 1 399 |
 <!-- /tableau -->
 
 <!-- p. 238 -->
@@ -10006,7 +10024,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 35 | Total des ressources Diminution du fonds de roulement | 35 |
+| Total des emplois | 35 | Total des ressources |  |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 35 |
 <!-- /tableau -->
 
 <!-- p. 240 -->
@@ -10095,8 +10114,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 2 477 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 14 237 | Total des ressources | 2 477 |
-|  |  | Diminution du fonds de roulement | 11 760 |
+| Total des emplois | 14 237 | Total des ressources | 2 477 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 11 760 |
 <!-- /tableau -->
 
 <!-- p. 242 -->
@@ -10192,8 +10211,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 11 906 |
 |  |  | Autres ressources : | 8 |
 | Remboursement des dettes financières | 548 | Augmentation des dettes financières | 67 484 |
-| Total des emplois Augmentation au fonds de roulement | 106 474 | Total des ressources | 95 527 |
-|  |  | Diminution du fonds de roulement | 10 947 |
+| Total des emplois | 106 474 | Total des ressources | 95 527 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 10 947 |
 <!-- /tableau -->
 
 <!-- p. 244 -->
@@ -10286,8 +10305,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 6 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 12 256 | Total des ressources Diminution du fonds de roulement | 14 588 |
-| Augmentation au fonds de roulement | 2 332 |  |  |
+| Total des emplois | 12 256 | Total des ressources | 14 588 |
+| Augmentation au fonds de roulement | 2 332 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 246 -->
@@ -10375,11 +10394,12 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 | Emplois | Budget Initial 2019 | Ressources | Budget Initial 2019 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
-| › |  | Financement de l'actif par des tiers autres que l'État |  |
-| › |  | Autres ressources : |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
+|  |  | Financement de l'actif par des tiers autres que l'État |  |
+|  |  | Autres ressources : |  |
+| Remboursement des dettes financières |  | Augmentation des dettes financières |  |
+| Total des emplois |  | Total des ressources |  |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 248 -->
@@ -10444,8 +10464,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 71 | Total des ressources Diminution du fonds de roulement | 162 |
-| Augmentation au fonds de roulement | 91 |  |  |
+| Total des emplois | 71 | Total des ressources | 162 |
+| Augmentation au fonds de roulement | 91 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p249-t629 pages=249 -->
@@ -10533,8 +10553,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 5 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 2 604 | Total des ressources | 718 |
-|  |  | Diminution du fonds de roulement | 1 886 |
+| Total des emplois | 2 604 | Total des ressources | 718 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 1 886 |
 <!-- /tableau -->
 
 <!-- tableau id=p251-t629 pages=251 -->
@@ -10625,8 +10645,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 100 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 5 933 | Total des ressources | 5 830 |
-|  |  | Diminution du fonds de roulement | 103 |
+| Total des emplois | 5 933 | Total des ressources | 5 830 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 103 |
 <!-- /tableau -->
 
 <!-- tableau id=p253-t629 pages=253 -->
@@ -10712,11 +10732,12 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 | Emplois | Budget Initial 2019 | Ressources | Budget Initial 2019 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
-| › |  | Financement de l'actif par des tiers autres que l'État |  |
-| › |  | Autres ressources : |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
+|  |  | Financement de l'actif par des tiers autres que l'État |  |
+|  |  | Autres ressources : |  |
+| Remboursement des dettes financières |  | Augmentation des dettes financières |  |
+| Total des emplois |  | Total des ressources |  |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p255-t629 pages=255 -->
@@ -10781,8 +10802,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 980 |
 |  |  | Autres ressources : | 21 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 5 527 | Total des ressources | 2 358 |
-|  |  | Diminution du fonds de roulement | 3 169 |
+| Total des emplois | 5 527 | Total des ressources | 2 358 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 3 169 |
 <!-- /tableau -->
 
 <!-- tableau id=p257-t341 pages=257 -->
@@ -10872,7 +10893,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 3 218 | Total des ressources Diminution du fonds de roulement | 3 218 |
+| Total des emplois | 3 218 | Total des ressources |  |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 3 218 |
 <!-- /tableau -->
 
 <!-- p. 259 -->
@@ -10963,8 +10985,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 3 686 | Total des ressources | 272 |
-|  |  | Diminution du fonds de roulement | 3 414 |
+| Total des emplois | 3 686 | Total des ressources | 272 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 3 414 |
 <!-- /tableau -->
 
 <!-- p. 261 -->
@@ -11054,8 +11076,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 1 532 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières | 1 900 | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 8 106 | Total des ressources | 3 561 |
-|  |  | Diminution du fonds de roulement | 4 545 |
+| Total des emplois | 8 106 | Total des ressources | 3 561 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 4 545 |
 <!-- /tableau -->
 
 <!-- p. 263 -->
@@ -11148,8 +11170,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 7 125 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 11 271 | Total des ressources | 7 125 |
-|  |  | Diminution du fonds de roulement | 4 146 |
+| Total des emplois | 11 271 | Total des ressources | 7 125 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 4 146 |
 <!-- /tableau -->
 
 <!-- p. 265 -->
@@ -11239,8 +11261,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 5 477 | Total des ressources | 2 816 |
-|  |  | Diminution du fonds de roulement | 2 661 |
+| Total des emplois | 5 477 | Total des ressources | 2 816 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 2 661 |
 <!-- /tableau -->
 
 <!-- p. 267 -->
@@ -11331,8 +11353,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 8 |
 |  |  | Autres ressources : | 64 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 1 016 | Total des ressources Diminution du fonds de roulement | 1 242 |
-| Augmentation au fonds de roulement | 226 |  |  |
+| Total des emplois | 1 016 | Total des ressources | 1 242 |
+| Augmentation au fonds de roulement | 226 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 269 -->
@@ -11421,8 +11443,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 2 394 | Total des ressources | 1 592 |
-|  |  | Diminution du fonds de roulement | 802 |
+| Total des emplois | 2 394 | Total des ressources | 1 592 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 802 |
 <!-- /tableau -->
 
 <!-- p. 271 -->
@@ -11512,8 +11534,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 1 611 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 9 328 | Total des ressources | 8 301 |
-|  |  | Diminution du fonds de roulement | 1 027 |
+| Total des emplois | 9 328 | Total des ressources | 8 301 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 1 027 |
 <!-- /tableau -->
 
 <!-- p. 273 -->
@@ -11606,8 +11628,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 68 746 |
 |  |  | Autres ressources : | 12 728 |
 | Remboursement des dettes financières | 4 341 | Augmentation des dettes financières | 430 |
-| Total des emplois Augmentation au fonds de roulement | 184 038 | Total des ressources | 140 934 |
-|  |  | Diminution du fonds de roulement | 43 105 |
+| Total des emplois | 184 038 | Total des ressources | 140 934 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 43 105 |
 <!-- /tableau -->
 
 <!-- p. 275 -->
@@ -11716,8 +11738,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 149 300 | Total des ressources Diminution du fonds de roulement | 152 200 |
-| Augmentation au fonds de roulement | 2 900 |  |  |
+| Total des emplois | 149 300 | Total des ressources | 152 200 |
+| Augmentation au fonds de roulement | 2 900 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 ### DÉPENSES PAR DESTINATION
@@ -11764,11 +11786,12 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 | Emplois | Budget Initial 2019 | Ressources | Budget Initial 2019 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
-| › |  | Financement de l'actif par des tiers autres que l'État |  |
-| › |  | Autres ressources : |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
+|  |  | Financement de l'actif par des tiers autres que l'État |  |
+|  |  | Autres ressources : |  |
+| Remboursement des dettes financières |  | Augmentation des dettes financières |  |
+| Total des emplois |  | Total des ressources |  |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 ### DÉPENSES PAR DESTINATION
@@ -11824,8 +11847,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 1 301 | Total des ressources | 24 |
-|  |  | Diminution du fonds de roulement | 1 277 |
+| Total des emplois | 1 301 | Total des ressources | 24 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 1 277 |
 <!-- /tableau -->
 
 <!-- tableau id=p279-t366 pages=279 -->
@@ -11910,11 +11933,12 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 | Emplois | Budget Initial 2019 | Ressources | Budget Initial 2019 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
-| › |  | Financement de l'actif par des tiers autres que l'État |  |
-| › |  | Autres ressources : |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
+|  |  | Financement de l'actif par des tiers autres que l'État |  |
+|  |  | Autres ressources : |  |
+| Remboursement des dettes financières |  | Augmentation des dettes financières |  |
+| Total des emplois |  | Total des ressources |  |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 281 -->
@@ -11978,11 +12002,12 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 | Emplois | Budget Initial 2019 | Ressources | Budget Initial 2019 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
-| › |  | Financement de l'actif par des tiers autres que l'État |  |
-| › |  | Autres ressources : |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
+|  |  | Financement de l'actif par des tiers autres que l'État |  |
+|  |  | Autres ressources : |  |
+| Remboursement des dettes financières |  | Augmentation des dettes financières |  |
+| Total des emplois |  | Total des ressources |  |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p282-t629 pages=282 -->
@@ -12047,7 +12072,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 760 | Total des ressources Diminution du fonds de roulement | 760 |
+| Total des emplois | 760 | Total des ressources | 760 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p284-t341 pages=284 -->
@@ -12127,8 +12153,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 6 708 | Total des ressources Diminution du fonds de roulement | 10 363 |
-| Augmentation au fonds de roulement | 3 655 |  |  |
+| Total des emplois | 6 708 | Total des ressources | 10 363 |
+| Augmentation au fonds de roulement | 3 655 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 286 -->
@@ -12216,8 +12242,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 1 455 | Total des ressources | 368 |
-|  |  | Diminution du fonds de roulement | 1 087 |
+| Total des emplois | 1 455 | Total des ressources | 368 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 1 087 |
 <!-- /tableau -->
 
 <!-- p. 288 -->
@@ -12283,7 +12309,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 8 300 | Total des ressources Diminution du fonds de roulement | 8 300 |
+| Total des emplois | 8 300 | Total des ressources | 8 300 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 290 -->
@@ -12380,8 +12407,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 640 | Total des ressources Diminution du fonds de roulement | 2 632 |
-| Augmentation au fonds de roulement | 1 992 |  |  |
+| Total des emplois | 640 | Total des ressources | 2 632 |
+| Augmentation au fonds de roulement | 1 992 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 292 -->
@@ -12471,8 +12498,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 82 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 1 903 | Total des ressources | 82 |
-|  |  | Diminution du fonds de roulement | 1 821 |
+| Total des emplois | 1 903 | Total des ressources | 82 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 1 821 |
 <!-- /tableau -->
 
 <!-- p. 294 -->
@@ -12561,8 +12588,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 50 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 14 994 | Total des ressources | 50 |
-|  |  | Diminution du fonds de roulement | 14 944 |
+| Total des emplois | 14 994 | Total des ressources | 50 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 14 944 |
 <!-- /tableau -->
 
 <!-- tableau id=p295-t629 pages=295 -->
@@ -12651,11 +12678,12 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 | Emplois | Budget Initial 2019 | Ressources | Budget Initial 2019 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
-| › |  | Financement de l'actif par des tiers autres que l'État |  |
-| › |  | Autres ressources : |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
+|  |  | Financement de l'actif par des tiers autres que l'État |  |
+|  |  | Autres ressources : |  |
+| Remboursement des dettes financières |  | Augmentation des dettes financières |  |
+| Total des emplois |  | Total des ressources |  |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p297-t629 pages=297 -->
@@ -12720,8 +12748,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 1 115 | Total des ressources | 1 110 |
-|  |  | Diminution du fonds de roulement | 5 |
+| Total des emplois | 1 115 | Total des ressources | 1 110 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 5 |
 <!-- /tableau -->
 
 <!-- tableau id=p299-t341 pages=299 -->
@@ -12809,8 +12837,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 200 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 1 838 | Total des ressources Diminution du fonds de roulement | 4 195 |
-| Augmentation au fonds de roulement | 2 357 |  |  |
+| Total des emplois | 1 838 | Total des ressources | 4 195 |
+| Augmentation au fonds de roulement | 2 357 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 301 -->
@@ -12895,11 +12923,12 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 | Emplois | Budget Initial 2019 | Ressources | Budget Initial 2019 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
-| › |  | Financement de l'actif par des tiers autres que l'État |  |
-| › |  | Autres ressources : |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
+|  |  | Financement de l'actif par des tiers autres que l'État |  |
+|  |  | Autres ressources : |  |
+| Remboursement des dettes financières |  | Augmentation des dettes financières |  |
+| Total des emplois |  | Total des ressources |  |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 ### ECPAD - ETABLISSEMENT DE COMMUNICATION ET DE PRODUCTION AUDIOVISUELLE DE LA DÉFENSE
@@ -12938,8 +12967,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 4 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 5 640 | Total des ressources | 2 321 |
-|  |  | Diminution du fonds de roulement | 3 319 |
+| Total des emplois | 5 640 | Total des ressources | 2 321 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 3 319 |
 <!-- /tableau -->
 
 <!-- tableau id=p303-t629 pages=303 -->
@@ -13031,8 +13060,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 3 651 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 6 563 | Total des ressources | 5 049 |
-|  |  | Diminution du fonds de roulement | 1 514 |
+| Total des emplois | 6 563 | Total des ressources | 5 049 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 1 514 |
 <!-- /tableau -->
 
 ### INSEP - INSTITUT NATIONAL DU SPORT, DE L'EXPERTISE ET DE LA PERFORMANCE
@@ -13071,8 +13100,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 3 737 | Total des ressources | 3 645 |
-|  |  | Diminution du fonds de roulement | 92 |
+| Total des emplois | 3 737 | Total des ressources | 3 645 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 92 |
 <!-- /tableau -->
 
 <!-- tableau id=p306-t629 pages=306 -->
@@ -13173,8 +13202,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 416 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 3 930 | Total des ressources | 416 |
-|  |  | Diminution du fonds de roulement | 3 514 |
+| Total des emplois | 3 930 | Total des ressources | 416 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 3 514 |
 <!-- /tableau -->
 
 <!-- p. 309 -->
@@ -13264,7 +13293,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières | 1 570 | Augmentation des dettes financières | 1 500 |
-| Total des emplois Augmentation au fonds de roulement | 1 764 | Total des ressources Diminution du fonds de roulement | 1 764 |
+| Total des emplois | 1 764 | Total des ressources | 1 764 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 311 -->
@@ -13344,14 +13374,15 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 - **Titre** : TABLEAU DE FINANCEMENT ABRÉGÉ
 - **Unité** : (en milliers d'euros)
 
-| Emplois › Insuffisance d'autofinancement | Budget Initial 2019 | Ressources › Capacité d'autofinancement | Budget Initial 2019 |
+| Emplois | Budget Initial 2019 | Ressources | Budget Initial 2019 |
 | --- | --- | --- | --- |
+| Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
 | Investissements | 50 660 | Financement de l'actif par l'État (dotation en fonds propres) |  |
 |  |  | Financement de l'actif par des tiers autres que l'État | 40 524 |
 |  |  | Autres ressources : | 5 563 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 50 660 | Total des ressources | 46 087 |
-|  |  | Diminution du fonds de roulement | 4 573 |
+| Total des emplois | 50 660 | Total des ressources | 46 087 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 4 573 |
 <!-- /tableau -->
 
 <!-- p. 313 -->
@@ -13425,8 +13456,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 70 251 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 246 499 | Total des ressources | 179 298 |
-|  |  | Diminution du fonds de roulement | 67 201 |
+| Total des emplois | 246 499 | Total des ressources | 179 298 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 67 201 |
 <!-- /tableau -->
 
 <!-- tableau id=p314-t641 pages=314 -->
@@ -13518,8 +13549,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 50 |
 |  |  | Autres ressources : | 1 000 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 27 200 | Total des ressources | 22 028 |
-|  |  | Diminution du fonds de roulement | 5 172 |
+| Total des emplois | 27 200 | Total des ressources | 22 028 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 5 172 |
 <!-- /tableau -->
 
 <!-- tableau id=p316-t629 pages=316 -->
@@ -13611,11 +13642,12 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 | Emplois | Budget Initial 2019 | Ressources | Budget Initial 2019 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
-| › |  | Financement de l'actif par des tiers autres que l'État |  |
-| › |  | Autres ressources : |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
+|  |  | Financement de l'actif par des tiers autres que l'État |  |
+|  |  | Autres ressources : |  |
+| Remboursement des dettes financières |  | Augmentation des dettes financières |  |
+| Total des emplois |  | Total des ressources |  |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 ### TNS - THÉÂTRE NATIONAL DE STRASBOURG
@@ -13650,11 +13682,12 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 | Emplois | Budget Initial 2019 | Ressources | Budget Initial 2019 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
-| › |  | Financement de l'actif par des tiers autres que l'État |  |
-| › |  | Autres ressources : |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
+|  |  | Financement de l'actif par des tiers autres que l'État |  |
+|  |  | Autres ressources : |  |
+| Remboursement des dettes financières |  | Augmentation des dettes financières |  |
+| Total des emplois |  | Total des ressources |  |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p319-t629 pages=319 -->
@@ -13715,11 +13748,12 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 | Emplois | Budget Initial 2019 | Ressources | Budget Initial 2019 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
-| › |  | Financement de l'actif par des tiers autres que l'État |  |
-| › |  | Autres ressources : |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
+|  |  | Financement de l'actif par des tiers autres que l'État |  |
+|  |  | Autres ressources : |  |
+| Remboursement des dettes financières |  | Augmentation des dettes financières |  |
+| Total des emplois |  | Total des ressources |  |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p321-t341 pages=321 -->
@@ -13782,8 +13816,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 100 |
 | Remboursement des dettes financières | 1 923 | Augmentation des dettes financières |  |
-| Total des emplois | 14 878 | Total des ressources Diminution du fonds de roulement | 15 553 |
-| Augmentation au fonds de roulement | 675 |  |  |
+| Total des emplois | 14 878 | Total des ressources | 15 553 |
+| Augmentation au fonds de roulement | 675 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 323 -->
@@ -13879,8 +13913,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 3 162 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 10 515 | Total des ressources Diminution du fonds de roulement | 11 976 |
-| Augmentation au fonds de roulement | 1 461 |  |  |
+| Total des emplois | 10 515 | Total des ressources | 11 976 |
+| Augmentation au fonds de roulement | 1 461 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 325 -->
@@ -13969,8 +14003,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 34 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 2 949 | Total des ressources | 414 |
-|  |  | Diminution du fonds de roulement | 2 535 |
+| Total des emplois | 2 949 | Total des ressources | 414 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 2 535 |
 <!-- /tableau -->
 
 <!-- p. 327 -->
@@ -14060,8 +14094,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 6 370 |
 |  |  | Autres ressources : | 3 460 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 31 970 | Total des ressources | 31 856 |
-|  |  | Diminution du fonds de roulement | 114 |
+| Total des emplois | 31 970 | Total des ressources | 31 856 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 114 |
 <!-- /tableau -->
 
 <!-- p. 329 -->
@@ -14154,8 +14188,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières | 6 700 | Augmentation des dettes financières | 9 900 |
-| Total des emplois Augmentation au fonds de roulement | 204 500 | Total des ressources | 9 900 |
-|  |  | Diminution du fonds de roulement | 194 600 |
+| Total des emplois | 204 500 | Total des ressources | 9 900 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 194 600 |
 <!-- /tableau -->
 
 ### DÉPENSES PAR DESTINATION
@@ -14208,8 +14242,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 2 280 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 7 191 | Total des ressources | 6 787 |
-|  |  | Diminution du fonds de roulement | 404 |
+| Total des emplois | 7 191 | Total des ressources | 6 787 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 404 |
 <!-- /tableau -->
 
 <!-- p. 332 -->
@@ -14300,8 +14334,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 99 542 |
 |  |  | Autres ressources : | 1 237 |
 | Remboursement des dettes financières | 500 | Augmentation des dettes financières | 76 003 |
-| Total des emplois | 220 684 | Total des ressources Diminution du fonds de roulement | 227 744 |
-| Augmentation au fonds de roulement | 7 060 |  |  |
+| Total des emplois | 220 684 | Total des ressources | 227 744 |
+| Augmentation au fonds de roulement | 7 060 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 334 -->
@@ -14388,7 +14422,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 2 000 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 5 697 | Total des ressources Diminution du fonds de roulement | 5 697 |
+| Total des emplois | 5 697 | Total des ressources | 5 697 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 336 -->
@@ -14467,8 +14502,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 1 460 | Total des ressources Diminution du fonds de roulement | 66 575 |
-| Augmentation au fonds de roulement | 65 115 |  |  |
+| Total des emplois | 1 460 | Total des ressources | 66 575 |
+| Augmentation au fonds de roulement | 65 115 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 338 -->
@@ -14563,8 +14598,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 92 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 10 277 | Total des ressources | 1 564 |
-|  |  | Diminution du fonds de roulement | 8 713 |
+| Total des emplois | 10 277 | Total des ressources | 1 564 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 8 713 |
 <!-- /tableau -->
 
 <!-- p. 340 -->
@@ -14653,8 +14688,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 26 048 |
 |  |  | Autres ressources : | 989 |
 | Remboursement des dettes financières | 44 075 | Augmentation des dettes financières | 74 800 |
-| Total des emplois Augmentation au fonds de roulement | 327 343 | Total des ressources | 279 470 |
-|  |  | Diminution du fonds de roulement | 47 873 |
+| Total des emplois | 327 343 | Total des ressources | 279 470 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 47 873 |
 <!-- /tableau -->
 
 <!-- p. 342 -->
@@ -14748,8 +14783,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 0 | Total des ressources Diminution du fonds de roulement | 40 |
-| Augmentation au fonds de roulement | 40 |  |  |
+| Total des emplois | 0 | Total des ressources | 40 |
+| Augmentation au fonds de roulement | 40 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 344 -->
@@ -14833,8 +14868,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 755 | Total des ressources | 538 |
-|  |  | Diminution du fonds de roulement | 217 |
+| Total des emplois | 755 | Total des ressources | 538 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 217 |
 <!-- /tableau -->
 
 <!-- p. 346 -->
@@ -14926,8 +14961,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 1 539 |
 |  |  | Autres ressources : | 532 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 9 772 | Total des ressources | 2 639 |
-|  |  | Diminution du fonds de roulement | 7 133 |
+| Total des emplois | 9 772 | Total des ressources | 2 639 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 7 133 |
 <!-- /tableau -->
 
 <!-- p. 348 -->
@@ -15016,13 +15051,15 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 - **Titre** : TABLEAU DE FINANCEMENT ABRÉGÉ
 - **Unité** : (en milliers d'euros)
 
-| Emplois › Insuffisance d'autofinancement | Budget Initial 2019 | Ressources › Capacité d'autofinancement | Budget Initial 2019 |
+| Emplois | Budget Initial 2019 | Ressources | Budget Initial 2019 |
 | --- | --- | --- | --- |
+| Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
 | Investissements | 56 | Financement de l'actif par l'État (dotation en fonds propres) |  |
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 56 | Total des ressources Diminution du fonds de roulement | 56 |
+| Total des emplois | 56 | Total des ressources |  |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 56 |
 <!-- /tableau -->
 
 <!-- p. 350 -->
@@ -15074,11 +15111,12 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 | Emplois | Budget Initial 2019 | Ressources | Budget Initial 2019 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
-| › |  | Financement de l'actif par des tiers autres que l'État |  |
-| › |  | Autres ressources : |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
+|  |  | Financement de l'actif par des tiers autres que l'État |  |
+|  |  | Autres ressources : |  |
+| Remboursement des dettes financières |  | Augmentation des dettes financières |  |
+| Total des emplois |  | Total des ressources |  |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 351 -->
@@ -15143,8 +15181,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 250 | Total des ressources Diminution du fonds de roulement | 251 |
-| Augmentation au fonds de roulement | 1 |  |  |
+| Total des emplois | 250 | Total des ressources | 251 |
+| Augmentation au fonds de roulement | 1 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 353 -->
@@ -15235,8 +15273,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 399 669 |
 |  |  | Autres ressources : | 135 225 |
 | Remboursement des dettes financières | 18 254 | Augmentation des dettes financières | 81 191 |
-| Total des emplois Augmentation au fonds de roulement | 1 356 830 | Total des ressources | 1 135 832 |
-|  |  | Diminution du fonds de roulement | 220 998 |
+| Total des emplois | 1 356 830 | Total des ressources | 1 135 832 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 220 998 |
 <!-- /tableau -->
 
 <!-- p. 355 -->
@@ -15345,8 +15383,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 322 | Total des ressources | 159 |
-|  |  | Diminution du fonds de roulement | 163 |
+| Total des emplois | 322 | Total des ressources | 159 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 163 |
 <!-- /tableau -->
 
 <!-- tableau id=p357-t341 pages=357 -->
@@ -15433,8 +15471,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois | 8 | Total des ressources Diminution du fonds de roulement | 33 |
-| Augmentation au fonds de roulement | 25 |  |  |
+| Total des emplois | 8 | Total des ressources | 33 |
+| Augmentation au fonds de roulement | 25 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 359 -->
@@ -15485,8 +15523,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 2 862 |
 |  |  | Autres ressources : | 1 741 |
 | Remboursement des dettes financières | 3 575 | Augmentation des dettes financières | 34 000 |
-| Total des emplois Augmentation au fonds de roulement | 55 233 | Total des ressources | 40 979 |
-|  |  | Diminution du fonds de roulement | 14 254 |
+| Total des emplois | 55 233 | Total des ressources | 40 979 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 14 254 |
 <!-- /tableau -->
 
 <!-- p. 360 -->
@@ -15585,8 +15623,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 70 160 |
 | Remboursement des dettes financières | 1 136 | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 91 735 | Total des ressources | 70 160 |
-|  |  | Diminution du fonds de roulement | 21 575 |
+| Total des emplois | 91 735 | Total des ressources | 70 160 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 21 575 |
 <!-- /tableau -->
 
 <!-- p. 362 -->
@@ -15680,8 +15718,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 2 820 | Total des ressources | 750 |
-|  |  | Diminution du fonds de roulement | 2 070 |
+| Total des emplois | 2 820 | Total des ressources | 750 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 2 070 |
 <!-- /tableau -->
 
 <!-- p. 364 -->
@@ -15771,8 +15809,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 1 556 |
 |  |  | Autres ressources : | 300 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières | 16 000 |
-| Total des emplois Augmentation au fonds de roulement | 21 477 | Total des ressources | 17 856 |
-|  |  | Diminution du fonds de roulement | 3 621 |
+| Total des emplois | 21 477 | Total des ressources | 17 856 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 3 621 |
 <!-- /tableau -->
 
 <!-- p. 366 -->
@@ -15865,8 +15903,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : | 605 |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 3 252 | Total des ressources | 1 314 |
-|  |  | Diminution du fonds de roulement | 1 937 |
+| Total des emplois | 3 252 | Total des ressources | 1 314 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 1 937 |
 <!-- /tableau -->
 
 <!-- p. 368 -->
@@ -15952,11 +15990,12 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 | Emplois | Budget Initial 2019 | Ressources | Budget Initial 2019 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
-| › |  | Financement de l'actif par des tiers autres que l'État |  |
-| › |  | Autres ressources : |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
+|  |  | Financement de l'actif par des tiers autres que l'État |  |
+|  |  | Autres ressources : |  |
+| Remboursement des dettes financières |  | Augmentation des dettes financières |  |
+| Total des emplois |  | Total des ressources |  |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 370 -->
@@ -16021,7 +16060,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 554 | Total des ressources Diminution du fonds de roulement | 554 |
+| Total des emplois |  | Total des ressources | 554 |
+| Augmentation au fonds de roulement | 554 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 ### DÉPENSES PAR DESTINATION
@@ -16068,11 +16108,12 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 | Emplois | Budget Initial 2019 | Ressources | Budget Initial 2019 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
-| › |  | Financement de l'actif par des tiers autres que l'État |  |
-| › |  | Autres ressources : |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
+|  |  | Financement de l'actif par des tiers autres que l'État |  |
+|  |  | Autres ressources : |  |
+| Remboursement des dettes financières |  | Augmentation des dettes financières |  |
+| Total des emplois |  | Total des ressources |  |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p372-t629 pages=372 -->
@@ -16133,11 +16174,12 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 | Emplois | Budget Initial 2019 | Ressources | Budget Initial 2019 |
 | --- | --- | --- | --- |
 | Insuffisance d'autofinancement |  | Capacité d'autofinancement |  |
-| › Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
-| › |  | Financement de l'actif par des tiers autres que l'État |  |
-| › |  | Autres ressources : |  |
-| › Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement |  | Total des ressources Diminution du fonds de roulement |  |
+| Investissements |  | Financement de l'actif par l'État (dotation en fonds propres) |  |
+|  |  | Financement de l'actif par des tiers autres que l'État |  |
+|  |  | Autres ressources : |  |
+| Remboursement des dettes financières |  | Augmentation des dettes financières |  |
+| Total des emplois |  | Total des ressources |  |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- tableau id=p374-t341 pages=374 -->
@@ -16200,8 +16242,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 278 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières | 466 |
-| Total des emplois Augmentation au fonds de roulement | 13 695 | Total des ressources | 2 824 |
-|  |  | Diminution du fonds de roulement | 10 871 |
+| Total des emplois | 13 695 | Total des ressources | 2 824 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 10 871 |
 <!-- /tableau -->
 
 <!-- tableau id=p375-t629 pages=375 -->
@@ -16291,8 +16333,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 5 722 | Total des ressources | 3 746 |
-|  |  | Diminution du fonds de roulement | 1 976 |
+| Total des emplois | 5 722 | Total des ressources | 3 746 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 1 976 |
 <!-- /tableau -->
 
 <!-- tableau id=p377-t629 pages=377 -->
@@ -16383,7 +16425,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État |  |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 12 668 | Total des ressources Diminution du fonds de roulement | 12 668 |
+| Total des emplois | 12 668 | Total des ressources |  |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 12 668 |
 <!-- /tableau -->
 
 ### DÉPENSES PAR DESTINATION
@@ -16436,8 +16479,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 6 050 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières | 6 | Augmentation des dettes financières |  |
-| Total des emplois Augmentation au fonds de roulement | 14 847 | Total des ressources | 6 050 |
-|  |  | Diminution du fonds de roulement | 8 797 |
+| Total des emplois | 14 847 | Total des ressources | 6 050 |
+| Augmentation au fonds de roulement |  | Diminution du fonds de roulement | 8 797 |
 <!-- /tableau -->
 
 ### DÉPENSES PAR DESTINATION
@@ -16497,8 +16540,8 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 |  |  | Financement de l'actif par des tiers autres que l'État | 9 534 |
 |  |  | Autres ressources : |  |
 | Remboursement des dettes financières | 11 534 | Augmentation des dettes financières |  |
-| Total des emplois | 14 121 | Total des ressources Diminution du fonds de roulement | 14 169 |
-| Augmentation au fonds de roulement | 48 |  |  |
+| Total des emplois | 14 121 | Total des ressources | 14 169 |
+| Augmentation au fonds de roulement | 48 | Diminution du fonds de roulement |  |
 <!-- /tableau -->
 
 <!-- p. 382 -->
