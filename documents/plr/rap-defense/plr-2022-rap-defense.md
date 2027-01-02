@@ -10749,8 +10749,8 @@ Les actions de sensibilisation et d’information déployées en ce sens par la 
 | + | Consommation 2021 | 6 176 995 |  |  |  |  |  | 6 176 995 |
 | › 67.04 – Délégation à l'Information et la Communication de la Défense | Prévision LFI 2021 | 11 411 711 |  |  |  |  | 11 411 711 | 11 411 711 |
 | + | Consommation 2021 | 9 439 646 |  |  |  |  |  | 9 439 646 |
-| › 67.05 – Gendarmerie de la Sureté 5 087 220 de l'Armement Nucléaire 5 230 815 | Prévision LFI 2021 |  |  |  |  |  | 5 087 220 | 5 087 220 |
-| + | Consommation 2021 |  |  |  |  |  |  | 5 230 815 |
+| › 67.05 – Gendarmerie de la Sureté de l'Armement Nucléaire | Prévision LFI 2021 | 5 087 220 |  |  |  |  | 5 087 220 | 5 087 220 |
+| + | Consommation 2021 | 5 230 815 |  |  |  |  |  | 5 230 815 |
 | › 67.06 – Contrôle Budgétaire et Comptable Ministériel défense - Agence Comptable des Services Industriels de l'Armement | Prévision LFI 2021 | 5 363 482 |  |  |  |  | 5 363 482 | 5 363 482 |
 | + | Consommation 2021 | 6 265 116 |  |  |  |  |  | 6 265 116 |
 | › 67.07 – Direction de la Protection des Installations, moyens et activités de la Défense | Prévision LFI 2021 | 2 775 994 |  |  |  |  | 2 775 994 | 2 775 994 |
@@ -16411,7 +16411,7 @@ L’évolution annuelle brute des devis à terminaison enregistre en 2022 une au
 | › 07.67 – Renseigner, surveiller, acquérir et reconnaître - SDCA | Prévision LFI 2021 |  | 21 600 000 |  | 21 600 000 | 21 600 000 |
 | + | Consommation 2021 | -10 306 757 | -11 517 302 |  |  | -21 824 059 |
 | › 07.68 – Renseigner, surveiller, acquérir - Autres opérations | Prévision LFI 2021 | 82 195 000 | 21 705 000 |  | 103 900 000 | 103 900 000 |
-|  | Consommation 2021 | 40 983 518 | 4 980 191 |  |  | 45 963 709 |
+| + | Consommation 2021 | 40 983 518 | 4 980 191 |  |  | 45 963 709 |
 | 08 – Projection - mobilité - soutien | Prévision LFI 2021 | 106 212 024 | 4 340 835 454 | 609 151 | 4 447 656 629 | 4 447 656 629 |
 | + | Consommation 2021 | 614 019 123 | 3 388 332 181 | 3 030 000 |  | 4 005 381 303 |
 | › 08.42 – Projeter les forces - Avion de transport futur (A400M) | Prévision LFI 2021 | 7 994 078 | 1 713 671 | 609 151 | 10 316 900 | 10 316 900 |
@@ -16647,8 +16647,8 @@ L’évolution annuelle brute des devis à terminaison enregistre en 2022 une au
 | + | Consommation 2021 | 9 497 434 | 30 790 298 | 5 000 |  | 40 292 732 |
 | › 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | Prévision LFI 2021 | 253 154 | 299 778 668 |  | 300 031 822 | 300 031 822 |
 | + | Consommation 2021 | 51 314 736 | 274 151 054 | 1 385 223 |  | 326 851 012 |
-| › 09.74 – Opérer en milieu hostile - SNA Barracuda 8 186 939 710 693 551 6 662 962 754 993 398 | Prévision LFI 2021 |  |  |  | 718 880 490 | 718 880 490 |
-| + | Consommation 2021 |  |  |  |  | 761 656 360 |
+| › 09.74 – Opérer en milieu hostile - SNA Barracuda | Prévision LFI 2021 | 8 186 939 | 710 693 551 |  | 718 880 490 | 718 880 490 |
+| + | Consommation 2021 | 6 662 962 | 754 993 398 |  |  | 761 656 360 |
 | › 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | Prévision LFI 2021 | 195 809 817 | 198 096 860 | 13 674 014 | 407 580 691 | 407 580 691 |
 | + | Consommation 2021 | 302 223 665 | 213 859 041 | 16 047 000 |  | 532 129 706 |
 | › 09.77 – Opérer en milieu hostile - SCORPION | Prévision LFI 2021 | 59 000 225 | 777 837 390 |  | 836 837 615 | 836 837 615 |

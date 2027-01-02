@@ -1358,7 +1358,7 @@ En 2022, les effectifs de la DCCRS ont effectué plus de déplacements qu’en 2
 | › 06.02 – Action sociale | Prévision LFI 2021 |  | 31 194 635 |  |  |  | 31 194 635 | 31 204 635 |
 | + | Consommation 2021 |  | 48 615 995 | 14 712 | -26 626 |  |  | 48 604 081 |
 | › 06.03 – Immobilier | Prévision LFI 2021 |  |  | 59 442 562 |  | 2 150 000 | 61 592 562 | 63 738 505 |
-| ›  | Consommation 2021 | 22 099 | 21 795 688 | 54 452 225 |  |  |  | 76 270 012 |
+| + | Consommation 2021 | 22 099 | 21 795 688 | 54 452 225 |  |  |  | 76 270 012 |
 | › 06.05 – Système d'information et de communication : hors ACROPOL | Prévision LFI 2021 |  | 109 739 752 | 5 995 670 |  |  | 115 735 422 | 115 735 422 |
 | + | Consommation 2021 |  | 80 697 021 | 12 890 519 |  |  |  | 93 587 539 |
 | › 06.07 – Soutien (autres dépenses) | Prévision LFI 2021 | 711 286 850 | 667 083 730 | 133 553 753 | 33 618 273 | 3 436 000 | 1 548 978 606 | 1 564 818 167 |

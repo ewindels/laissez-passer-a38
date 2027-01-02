@@ -4922,7 +4922,7 @@ Pour un quart des livrables, la date prévue initialement n’a pu être respect
 | 12 – Affaires immobilières | Prévision LFI 2020 |  | 85 068 348 |  |  | 85 068 348 | 85 068 348 |
 | + | Consommation 2020 |  | 96 646 059 | 4 597 257 |  |  | 101 243 315 |
 | 14 – Communication | Prévision LFI 2020 |  | 5 529 562 |  |  | 5 529 562 | 5 529 562 |
-|  | Consommation 2020 |  | 6 085 242 |  |  |  | 6 085 242 |
+| + | Consommation 2020 |  | 6 085 242 |  |  |  | 6 085 242 |
 | 15 – Affaires européennes et internationales | Prévision LFI 2020 |  | 1 272 328 |  | 3 408 465 | 4 680 793 | 4 680 793 |
 | + | Consommation 2020 |  | 66 663 |  | 2 740 000 |  | 2 806 663 |
 | 16 – Statistiques, études et recherche | Prévision LFI 2020 |  | 8 150 617 |  | 1 200 000 | 9 350 617 | 9 825 617 |

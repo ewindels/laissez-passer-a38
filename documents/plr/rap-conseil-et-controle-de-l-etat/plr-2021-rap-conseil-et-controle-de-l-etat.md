@@ -951,7 +951,7 @@ L’aridité des chiffres ne doit pas dissimuler la complexité croissante du tr
 | 05 – Fonction études, expertise et services rendus aux administrations de l'État et des collectivités | Prévision LFI 2020 | 8 302 989 |  |  | 8 302 989 | 8 302 989 |
 | + | Consommation 2020 | 10 461 023 |  |  |  | 10 461 023 |
 | 06 – Soutien | Prévision LFI 2020 | 41 402 818 | 63 848 973 | 14 410 000 | 119 661 791 | 119 838 924 |
-|  | Consommation 2020 | 44 477 952 | 64 264 423 | 10 653 808 |  | 119 396 183 |
+| + | Consommation 2020 | 44 477 952 | 64 264 423 | 10 653 808 |  | 119 396 183 |
 | 07 – Cour nationale du droit d'asile | Prévision LFI 2020 | 44 925 115 |  |  | 44 925 115 | 44 925 115 |
 | + | Consommation 2020 | 36 451 194 |  |  |  | 36 451 194 |
 | Total des CP prévus en LFI |  | 361 415 305 | 63 848 973 | 14 410 000 | 439 674 278 | 439 874 278 |

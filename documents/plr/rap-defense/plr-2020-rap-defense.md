@@ -4860,8 +4860,8 @@ Le réalisé est légèrement inférieur à l’objectif prévisionnel en raison
 | + | Consommation 2019 | 462 536 693 |  |  |  |  | 462 536 693 |
 | › 04.05 – Ressources humaines des forces aériennes | Prévision LFI 2019 | 96 594 498 |  |  |  | 96 594 498 | 96 803 085 |
 | + | Consommation 2019 | 94 890 120 |  | 1 970 000 | 2 441 620 |  | 99 301 740 |
-| › 04.06 – Entretien et équipements des forces 3 393 197 572 64 647 326 aériennes 3 467 536 378 51 083 455 | Prévision LFI 2019 |  |  |  |  | 3 457 844 898 | 3 509 038 890 |
-| + | Consommation 2019 |  |  |  |  |  | 3 518 619 833 |
+| › 04.06 – Entretien et équipements des forces aériennes | Prévision LFI 2019 | 3 393 197 572 | 64 647 326 |  |  | 3 457 844 898 | 3 509 038 890 |
+| + | Consommation 2019 | 3 467 536 378 | 51 083 455 |  |  |  | 3 518 619 833 |
 | › 04.09 – Service industriel aéronautique (SIAé) | Prévision LFI 2019 |  |  |  |  | 0 | 0 |
 | + | Consommation 2019 | 213 505 |  |  |  |  | 213 505 |
 | › 04.11 – Infrastructures aériennes | Prévision LFI 2019 |  |  |  |  | 0 | 0 |

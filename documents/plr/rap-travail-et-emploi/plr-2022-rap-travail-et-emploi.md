@@ -1196,7 +1196,7 @@ En 2022, le nombre de retours à l’emploi de demandeurs d’emploi bénéficia
 | › 02.02 – Accompagnement des publics les plus en difficultés | Prévision LFI 2022 | 135 540 923 | 3 014 133 192 |  | 3 149 674 115 | 3 149 674 115 |
 | + | Consommation 2022 | 88 995 450 | 2 977 482 780 |  | 3 066 478 230 |  |
 | 03 – Plan d'investissement des compétences | Prévision LFI 2022 |  | 679 069 261 |  | 679 069 261 | 679 069 261 |
-|  | Consommation 2022 |  | 215 703 540 |  | 215 703 540 |  |
+| + | Consommation 2022 |  | 215 703 540 |  | 215 703 540 |  |
 | 04 – Aide exceptionnelle contrat pro | Prévision LFI 2022 |  |  |  | 0 | 0 |
 | + | Consommation 2022 |  |  |  | 0 |  |
 | Total des CP prévus en LFI |  | 1 259 287 771 | 6 536 362 640 | 14 000 000 | 7 809 650 411 | 7 809 650 411 |
@@ -3944,7 +3944,7 @@ La loi de finance pour 2023 prévoit une cible de 25 000 emplois francs.
 | › 02.04 – Amélioration de l'accès à la qualification par le développement de l'alternance et de la certification | Prévision LFI 2021 | 113 898 468 | 1 431 908 721 |  | 1 545 807 189 | 1 545 807 189 |
 | + | Consommation 2021 | 2 218 098 425 | 1 196 618 168 |  |  | 3 414 716 593 |
 | 03 – Développement de l'emploi | Prévision LFI 2021 |  | 3 650 863 719 |  | 3 650 863 719 | 3 650 863 719 |
-| ›  | Consommation 2021 | 2 799 153 | 3 654 427 751 |  |  | 3 657 226 904 |
+| + | Consommation 2021 | 2 799 153 | 3 654 427 751 |  |  | 3 657 226 904 |
 | › 03.01 – Baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d'emploi | Prévision LFI 2021 |  | 3 218 711 073 |  | 3 218 711 073 | 3 218 711 073 |
 | + | Consommation 2021 |  | 3 053 143 351 |  |  | 3 053 143 351 |
 | › 03.02 – Promotion de l'activité | Prévision LFI 2021 |  | 432 152 646 |  | 432 152 646 | 432 152 646 |

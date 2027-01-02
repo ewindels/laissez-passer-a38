@@ -1044,7 +1044,7 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 | 22 – Aide exceptionnelle de solidarité 3 | Prévision LFI 2021 |  |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  |  | 0 |
 | Total des AE prévues en LFI |  | 1 947 603 | 11 049 749 | 12 375 817 862 | 12 388 815 214 | 12 388 815 214 |
-| Total des AE consommées 1 698 787 29 800 122 12 396 898 367 |  |  |  |  |  | 12 428 397 277 |
+| Total des AE consommées |  | 1 698 787 | 29 800 122 | 12 396 898 367 |  | 12 428 397 277 |
 <!-- /tableau -->
 
 <!-- tableau id=p032-t515 pages=32 lignes="Prévision LFI 2021|Consommation 2021" -->

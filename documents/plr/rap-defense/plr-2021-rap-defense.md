@@ -892,7 +892,7 @@ La performance de traitement des demandes d'exportation de matériels de guerre 
 | 07 – Prospective de défense | Prévision LFI 2021 | 1 205 856 537 |  | 26 699 000 | 5 100 000 | 1 237 655 537 | 1 237 655 537 |
 | + | Consommation 2021 | 1 117 656 352 | 7 814 337 | 100 657 372 | 5 100 000 | 1 231 228 060 |  |
 | › 07.01 – Analyse stratégique | Prévision LFI 2021 | 8 943 916 |  | 370 000 |  | 9 313 916 | 9 313 916 |
-| ›  | Consommation 2021 | 6 167 107 |  | 226 700 |  | 6 393 807 |  |
+| + | Consommation 2021 | 6 167 107 |  | 226 700 |  | 6 393 807 |  |
 | › 07.02 – Prospective des systèmes de forces | Prévision LFI 2021 | 22 295 689 |  |  |  | 22 295 689 | 22 295 689 |
 | + | Consommation 2021 | 17 002 503 |  | 610 000 |  | 17 612 503 |  |
 | › 07.03 – Etudes amont | Prévision LFI 2021 | 897 916 000 |  | 3 084 000 |  | 901 000 000 | 901 000 000 |
