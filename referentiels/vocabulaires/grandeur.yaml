@@ -74,6 +74,9 @@ valeurs:
     nom: Reste à charge moyen par personne (après assurance maladie obligatoire)
   consommation:
     nom: Consommation de soins ou de biens médicaux
+  consommation-finale-des-menages:
+    nom: Consommation finale des ménages (comptes nationaux)
+    # en euros courants ; avec `prix:constants-2020`, la consommation en volume (prix chaînés)
   honoraires:
     nom: Honoraires
   volume:

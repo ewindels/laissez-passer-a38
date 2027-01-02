@@ -13,6 +13,10 @@ valeurs:
   autres-boissons-alcoolisees:
     nom: Autres boissons alcoolisées
     # cidres, poirés et une partie des produits intermédiaires (série OFDT et Insee)
+  boissons-non-alcoolisees-diverses:
+    nom: Boissons non alcoolisées diverses
+    # poste de l'Insee (comptes nationaux) : boissons rafraîchissantes, sucrées ou non ; sans les eaux de table ni
+    # les jus de fruits et de légumes, qui ont leur propre poste
   tabacs:
     nom: Ensemble des produits du tabac
   cigarettes:
