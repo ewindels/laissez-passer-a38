@@ -1,0 +1,10 @@
+lieu	position	valeur	facteur	tags
+p049-t068	*			edition:2026 grandeur:recette publication:plfss statut:prevision unite:euro
+p049-t068	*:2			exercice:2026
+p049-t068	*:3			exercice:2025
+p049-t068	10:*			impot:contribution-sur-les-boissons-sucrees
+p049-t068	11:*			impot:contribution-sur-les-boissons-edulcorees
+p049-t068	10:2	967000000	1000000	
+p049-t068	10:3	817000000	1000000	
+p049-t068	11:2	70000000	1000000	
+p049-t068	11:3	48000000	1000000	

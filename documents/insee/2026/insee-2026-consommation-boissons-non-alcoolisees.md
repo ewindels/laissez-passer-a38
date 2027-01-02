@@ -21,8 +21,6 @@ errata: []
 ---
 
 <!-- tableau id=p001-t001 feuille=consommation-menages-boissons-non-alcoolisees plage=A1:E135 -->
-- **Titre** : consommation-menages-boissons-non-alcoolisees
-
 | IDBANK | TITLE_FR | TIME_PERIOD | OBS_VALUE | OBS_QUAL |
 | --- | --- | --- | --- | --- |
 | 011781829 | Comptes nationaux annuels base 2020 - Consommation finale effective - Ménages hors entrepreneurs individuels - Boissons non alcoolisées diverses - Prix courant | 1959 | 46 | DEF |

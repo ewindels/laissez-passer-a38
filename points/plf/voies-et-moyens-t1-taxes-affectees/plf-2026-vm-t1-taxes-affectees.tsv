@@ -6,7 +6,9 @@ p001-t001	*:17			edition:2026 exercice:2026 publication:plf statut:prevision
 p001-t001	45:*			impot:droit-de-consommation-sur-les-alcools
 p001-t001	59:*			impot:droit-sur-les-bieres-et-boissons-non-alcoolisees
 p001-t001	68:*			impot:accise-sur-les-vins-et-les-produits-intermediaires
+p001-t001	69:*			impot:contribution-sur-les-boissons-edulcorees
 p001-t001	86:*			impot:cotisation-de-securite-sociale-sur-les-alcools
+p001-t001	136:*			impot:contribution-sur-les-boissons-sucrees
 p001-t001	45:11	2176686723		
 p001-t001	45:14	2174800000		
 p001-t001	45:17	2172600000		
@@ -16,6 +18,12 @@ p001-t001	59:17	1172600000
 p001-t001	68:11	160522524		
 p001-t001	68:14	156400000		
 p001-t001	68:17	152500000		
+p001-t001	69:11	45247188		
+p001-t001	69:14	47667809		
+p001-t001	69:17	70000000		
 p001-t001	86:11	729070652		
 p001-t001	86:14	731600000		
 p001-t001	86:17	734300000		
+p001-t001	136:11	447993838		
+p001-t001	136:14	817000000		
+p001-t001	136:17	967000000		

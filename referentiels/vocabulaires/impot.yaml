@@ -116,6 +116,12 @@ valeurs:
     nom: Contribution sur les boissons avec sucres ajoutés
   contribution-sur-les-boissons-edulcorees:
     nom: Contribution sur les boissons avec édulcorants
+  contribution-sur-les-produits-sucres:
+    nom: Contribution sur les produits transformés avec sucres ajoutés
+    # prévue par le PLFSS 2027, hors boissons
+  contribution-sur-les-produits-edulcores:
+    nom: Contribution sur les produits transformés avec édulcorants
+    # prévue par le PLFSS 2027, hors boissons
   taxes-comportementales:
     nom: Taxes sur le tabac, l'alcool et les boissons sucrées et édulcorées
   contribution-unique-a-la-formation-professionnelle-et-a-l-alternance:

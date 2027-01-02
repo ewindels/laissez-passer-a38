@@ -1,0 +1,14 @@
+lieu	position	valeur	facteur	tags
+p060-t132	*			edition:2027 grandeur:recette publication:plfss statut:prevision unite:euro
+p060-t132	*:2			exercice:2027
+p060-t132	*:3			exercice:2026
+p060-t132	9:*			impot:contribution-sur-les-boissons-sucrees
+p060-t132	10:*			impot:contribution-sur-les-boissons-edulcorees
+p060-t132	11:*			impot:contribution-sur-les-produits-sucres
+p060-t132	12:*			impot:contribution-sur-les-produits-edulcores
+p060-t132	9:2	847000000	1000000	
+p060-t132	9:3	803000000	1000000	
+p060-t132	10:2	84000000	1000000	
+p060-t132	10:3	83000000	1000000	
+p060-t132	11:2	302000000	1000000	
+p060-t132	12:2	1000000	1000000	
