@@ -2196,18 +2196,18 @@ Si chaque établissement détermine librement son offre territoriale de formatio
 | + | Consommation 2020 |  |  |  | 81 749 750 |  | 81 749 750 |  |
 | 05 – Bibliothèques et documentation | Prévision LFI 2020 | 28 166 078 | 421 828 330 |  | 2 149 602 |  | 452 144 010 | 452 144 010 |
 | + | Consommation 2020 | 38 714 815 | 438 769 231 |  | 2 050 422 |  | 479 534 468 |  |
-| 13 – Diffusion des savoirs et musées 29 339 674 104 256 609 509 980 262 200 | Prévision LFI 2020 | 22 989 704 | 103 309 557 |  | 499 622 | 300 000 | 127 098 883 | 127 098 883 |
-| + | Consommation 2020 |  |  |  |  |  | 134 368 463 |  |
+| 13 – Diffusion des savoirs et musées | Prévision LFI 2020 | 22 989 704 | 103 309 557 |  | 499 622 | 300 000 | 127 098 883 | 127 098 883 |
+| + | Consommation 2020 | 29 339 674 | 104 256 609 |  | 509 980 | 262 200 | 134 368 463 |  |
 | 14 – Immobilier | Prévision LFI 2020 | 45 707 169 | 901 958 148 | 60 518 700 |  | 227 422 826 | 1 235 606 843 | 1 258 976 593 |
 | + | Consommation 2020 | 29 200 380 | 928 376 822 | 27 195 208 | 11 063 445 | 149 019 633 | 1 144 855 488 |  |
 | 15 – Pilotage et support du programme | Prévision LFI 2020 | 117 434 464 | 1 432 820 329 |  | 21 325 739 |  | 1 571 580 532 | 1 571 580 532 |
 | + | Consommation 2020 | 173 474 591 | 1 439 001 064 | 790 952 | 25 744 158 | 794 250 | 1 639 805 015 |  |
 | 17 – Recherche | Prévision LFI 2020 | 137 244 557 | 3 817 092 786 |  | 521 128 |  | 3 954 858 471 | 3 954 858 471 |
 | + | Consommation 2020 | 74 540 343 | 3 800 041 614 |  | 529 593 |  | 3 875 111 550 |  |
-| Total des CP prévus en LFI 526 779 083 12 836 951 607 60 518 700 116 963 610 227 722 826 |  |  |  |  |  |  | 13 768 935 826 | 13 792 305 576 |
+| Total des CP prévus en LFI |  | 526 779 083 | 12 836 951 607 | 60 518 700 | 116 963 610 | 227 722 826 | 13 768 935 826 | 13 792 305 576 |
 | Ouvertures / annulations par FdC et AdP |  |  |  | \+17 898 905 (hors titre 2) |  |  | \+17 898 905 |  |
-| Ouvertures / annulations -10 187 567 -4 324 710 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | -14 512 277 |  |
-| Total des CP ouverts 516 591 516 13 255 730 938 (hors titre 2) |  |  |  |  |  |  | 13 772 322 454 |  |
+| Ouvertures / annulations hors FdC et AdP |  | -10 187 567 | -4 324 710 (hors titre 2) |  |  |  | -14 512 277 |  |
+| Total des CP ouverts |  | 516 591 516 | 13 255 730 938 (hors titre 2) |  |  |  | 13 772 322 454 |  |
 | Total des CP consommés 505 007 977 12 863 174 891 28 212 052 129 740 695 150 076 083 |  |  |  |  |  |  | 13 676 211 699 |  |
 <!-- /tableau -->
 

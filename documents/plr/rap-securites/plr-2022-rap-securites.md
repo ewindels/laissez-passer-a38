@@ -1402,8 +1402,8 @@ En 2022, les effectifs de la DCCRS ont effectué plus de déplacements qu’en 2
 | + | Consommation 2021 | 730 523 490 |  |  |  |  |  | 730 523 490 |
 | 05 – Missions de police judiciaire et concours à la justice | Prévision LFI 2021 | 3 141 688 239 |  |  |  |  | 3 141 688 239 | 3 141 688 239 |
 | + | Consommation 2021 | 2 410 410 805 |  |  |  |  |  | 2 410 410 805 |
-| › 05.01 – Missions de police 161 774 561 judiciaire et concours à la 107 378 831 justice - Administration centrale et cabinets | Prévision LFI 2021 |  |  |  |  |  | 161 774 561 | 161 774 561 |
-| + | Consommation 2021 |  |  |  |  |  |  | 107 378 831 |
+| › 05.01 – Missions de police judiciaire et concours à la justice - Administration centrale et cabinets | Prévision LFI 2021 | 161 774 561 |  |  |  |  | 161 774 561 | 161 774 561 |
+| + | Consommation 2021 | 107 378 831 |  |  |  |  |  | 107 378 831 |
 | › 05.02 – Missions de police judiciaire et concours à la justice - Hors administration centrale et cabinets | Prévision LFI 2021 | 2 979 913 678 |  |  |  |  | 2 979 913 678 | 2 979 913 678 |
 | + | Consommation 2021 | 2 303 031 975 |  |  |  |  |  | 2 303 031 975 |
 | 06 – Commandement, ressources humaines et logistique | Prévision LFI 2021 | 751 546 396 | 764 189 211 | 195 084 147 | 33 618 273 | 5 586 000 | 1 750 024 027 | 1 768 019 531 |
@@ -1420,7 +1420,7 @@ En 2022, les effectifs de la DCCRS ont effectué plus de déplacements qu’en 2
 | + | Consommation 2021 | 1 582 873 733 | 756 462 368 | 111 495 156 | 38 126 444 | 1 630 000 |  | 2 490 587 700 |
 | › 06.08 – Soutien (autres dépenses) - Administration centrale et cabinets | Prévision LFI 2021 | 40 259 546 |  |  |  |  | 40 259 546 | 40 259 546 |
 | + | Consommation 2021 | 666 710 334 | 7 408 |  |  |  |  | 666 717 743 |
-| Total des CP prévus en LFI 10 155 025 784 764 189 211 195 084 147 33 618 273 5 586 000 |  |  |  |  |  |  | 11 153 503 415 | 11 171 498 919 |
+| Total des CP prévus en LFI |  | 10 155 025 784 | 764 189 211 | 195 084 147 | 33 618 273 | 5 586 000 | 11 153 503 415 | 11 171 498 919 |
 | Total des CP consommés 9 932 491 249 892 242 595 185 252 260 38 261 444 1 630 000 |  |  |  |  |  |  |  | 11 049 877 548 |
 <!-- /tableau -->
 
@@ -4666,8 +4666,8 @@ Quant au délai de prise en charge des demandes par la brigade numérique, il a 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Ordre et sécurité publics | Prévision LFI 2021 | 3 538 645 685 |  |  |  |  | 3 538 645 685 | 3 538 645 685 |
 | + | Consommation 2021 | 3 608 952 595 | 9 765 | 221 142 | 5 579 |  |  | 3 609 189 081 |
-| › 01.01 – Ordre et sécurité publics - 3 528 792 655 hors administration centrale et 3 592 842 971 9 765 221 142 5 579 cabinet | Prévision LFI 2021 |  |  |  |  |  | 3 528 792 655 | 3 528 792 655 |
-| + | Consommation 2021 |  |  |  |  |  |  | 3 593 079 457 |
+| › 01.01 – Ordre et sécurité publics - hors administration centrale et cabinet | Prévision LFI 2021 | 3 528 792 655 |  |  |  |  | 3 528 792 655 | 3 528 792 655 |
+| + | Consommation 2021 | 3 592 842 971 | 9 765 | 221 142 | 5 579 |  |  | 3 593 079 457 |
 | › 01.02 – Ordre et sécurité publics - administration centrale et cabinet | Prévision LFI 2021 | 9 853 030 |  |  |  |  | 9 853 030 | 9 853 030 |
 | + | Consommation 2021 | 16 109 624 |  |  |  |  |  | 16 109 624 |
 | 02 – Sécurité routière | Prévision LFI 2021 | 738 490 958 |  |  |  |  | 738 490 958 | 738 490 958 |
@@ -4694,8 +4694,8 @@ Quant au délai de prise en charge des demandes par la brigade numérique, il a 
 | + | Consommation 2021 | 146 647 654 |  |  |  |  |  | 146 647 654 |
 | › 05.02 – Exercice des missions militaires - administration centrale et cabinet | Prévision LFI 2021 | 1 123 542 |  |  |  |  | 1 123 542 | 1 123 542 |
 | + | Consommation 2021 |  |  |  |  |  |  | 0 |
-| Total des AE prévues en LFI 7 731 946 546 1 635 503 353 191 043 815 10 000 000 0 |  |  |  |  |  |  | 9 568 493 714 | 9 719 872 936 |
-| Total des AE consommées 7 819 806 972 1 630 824 383 186 317 128 -7 806 986 60 |  |  |  |  |  |  |  | 9 629 141 557 |
+| Total des AE prévues en LFI |  | 7 731 946 546 | 1 635 503 353 | 191 043 815 | 10 000 000 | 0 | 9 568 493 714 | 9 719 872 936 |
+| Total des AE consommées |  | 7 819 806 972 | 1 630 824 383 | 186 317 128 | -7 806 986 | 60 |  | 9 629 141 557 |
 <!-- /tableau -->
 
 <!-- p. 122 -->

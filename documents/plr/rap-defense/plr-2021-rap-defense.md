@@ -10884,9 +10884,8 @@ Le taux de bénéficiaires de l’obligation d’emploi (BOE) pour 2021, est de 
 | + | Consommation 2020 |  | 10 066 129 | 15 119 281 | 5 614 868 |  |  | 30 800 278 |
 | 11 – Pilotage, soutien et communication | Prévision LFI 2020 |  | 353 181 734 | 50 387 278 |  | 4 303 000 | 407 872 012 | 411 372 012 |
 | + | Consommation 2020 | 1 116 | 345 067 796 | 29 710 119 | 183 470 | 4 303 000 |  | 379 265 501 |
-| 50 – Recherche et exploitation du renseignement intéressant la sécurité de la France - | Prévision LFI 2020 | 590 222 016 |  |  |  |  | 590 222 016 | 590 222 016 |
+| 50 – Recherche et exploitation du renseignement intéressant la sécurité de la France - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense" | Prévision LFI 2020 | 590 222 016 |  |  |  |  | 590 222 016 | 590 222 016 |
 | + | Consommation 2020 | 609 878 545 |  |  |  |  |  | 609 878 545 |
-| Personnel travaillant pour le programme "Environnement et prospective de la politique de défense" |  |  |  |  |  |  |  |  |
 | › 50.01 – Renseignement extérieur | Prévision LFI 2020 | 468 459 029 |  |  |  |  | 468 459 029 | 468 459 029 |
 | + | Consommation 2020 | 489 464 260 |  |  |  |  |  | 489 464 260 |
 | › 50.02 – Renseignement de sécurité et de défense | Prévision LFI 2020 | 121 762 987 |  |  |  |  | 121 762 987 | 121 762 987 |
@@ -10901,15 +10900,14 @@ Le taux de bénéficiaires de l’obligation d’emploi (BOE) pour 2021, est de 
 | + | Consommation 2020 | 16 157 242 |  |  |  |  |  | 16 157 242 |
 | › 52.02 – DGRIS / Diplomatie de défense | Prévision LFI 2020 | 57 903 400 |  |  |  |  | 57 903 400 | 57 903 400 |
 | + | Consommation 2020 | 73 767 309 |  |  |  |  |  | 73 767 309 |
-| 53 – Préparation et conduite des opérations d'armement - | Prévision LFI 2020 | 2 061 690 840 |  |  |  |  | 2 061 690 840 | 2 061 690 840 |
+| 53 – Préparation et conduite des opérations d'armement - Personnel travaillant pour le programme "Équipement des forces " | Prévision LFI 2020 | 2 061 690 840 |  |  |  |  | 2 061 690 840 | 2 061 690 840 |
 | + | Consommation 2020 | 2 027 322 411 |  |  |  |  |  | 2 027 322 411 |
-| Personnel travaillant pour le programme "Équipement des forces " |  |  |  |  |  |  |  |  |
 | › 53.01 – Soutien aux opérations d'armement | Prévision LFI 2020 | 2 061 690 840 |  |  |  |  | 2 061 690 840 | 2 061 690 840 |
 | + | Consommation 2020 | 2 027 322 411 |  |  |  |  |  | 2 027 322 411 |
 | 54 – Planification des moyens et conduite des opérations - Personnel travaillant pour le programme "Préparation et emploi des forces" | Prévision LFI 2020 | 1 374 010 154 |  |  |  |  | 1 374 010 154 | 1 374 010 154 |
 | + | Consommation 2020 | 1 319 581 727 |  |  |  |  |  | 1 319 581 727 |
-| › 54.01 – Commandement des 164 143 681 armées 157 991 370 | Prévision LFI 2020 |  |  |  |  |  | 164 143 681 | 164 143 681 |
-| + | Consommation 2020 |  |  |  |  |  |  | 157 991 370 |
+| › 54.01 – Commandement des armées | Prévision LFI 2020 | 164 143 681 |  |  |  |  | 164 143 681 | 164 143 681 |
+| + | Consommation 2020 | 157 991 370 |  |  |  |  |  | 157 991 370 |
 | › 54.02 – Organismes interarmées à vocation opérationnelle | Prévision LFI 2020 | 236 341 641 |  |  |  |  | 236 341 641 | 236 341 641 |
 | + | Consommation 2020 | 232 793 031 |  |  |  |  |  | 232 793 031 |
 | › 54.03 – Organismes interarmées à vocation prospective et maîtrise des armements | Prévision LFI 2020 | 17 226 830 |  |  |  |  | 17 226 830 | 17 226 830 |
@@ -10976,9 +10974,8 @@ Le taux de bénéficiaires de l’obligation d’emploi (BOE) pour 2021, est de 
 | + | Consommation 2020 | 20 204 529 |  |  |  |  |  | 20 204 529 |
 | › 63.02 – Restructurations Personnels militaires | Prévision LFI 2020 | 34 220 710 |  |  |  |  | 34 220 710 | 34 220 710 |
 | + | Consommation 2020 | 28 753 635 |  |  |  |  |  | 28 753 635 |
-| 64 – Pilotage, soutien - Personnel travaillant pour l'action " | Prévision LFI 2020 | 397 691 891 |  |  |  |  | 397 691 891 | 397 691 891 |
+| 64 – Pilotage, soutien - Personnel travaillant pour l'action " Pilotage, soutien " | Prévision LFI 2020 | 397 691 891 |  |  |  |  | 397 691 891 | 397 691 891 |
 | + | Consommation 2020 | 414 531 835 |  |  |  |  |  | 414 531 835 |
-| Pilotage, soutien " |  |  |  |  |  |  |  |  |
 | › 64.01 – Personnel du SGA employeur | Prévision LFI 2020 | 301 332 320 |  |  |  |  | 301 332 320 | 301 332 320 |
 | + | Consommation 2020 | 303 972 307 |  |  |  |  |  | 303 972 307 |
 | › 64.07 – Personnel de l'action sociale | Prévision LFI 2020 | 46 929 955 |  |  |  |  | 46 929 955 | 46 929 955 |
@@ -10999,9 +10996,8 @@ Le taux de bénéficiaires de l’obligation d’emploi (BOE) pour 2021, est de 
 | + | Consommation 2020 | -2 008 305 |  |  |  |  |  | -2 008 305 |
 | › 66.05 – Pilotage, soutien et communication - Elèves des classes préparatoires des lycées de la défense | Prévision LFI 2020 | 1 159 859 |  |  |  |  | 1 159 859 | 1 159 859 |
 | + | Consommation 2020 | 2 316 656 |  |  |  |  |  | 2 316 656 |
-| 67 – Pilotage, soutien et communication - dépenses de | Prévision LFI 2020 | 88 712 768 |  |  |  |  | 88 712 768 | 88 712 768 |
+| 67 – Pilotage, soutien et communication - dépenses de personnel des cabinets et des organismes rattachés / RH | Prévision LFI 2020 | 88 712 768 |  |  |  |  | 88 712 768 | 88 712 768 |
 | + | Consommation 2020 | 83 475 338 | 105 |  |  |  |  | 83 475 443 |
-| personnel des cabinets et des organismes rattachés / RH |  |  |  |  |  |  |  |  |
 | › 67.01 – Sous-Direction des Bureau des Cabinets - Cabinet du Ministre de la Défense - Cabinet du Secrétaire d'État aux anciens combattants - Bureau des Officiers Généraux | Prévision LFI 2020 | 37 447 273 |  |  |  |  | 37 447 273 | 37 447 273 |
 | + | Consommation 2020 | 32 732 459 |  |  |  |  |  | 32 732 459 |
 | › 67.02 – Contrôle général des armées | Prévision LFI 2020 | 21 123 699 |  |  |  |  | 21 123 699 | 21 123 699 |
@@ -11016,7 +11012,7 @@ Le taux de bénéficiaires de l’obligation d’emploi (BOE) pour 2021, est de 
 | + | Consommation 2020 | 5 456 744 |  |  |  |  |  | 5 456 744 |
 | › 67.07 – Direction de la Protection des Installations, moyens et activités de la Défense | Prévision LFI 2020 | 2 316 091 |  |  |  |  | 2 316 091 | 2 316 091 |
 | + | Consommation 2020 | 2 518 354 |  |  |  |  |  | 2 518 354 |
-| Total des CP prévus en LFI 20 659 130 456 736 415 180 496 371 922 18 779 727 26 407 721 |  |  |  |  |  |  | 21 937 105 006 | 22 212 739 140 |
+| Total des CP prévus en LFI |  | 20 659 130 456 | 736 415 180 | 496 371 922 | 18 779 727 | 26 407 721 | 21 937 105 006 | 22 212 739 140 |
 | Total des CP consommés 20 786 435 372 854 918 565 287 774 373 15 436 069 26 257 721 |  |  |  |  |  |  |  | 21 970 822 100 |
 <!-- /tableau -->
 

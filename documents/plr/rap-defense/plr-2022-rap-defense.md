@@ -899,8 +899,8 @@ L’amélioration de la performance de traitement des demandes d’exportation d
 | + | Consommation 2022 | 17 542 111 | 18 537 387 | 68 400 |  | 36 147 897 |  |
 | 07 – Prospective de défense | Prévision LFI 2022 | 1 309 636 605 |  | 11 603 903 | 6 416 707 | 1 327 657 215 | 1 328 657 215 |
 | + | Consommation 2022 | 1 214 834 356 | 4 356 657 | 94 055 192 | 6 416 707 | 1 319 662 911 |  |
-| › 07.01 – Analyse stratégique 7 102 587 440 500 | Prévision LFI 2022 | 8 293 336 |  | 370 000 |  | 8 663 336 | 8 663 336 |
-| + | Consommation 2022 |  |  |  |  | 7 543 087 |  |
+| › 07.01 – Analyse stratégique | Prévision LFI 2022 | 8 293 336 |  | 370 000 |  | 8 663 336 | 8 663 336 |
+| + | Consommation 2022 | 7 102 587 |  | 440 500 |  | 7 543 087 |  |
 | › 07.02 – Prospective des systèmes de forces | Prévision LFI 2022 | 22 562 620 |  |  |  | 22 562 620 | 22 562 620 |
 | + | Consommation 2022 | 16 990 053 |  | 328 000 |  | 17 318 053 |  |
 | › 07.03 – Etudes amont | Prévision LFI 2022 | 998 723 371 |  | 3 084 000 |  | 1 001 807 371 | 1 002 807 371 |
@@ -909,7 +909,7 @@ L’amélioration de la performance de traitement des demandes d’exportation d
 | + | Consommation 2022 | 284 199 804 |  | 8 338 271 | 6 416 707 | 298 954 782 |  |
 | 08 – Relations internationales et diplomatie de défense | Prévision LFI 2022 | 4 710 258 |  | 36 596 008 |  | 41 306 266 | 41 306 266 |
 | + | Consommation 2022 | 4 140 013 |  | 33 223 470 |  | 37 363 483 |  |
-| Total des CP prévus en LFI 1 523 181 393 200 402 626 48 434 911 6 416 707 |  |  |  |  |  | 1 778 435 637 | 1 779 795 637 |
+| Total des CP prévus en LFI |  | 1 523 181 393 | 200 402 626 | 48 434 911 | 6 416 707 | 1 778 435 637 | 1 779 795 637 |
 | Ouvertures / annulations par FdC et AdP |  |  | \+20 355 981 (hors titre 2) |  |  | \+20 355 981 |  |
 | Ouvertures / annulations hors FdC et AdP |  |  | \+42 155 927 (hors titre 2) |  |  | \+42 155 927 |  |
 | Total des CP ouverts |  |  | 1 840 947 545 (hors titre 2) |  |  | 1 840 947 545 |  |
